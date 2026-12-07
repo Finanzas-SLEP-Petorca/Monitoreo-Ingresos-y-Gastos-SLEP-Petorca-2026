@@ -48,11 +48,15 @@ await correrSpec('barra_horizontal_modal', async (t) => {
   t.eq(m1.lefts.every((x) => x === 200), true, 'barra → tablas: todas las tablas por mes quedan en el mismo desplazamiento (200)');
   t.eq(m1.cuerpoScrollTop, 0, 'sin tener que bajar al final del modal (scrollTop del cuerpo = 0)');
 
-  // Mover una tabla mueve la barra y las demás
-  await page.evaluate(() => { document.querySelector('#otrasFuentesModalBody .detalle-scroll').scrollLeft = 90; });
+  // Mover la tabla ancha (rueda / foco) mueve la barra; las demás tablas NO se tocan (el foco en un campo de otra tabla no debe arrastrar al resto)
+  await page.evaluate(() => { document.querySelectorAll('#otrasFuentesModalBody .detalle-scroll')[1].scrollLeft = 0; document.querySelectorAll('#otrasFuentesModalBody .detalle-scroll')[0].scrollLeft = 90; });
   await page.waitForTimeout(250);
   const m2 = await medir(page);
-  t.eq([m2.barraLeft, ...m2.lefts], [90, ...m2.lefts.map(() => 90)], 'tabla → barra y demás tablas: todo queda en 90');
+  t.eq([m2.barraLeft, m2.lefts[0], m2.lefts[1]], [90, 90, 0], 'tabla ancha → barra (90); la otra tabla no se mueve (0)');
+  await page.evaluate(() => { document.querySelectorAll('#otrasFuentesModalBody .detalle-scroll')[1].scrollLeft = 40; });
+  await page.waitForTimeout(250);
+  const m2b = await medir(page);
+  t.eq([m2b.barraLeft, m2b.lefts[0], m2b.lefts[1]], [90, 90, 40], 'mover la tabla angosta (foco en un campo suyo) no mueve ni la barra ni las demás tablas');
 
   // Hasta el extremo derecho: la barra llega al final sin quedarse corta
   await page.evaluate(() => { document.querySelector('#otrasFuentesModal .modal-barra-h').scrollLeft = 99999; });
@@ -65,5 +69,5 @@ await correrSpec('barra_horizontal_modal', async (t) => {
   await page.keyboard.press('Tab');
   await h.waitIdle();
   const m4 = await medir(page);
-  t.ok(m4.visible && m4.lefts.every((x) => Math.abs(x - m4.barraLeft) <= 1) && m4.barraLeft > 0, 'tras editar un monto (repintado del modal) la barra sigue visible y las tablas conservan un desplazamiento común con ella');
+  t.ok(m4.visible && m4.lefts[1] === m3.lefts[1] && Math.abs(m4.barraLeft - m4.lefts[0]) <= 1, 'tras editar un monto (repintado del modal) la barra sigue visible, refleja a la tabla ancha (el foco la acomodó) y la otra tabla no se movió');
 });

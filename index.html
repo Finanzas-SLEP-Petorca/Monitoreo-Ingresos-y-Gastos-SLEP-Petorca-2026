@@ -4544,8 +4544,10 @@ function toggleKpiSection(key) {
 window.toggleKpiSection = toggleKpiSection;
 
 // Barra de desplazamiento horizontal fija al pie de los modales con tablas por mes (`.detalle-scroll`): una barra «espejo» (aria-hidden) debajo del cuerpo del modal,
-// siempre a la vista, que mueve a la vez todas las tablas por mes. La nativa de `.detalle-scroll` se oculta mientras la espejo está activa. Se reajusta sola cuando el
-// contenido del modal se repinta (morphContenedor) o cambia el tamaño de la ventana, y las tablas nuevas arrancan en la posición que ya tenía la barra.
+// siempre a la vista, que mueve a la vez todas las tablas por mes. La nativa de `.detalle-scroll` se oculta mientras la espejo está activa.
+// Solo manda la barra sobre las tablas (nunca una tabla sobre otra): cuando el foco o la rueda desplazan UNA tabla (p. ej. al tabular hasta un campo del formulario),
+// las demás no se tocan; la barra solo refleja a la tabla más ancha. Tampoco se pisa el desplazamiento de las tablas cuando el modal se repinta (morphContenedor
+// lo conserva por sí mismo); la barra vuelve a 0 únicamente al abrir otra entidad.
 function montarBarraHorizontalModal(cuerpo) {
   if (!cuerpo || cuerpo.dataset.barraH) return;
   cuerpo.dataset.barraH = '1';
@@ -4556,27 +4558,30 @@ function montarBarraHorizontalModal(cuerpo) {
   const relleno = document.createElement('div');
   barra.appendChild(relleno);
   cuerpo.after(barra);
-  let sincronizando = false;
+  let ancha = null;                // la tabla más ancha: la única que refleja su posición en la barra
+  let entidad = '';
+  let reflejando = false;          // la barra se movió porque la tabla ancha se movió: no devolver ese movimiento a las tablas
   const tablas = () => Array.from(cuerpo.querySelectorAll('.detalle-scroll'));
-  const mover = (left, salvo) => { sincronizando = true; tablas().forEach(t => { if (t !== salvo && t.scrollLeft !== left) t.scrollLeft = left; }); if (salvo && barra.scrollLeft !== left) barra.scrollLeft = left; sincronizando = false; };
   const actualizar = () => {
     const ts = tablas();
-    const ancha = ts.reduce((m, t) => (t.scrollWidth > (m ? m.scrollWidth : 0) ? t : m), null);
+    ancha = ts.reduce((m, t) => (t.scrollWidth > (m ? m.scrollWidth : 0) ? t : m), null);
     const desborda = !!ancha && ancha.scrollWidth > ancha.clientWidth + 1 && ancha.clientWidth > 0;
     barra.classList.toggle('oculta', !desborda);
     if (panel) panel.classList.toggle('con-barra-h', desborda);
+    const clave = (cuerpo.dataset.fuente || '') + '|' + (cuerpo.dataset.rbd || '');
+    if (clave !== entidad) { entidad = clave; barra.scrollLeft = 0; }
     if (!desborda) return;
     relleno.style.width = (ancha.scrollWidth - (ancha.clientWidth - barra.clientWidth)) + 'px'; // mismo recorrido máximo que la tabla (su caja incluye el padding de 4 px por lado)
-    const left = barra.scrollLeft;
-    sincronizando = true; ts.forEach(t => { if (t.scrollLeft !== left) t.scrollLeft = left; }); sincronizando = false;
   };
-  barra.addEventListener('scroll', () => { if (!sincronizando) mover(barra.scrollLeft, null); });
+  barra.addEventListener('scroll', () => {
+    if (reflejando) { reflejando = false; return; }
+    const left = barra.scrollLeft;
+    tablas().forEach(t => { if (Math.abs(t.scrollLeft - left) > 1) t.scrollLeft = left; });
+  });
   cuerpo.addEventListener('scroll', (e) => {
     const t = e.target;
-    if (sincronizando || !(t instanceof Element) || !t.classList.contains('detalle-scroll')) return;
-    // Una tabla más angosta que la barra se detiene antes (su recorrido máximo es menor): ese tope no debe arrastrar de vuelta a la barra ni a las demás.
-    if (t.scrollLeft >= t.scrollWidth - t.clientWidth - 1 && barra.scrollLeft > t.scrollLeft + 1) return;
-    mover(t.scrollLeft, t);
+    if (!(t instanceof Element) || t !== ancha || !t.classList.contains('detalle-scroll')) return;
+    if (Math.abs(barra.scrollLeft - t.scrollLeft) > 1) { reflejando = true; barra.scrollLeft = t.scrollLeft; }
   }, true);
   let pendiente = 0;
   const programar = () => { cancelAnimationFrame(pendiente); pendiente = requestAnimationFrame(actualizar); };
