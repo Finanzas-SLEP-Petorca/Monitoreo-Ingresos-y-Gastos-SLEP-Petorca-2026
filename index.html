@@ -815,6 +815,13 @@ var o=[];var l=Array.isArray(e);for(f=n.s.c;f<=n.e.c;++f)s[f]=ya(f);for(var c=n.
   .modal-close { background:none; border:none; font-size:19px; color:var(--text-muted); cursor:pointer; padding:2px 6px; line-height:1; border-radius:4px; }
   .modal-close:hover { color:var(--text-primary); background:var(--page-plane); }
   .modal-body { padding:18px 22px 24px; overflow-y:auto; }
+  /* Barra de desplazamiento horizontal «pegada» al pie del modal: las tablas por mes miden 1330 px y su barra nativa quedaba al final de TODO el contenido (había que bajar hasta el fondo para mover los meses). */
+  .modal-barra-h { flex-shrink:0; overflow-x:auto; overflow-y:hidden; margin:0 22px 8px; min-height:12px; border-top:1px solid var(--border); }
+  .modal-barra-h.oculta { display:none; }
+  .modal-barra-h > div { height:1px; }
+  .modal-panel.con-barra-h .detalle-scroll { scrollbar-width:none; }
+  .modal-panel.con-barra-h .detalle-scroll::-webkit-scrollbar { display:none; }
+  @media print { .modal-barra-h { display:none !important; } }
   @media print { .modal-overlay { display:none !important; } }
   @media (max-width:640px) {
     .modal-overlay { padding:0; }
@@ -4535,6 +4542,50 @@ function toggleKpiSection(key) {
   igualarAlturaKpiSep();
 }
 window.toggleKpiSection = toggleKpiSection;
+
+// Barra de desplazamiento horizontal fija al pie de los modales con tablas por mes (`.detalle-scroll`): una barra «espejo» (aria-hidden) debajo del cuerpo del modal,
+// siempre a la vista, que mueve a la vez todas las tablas por mes. La nativa de `.detalle-scroll` se oculta mientras la espejo está activa. Se reajusta sola cuando el
+// contenido del modal se repinta (morphContenedor) o cambia el tamaño de la ventana, y las tablas nuevas arrancan en la posición que ya tenía la barra.
+function montarBarraHorizontalModal(cuerpo) {
+  if (!cuerpo || cuerpo.dataset.barraH) return;
+  cuerpo.dataset.barraH = '1';
+  const panel = cuerpo.closest('.modal-panel');
+  const barra = document.createElement('div');
+  barra.className = 'modal-barra-h oculta';
+  barra.setAttribute('aria-hidden', 'true');
+  const relleno = document.createElement('div');
+  barra.appendChild(relleno);
+  cuerpo.after(barra);
+  let sincronizando = false;
+  const tablas = () => Array.from(cuerpo.querySelectorAll('.detalle-scroll'));
+  const mover = (left, salvo) => { sincronizando = true; tablas().forEach(t => { if (t !== salvo && t.scrollLeft !== left) t.scrollLeft = left; }); if (salvo && barra.scrollLeft !== left) barra.scrollLeft = left; sincronizando = false; };
+  const actualizar = () => {
+    const ts = tablas();
+    const ancha = ts.reduce((m, t) => (t.scrollWidth > (m ? m.scrollWidth : 0) ? t : m), null);
+    const desborda = !!ancha && ancha.scrollWidth > ancha.clientWidth + 1 && ancha.clientWidth > 0;
+    barra.classList.toggle('oculta', !desborda);
+    if (panel) panel.classList.toggle('con-barra-h', desborda);
+    if (!desborda) return;
+    relleno.style.width = (ancha.scrollWidth - (ancha.clientWidth - barra.clientWidth)) + 'px'; // mismo recorrido máximo que la tabla (su caja incluye el padding de 4 px por lado)
+    const left = barra.scrollLeft;
+    sincronizando = true; ts.forEach(t => { if (t.scrollLeft !== left) t.scrollLeft = left; }); sincronizando = false;
+  };
+  barra.addEventListener('scroll', () => { if (!sincronizando) mover(barra.scrollLeft, null); });
+  cuerpo.addEventListener('scroll', (e) => {
+    const t = e.target;
+    if (sincronizando || !(t instanceof Element) || !t.classList.contains('detalle-scroll')) return;
+    // Una tabla más angosta que la barra se detiene antes (su recorrido máximo es menor): ese tope no debe arrastrar de vuelta a la barra ni a las demás.
+    if (t.scrollLeft >= t.scrollWidth - t.clientWidth - 1 && barra.scrollLeft > t.scrollLeft + 1) return;
+    mover(t.scrollLeft, t);
+  }, true);
+  let pendiente = 0;
+  const programar = () => { cancelAnimationFrame(pendiente); pendiente = requestAnimationFrame(actualizar); };
+  new MutationObserver(programar).observe(cuerpo, { childList: true, subtree: true });
+  if (typeof ResizeObserver !== 'undefined') new ResizeObserver(programar).observe(cuerpo);
+  window.addEventListener('resize', programar);
+  programar();
+}
+['otrasFuentesModalBody', 'modalBody', 'fondosFijosModalBody'].forEach(id => montarBarraHorizontalModal(document.getElementById(id)));
 
 // value ya viene como % de SU propia meta (100% = gastó justo la meta). El track va teñido
 // con un tono claro del mismo color de la barra (no un gris neutro) para que el estado se lea
