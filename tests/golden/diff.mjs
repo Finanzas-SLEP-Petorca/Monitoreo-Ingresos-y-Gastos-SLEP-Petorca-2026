@@ -113,6 +113,9 @@ export function formatearDiff(ops, { contexto = 1, maxLineas = 16 } = {}) {
 }
 
 // ---------------------------------------------------------------- comparación completa
+// Los espacios «especiales» (NBSP U+00A0 y NNBSP U+202F) que Intl pone en horas como «11:00:00 a. m.» cambian entre versiones de Node/ICU: no son un cambio de la app, así que
+// el golden los compara como espacios normales (nunca toca cifras ni textos).
+const sinEspaciosEspeciales = (ls) => ls.map(l => (typeof l === 'string' ? l.replace(/[\u00a0\u202f]/g, ' ') : l));
 export function comparar(base, actual, { maxLineas = 16, full = false } = {}) {
   const limite = full ? Infinity : maxLineas;
   const informe = { iguales: 0, distintos: [], nuevos: [], faltantes: [], soloMarcado: [], total: 0 };
@@ -127,7 +130,7 @@ export function comparar(base, actual, { maxLineas = 16, full = false } = {}) {
       const id = `${g}/${k}`;
       if (!(k in B)) { informe.nuevos.push({ id, etiqueta }); return; }
       if (!(k in A)) { informe.faltantes.push({ id, etiqueta }); return; }
-      const ops = diffLineas(canon(B[k]), canon(A[k]));
+      const ops = diffLineas(sinEspaciosEspeciales(canon(B[k])), sinEspaciosEspeciales(canon(A[k])));
       if (ops.every(o => o.op === '=')) {
         if (g === 'views' && B[k].htmlHash !== A[k].htmlHash) informe.soloMarcado.push({ id });
         informe.iguales++;
