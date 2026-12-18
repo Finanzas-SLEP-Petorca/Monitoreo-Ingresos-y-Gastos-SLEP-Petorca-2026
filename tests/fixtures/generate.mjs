@@ -323,7 +323,7 @@ const docsCierre = JSON.parse(JSON.stringify(docs));
 {
   // Subt. 31 y Recuperación LLMM (RBD + AC + jardines) y Asignación Familiar (RBD + jardines, sin AC) son las fuentes nuevas de `main`: sus documentos también quedan con el corte «Aplicar a todas».
   const KEYS_RBD_AC = ['general', 'pie', 'mantenimiento', 'prorretencion', 'faep', 'subt31_proyectos', 'recuperacion_llmm', 'figa', 'aporte_educ', 'contingencia_infra'];
-  const KEYS_GESPARVU = ['junji', 'aporte_junji', 'faep', 'subt31_proyectos', 'recuperacion_llmm', 'asignacion_familiar', 'figa']; // los jardines también son entidades de FAEP, FIGA y las fuentes nuevas
+  const KEYS_GESPARVU = ['junji', 'aporte_junji', 'faep', 'subt31_proyectos', 'recuperacion_llmm', 'asignacion_familiar', 'figa', 'contingencia_infra']; // los jardines también son entidades de FAEP, FIGA y las fuentes nuevas
   const fijaFuentes = (id, keys) => {
     const d = docsCierre[id];
     d.otras_fuentes = d.otras_fuentes || {};
@@ -633,7 +633,7 @@ const docsCC = JSON.parse(JSON.stringify(docsJar));
   };
   // Contingencia para mantención y reparación de infraestructura escolar (concepto; universo RBD + AC, SIN jardines) · 1121 (Real hasta julio) SUPERÁVIT: ingreso ENE 5.000.000, rem ENE 300.000,
   //   B&S sin documento «Reparación techumbre» ENE 400.000, documentado «Pintura de salas» FEB 600.000 + «Reparación techumbre» AGO 100.000 (después del corte: igual Real);  1122 DÉFICIT: ingreso ENE 200.000,
-  //   rem ENE 150.000, documentado «Gasfitería» FEB 300.000;  AC · compra «Inspección técnica» MAR 50.000 sin ingreso → Déficit;  RUIDO fuera del universo: ingreso 777.777 en el jardín 5402002 (el panel NO lo lee).
+  //   rem ENE 150.000, documentado «Gasfitería» FEB 300.000;  AC · compra «Inspección técnica» MAR 50.000 sin ingreso → Déficit;  Ingreso 777.777 en el jardín 5402002 (el panel NO lo lee).
   //   (Los honorarios de 1121 se agregan en `honorarios_fuentes`: boleta 150.000 + proyección 80.000 → gasto total 1.630.000, saldo 3.370.000.)
   {
     const ing = (v) => ({ meses: meses12(i => (i === 0 ? v : 0)), total: v });

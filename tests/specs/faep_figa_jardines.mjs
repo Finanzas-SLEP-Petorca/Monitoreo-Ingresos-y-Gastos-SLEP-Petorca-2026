@@ -63,7 +63,7 @@ await correrSpec('faep_figa_jardines', async (t) => {
 
   // ---------------------------------------------------------------- 0) oráculo y arranque sin siembra
   t.eq(idsDeUniverso('rbd_ac_gesparvu').length, 69, 'oráculo: el universo combinado son 69 entidades (55 RBD + AC + 13 GESPARVU)');
-  t.eq(FUENTES.filter(f => f.universo === 'rbd_ac_gesparvu').map(f => f.key), [...FAEP_FIGA.slice(0, 1), 'subt31_proyectos', 'recuperacion_llmm', ...FAEP_FIGA.slice(1)], 'oráculo: FAEP, FIGA y las fuentes nuevas Subt. 31 y Recuperación LLMM usan el universo combinado');
+  t.eq(FUENTES.filter(f => f.universo === 'rbd_ac_gesparvu').map(f => f.key), [...FAEP_FIGA.slice(0, 1), 'subt31_proyectos', 'recuperacion_llmm', ...FAEP_FIGA.slice(1), 'contingencia_infra'], 'oráculo: FAEP, FIGA y las fuentes nuevas Subt. 31, Recuperación LLMM y Contingencia Infra. usan el universo combinado');
   t.eq((await h.writes()).length, 0, 'el arranque no escribe nada (los documentos de los jardines ya existen: no se siembran ni se pisan)');
 
   // ---------------------------------------------------------------- 1) universo y orden de las 9 pestañas

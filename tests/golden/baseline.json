@@ -3,9 +3,9 @@
   "esquema": 1,
   "baseline_ref": "0f16ace",
   "html_bajo_prueba": "árbol de trabajo (index.html)",
-  "html_sha1": "4890befa8778c649a8dcccf972c9c55a0b6f4ade",
+  "html_sha1": "7090338fbc3820a770eca74dd3d1b024d375f0d7",
   "fixture_sha1": "ecc4594e51c6ceb6cd125835198a76ae771228d4",
-  "fixture_cierre_sha1": "e6985d28c8af66c6111f2aff39fad7d40935c6fa",
+  "fixture_cierre_sha1": "1d903c1a5d3d7c01233d07b07406b50720a2cd7a",
   "fixture": {
    "generado_por": "tests/fixtures/generate.mjs",
    "nota": "Fixture sintético determinista (PRNG con semilla fija). No contiene cifras reales.",
@@ -59,7 +59,7 @@
     "▲ Superávit",
     "ENTIDADES EN DÉFICIT",
     "15",
-    "suma de SEP y las fuentes · de 759 (saldo Total)",
+    "suma de SEP y las fuentes · de 772 (saldo Total)",
     "Por fuente de financiamiento — haz clic en una tarjeta para ir a su pestaña",
     "🎓",
     "SEP",
@@ -224,7 +224,7 @@
     "Gasto",
     "0 M",
     "Sin datos cargados todavía",
-    "0 de 56 entidades en déficit",
+    "0 de 69 entidades en déficit",
     "💼 Fondos Fijos — control operativo",
     "Abrir control",
     "No participa en el ingreso, gasto, saldo ni déficit consolidados. Gasto aceptado: $0 · Pendiente General: $0 · Pendiente SIGFE: $0.",
@@ -428,7 +428,7 @@
    "svg": [
     "1fbad05d170a2d"
    ],
-   "htmlHash": "15557fd89250a4"
+   "htmlHash": "0323bfd60fb29e"
   },
   "dashboard.real": {
    "text": [
@@ -459,7 +459,7 @@
     "▲ Superávit",
     "ENTIDADES EN DÉFICIT",
     "15",
-    "suma de SEP y las fuentes · de 759 (saldo Total)",
+    "suma de SEP y las fuentes · de 772 (saldo Total)",
     "Por fuente de financiamiento — haz clic en una tarjeta para ir a su pestaña",
     "🎓",
     "SEP",
@@ -624,7 +624,7 @@
     "Gasto",
     "0 M",
     "Sin datos cargados todavía",
-    "0 de 56 entidades en déficit",
+    "0 de 69 entidades en déficit",
     "💼 Fondos Fijos — control operativo",
     "Abrir control",
     "No participa en el ingreso, gasto, saldo ni déficit consolidados. Gasto aceptado: $0 · Pendiente General: $0 · Pendiente SIGFE: $0.",
@@ -820,7 +820,7 @@
    "svg": [
     "0b50f3947a6e1f"
    ],
-   "htmlHash": "02d7c12e0dfc1f"
+   "htmlHash": "16f78ec8c73f68"
   },
   "dashboard.proy": {
    "text": [
@@ -851,7 +851,7 @@
     "▲ Superávit",
     "ENTIDADES EN DÉFICIT",
     "15",
-    "suma de SEP y las fuentes · de 759 (saldo Total)",
+    "suma de SEP y las fuentes · de 772 (saldo Total)",
     "Por fuente de financiamiento — haz clic en una tarjeta para ir a su pestaña",
     "🎓",
     "SEP",
@@ -1014,7 +1014,7 @@
     "Gasto",
     "0 M",
     "Sin datos cargados todavía",
-    "0 de 56 entidades en déficit",
+    "0 de 69 entidades en déficit",
     "💼 Fondos Fijos — control operativo",
     "Abrir control",
     "No participa en el ingreso, gasto, saldo ni déficit consolidados. Gasto aceptado: $0 · Pendiente General: $0 · Pendiente SIGFE: $0.",
@@ -1209,7 +1209,7 @@
    "svg": [
     "12eddf6f108077"
    ],
-   "htmlHash": "1de2ba0ee612c0"
+   "htmlHash": "059cf10bedbd06"
   },
   "dashboard.atencion-modal": {
    "text": [
@@ -11744,7 +11744,7 @@
     "▲ Superávit",
     "ENTIDADES EN DÉFICIT",
     "15",
-    "suma de SEP y las fuentes · de 759 (saldo Total)",
+    "suma de SEP y las fuentes · de 772 (saldo Total)",
     "Por fuente de financiamiento — haz clic en una tarjeta para ir a su pestaña",
     "🎓",
     "SEP",
@@ -11909,7 +11909,7 @@
     "Gasto",
     "0 M",
     "Sin datos cargados todavía",
-    "0 de 56 entidades en déficit",
+    "0 de 69 entidades en déficit",
     "💼 Fondos Fijos — control operativo",
     "Abrir control",
     "No participa en el ingreso, gasto, saldo ni déficit consolidados. Gasto aceptado: $0 · Pendiente General: $0 · Pendiente SIGFE: $0.",
@@ -12113,7 +12113,7 @@
    "svg": [
     "1fbad05d170a2d"
    ],
-   "htmlHash": "170ea50c332ef0"
+   "htmlHash": "03101efca7ed95"
   },
   "cierre.dashboard.real": {
    "text": [
@@ -12144,7 +12144,7 @@
     "▲ Superávit",
     "ENTIDADES EN DÉFICIT",
     "15",
-    "suma de SEP y las fuentes · de 759 (saldo Total)",
+    "suma de SEP y las fuentes · de 772 (saldo Total)",
     "Por fuente de financiamiento — haz clic en una tarjeta para ir a su pestaña",
     "🎓",
     "SEP",
@@ -12309,7 +12309,7 @@
     "Gasto",
     "0 M",
     "Sin datos cargados todavía",
-    "0 de 56 entidades en déficit",
+    "0 de 69 entidades en déficit",
     "💼 Fondos Fijos — control operativo",
     "Abrir control",
     "No participa en el ingreso, gasto, saldo ni déficit consolidados. Gasto aceptado: $0 · Pendiente General: $0 · Pendiente SIGFE: $0.",
@@ -12505,7 +12505,7 @@
    "svg": [
     "0be143417811f7"
    ],
-   "htmlHash": "07f357402f67b2"
+   "htmlHash": "16bc787c16a18d"
   },
   "cierre.dashboard.proy": {
    "text": [
@@ -12536,7 +12536,7 @@
     "▲ Superávit",
     "ENTIDADES EN DÉFICIT",
     "15",
-    "suma de SEP y las fuentes · de 759 (saldo Total)",
+    "suma de SEP y las fuentes · de 772 (saldo Total)",
     "Por fuente de financiamiento — haz clic en una tarjeta para ir a su pestaña",
     "🎓",
     "SEP",
@@ -12701,7 +12701,7 @@
     "Gasto",
     "0 M",
     "Sin datos cargados todavía",
-    "0 de 56 entidades en déficit",
+    "0 de 69 entidades en déficit",
     "💼 Fondos Fijos — control operativo",
     "Abrir control",
     "No participa en el ingreso, gasto, saldo ni déficit consolidados. Gasto aceptado: $0 · Pendiente General: $0 · Pendiente SIGFE: $0.",
@@ -12900,7 +12900,7 @@
    "svg": [
     "1d88b961162924"
    ],
-   "htmlHash": "1bf074ea9f8596"
+   "htmlHash": "04229ad381fd45"
   },
   "cierre.sep": {
    "text": [
@@ -14715,7 +14715,7 @@
     "▲ Superávit",
     "ENTIDADES EN DÉFICIT",
     "15",
-    "suma de SEP y las fuentes · de 759 (saldo Total)",
+    "suma de SEP y las fuentes · de 772 (saldo Total)",
     "Por fuente de financiamiento — haz clic en una tarjeta para ir a su pestaña",
     "🎓",
     "SEP",
@@ -14880,7 +14880,7 @@
     "Gasto",
     "0 M",
     "Sin datos cargados todavía",
-    "0 de 56 entidades en déficit",
+    "0 de 69 entidades en déficit",
     "💼 Fondos Fijos — control operativo",
     "Abrir control",
     "No participa en el ingreso, gasto, saldo ni déficit consolidados. Gasto aceptado: $0 · Pendiente General: $0 · Pendiente SIGFE: $0.",
@@ -15084,7 +15084,7 @@
    "svg": [
     "1fbad05d170a2d"
    ],
-   "htmlHash": "0cc0ee2e36f068"
+   "htmlHash": "19ad9bdf23eaa9"
   },
   "compras.dashboard.real": {
    "text": [
@@ -15115,7 +15115,7 @@
     "▲ Superávit",
     "ENTIDADES EN DÉFICIT",
     "15",
-    "suma de SEP y las fuentes · de 759 (saldo Total)",
+    "suma de SEP y las fuentes · de 772 (saldo Total)",
     "Por fuente de financiamiento — haz clic en una tarjeta para ir a su pestaña",
     "🎓",
     "SEP",
@@ -15280,7 +15280,7 @@
     "Gasto",
     "0 M",
     "Sin datos cargados todavía",
-    "0 de 56 entidades en déficit",
+    "0 de 69 entidades en déficit",
     "💼 Fondos Fijos — control operativo",
     "Abrir control",
     "No participa en el ingreso, gasto, saldo ni déficit consolidados. Gasto aceptado: $0 · Pendiente General: $0 · Pendiente SIGFE: $0.",
@@ -15476,7 +15476,7 @@
    "svg": [
     "0b50f3947a6e1f"
    ],
-   "htmlHash": "0878b0cc2bd071"
+   "htmlHash": "00e4b963f03477"
   },
   "compras.dashboard.proy": {
    "text": [
@@ -15507,7 +15507,7 @@
     "▲ Superávit",
     "ENTIDADES EN DÉFICIT",
     "15",
-    "suma de SEP y las fuentes · de 759 (saldo Total)",
+    "suma de SEP y las fuentes · de 772 (saldo Total)",
     "Por fuente de financiamiento — haz clic en una tarjeta para ir a su pestaña",
     "🎓",
     "SEP",
@@ -15670,7 +15670,7 @@
     "Gasto",
     "0 M",
     "Sin datos cargados todavía",
-    "0 de 56 entidades en déficit",
+    "0 de 69 entidades en déficit",
     "💼 Fondos Fijos — control operativo",
     "Abrir control",
     "No participa en el ingreso, gasto, saldo ni déficit consolidados. Gasto aceptado: $0 · Pendiente General: $0 · Pendiente SIGFE: $0.",
@@ -15865,7 +15865,7 @@
    "svg": [
     "12eddf6f108077"
    ],
-   "htmlHash": "1de2ba0ee612c0"
+   "htmlHash": "059cf10bedbd06"
   },
   "compras.sep": {
    "text": [
@@ -18254,7 +18254,7 @@
     "▲ Superávit",
     "ENTIDADES EN DÉFICIT",
     "20",
-    "suma de SEP y las fuentes · de 759 (saldo Total)",
+    "suma de SEP y las fuentes · de 772 (saldo Total)",
     "Por fuente de financiamiento — haz clic en una tarjeta para ir a su pestaña",
     "🎓",
     "SEP",
@@ -18419,7 +18419,7 @@
     "Gasto",
     "0 M",
     "Sin datos cargados todavía",
-    "0 de 56 entidades en déficit",
+    "0 de 69 entidades en déficit",
     "💼 Fondos Fijos — control operativo",
     "Abrir control",
     "No participa en el ingreso, gasto, saldo ni déficit consolidados. Gasto aceptado: $0 · Pendiente General: $0 · Pendiente SIGFE: $0.",
@@ -18622,7 +18622,7 @@
    "svg": [
     "1312a01aad15ef"
    ],
-   "htmlHash": "1083c939616e32"
+   "htmlHash": "0f7a91516609dc"
   },
   "estado.dashboard.real": {
    "text": [
@@ -18653,7 +18653,7 @@
     "▲ Superávit",
     "ENTIDADES EN DÉFICIT",
     "20",
-    "suma de SEP y las fuentes · de 759 (saldo Total)",
+    "suma de SEP y las fuentes · de 772 (saldo Total)",
     "Por fuente de financiamiento — haz clic en una tarjeta para ir a su pestaña",
     "🎓",
     "SEP",
@@ -18818,7 +18818,7 @@
     "Gasto",
     "0 M",
     "Sin datos cargados todavía",
-    "0 de 56 entidades en déficit",
+    "0 de 69 entidades en déficit",
     "💼 Fondos Fijos — control operativo",
     "Abrir control",
     "No participa en el ingreso, gasto, saldo ni déficit consolidados. Gasto aceptado: $0 · Pendiente General: $0 · Pendiente SIGFE: $0.",
@@ -19014,7 +19014,7 @@
    "svg": [
     "0e7d91728f320d"
    ],
-   "htmlHash": "0378688540971b"
+   "htmlHash": "03be56cc6c5d7f"
   },
   "estado.dashboard.proy": {
    "text": [
@@ -19045,7 +19045,7 @@
     "▲ Superávit",
     "ENTIDADES EN DÉFICIT",
     "20",
-    "suma de SEP y las fuentes · de 759 (saldo Total)",
+    "suma de SEP y las fuentes · de 772 (saldo Total)",
     "Por fuente de financiamiento — haz clic en una tarjeta para ir a su pestaña",
     "🎓",
     "SEP",
@@ -19208,7 +19208,7 @@
     "Gasto",
     "0 M",
     "Sin datos cargados todavía",
-    "0 de 56 entidades en déficit",
+    "0 de 69 entidades en déficit",
     "💼 Fondos Fijos — control operativo",
     "Abrir control",
     "No participa en el ingreso, gasto, saldo ni déficit consolidados. Gasto aceptado: $0 · Pendiente General: $0 · Pendiente SIGFE: $0.",
@@ -19403,7 +19403,7 @@
    "svg": [
     "06b057908c9773"
    ],
-   "htmlHash": "0ce27f65d04384"
+   "htmlHash": "04d10742c6417f"
   },
   "estado.sep": {
    "text": [
@@ -23467,7 +23467,7 @@
     "▲ Superávit",
     "ENTIDADES EN DÉFICIT",
     "16",
-    "suma de SEP y las fuentes · de 759 (saldo Total)",
+    "suma de SEP y las fuentes · de 772 (saldo Total)",
     "Por fuente de financiamiento — haz clic en una tarjeta para ir a su pestaña",
     "🎓",
     "SEP",
@@ -23632,7 +23632,7 @@
     "Gasto",
     "0 M",
     "Sin datos cargados todavía",
-    "0 de 56 entidades en déficit",
+    "0 de 69 entidades en déficit",
     "💼 Fondos Fijos — control operativo",
     "Abrir control",
     "No participa en el ingreso, gasto, saldo ni déficit consolidados. Gasto aceptado: $0 · Pendiente General: $0 · Pendiente SIGFE: $0.",
@@ -23836,7 +23836,7 @@
    "svg": [
     "04a1f58d18078c"
    ],
-   "htmlHash": "0c5e7727dc4225"
+   "htmlHash": "03d3ac0d693d74"
   },
   "honorarios.dashboard.real": {
    "text": [
@@ -23867,7 +23867,7 @@
     "▲ Superávit",
     "ENTIDADES EN DÉFICIT",
     "16",
-    "suma de SEP y las fuentes · de 759 (saldo Total)",
+    "suma de SEP y las fuentes · de 772 (saldo Total)",
     "Por fuente de financiamiento — haz clic en una tarjeta para ir a su pestaña",
     "🎓",
     "SEP",
@@ -24032,7 +24032,7 @@
     "Gasto",
     "0 M",
     "Sin datos cargados todavía",
-    "0 de 56 entidades en déficit",
+    "0 de 69 entidades en déficit",
     "💼 Fondos Fijos — control operativo",
     "Abrir control",
     "No participa en el ingreso, gasto, saldo ni déficit consolidados. Gasto aceptado: $0 · Pendiente General: $0 · Pendiente SIGFE: $0.",
@@ -24228,7 +24228,7 @@
    "svg": [
     "0d4363c4adfd21"
    ],
-   "htmlHash": "0a8539760d3525"
+   "htmlHash": "12939d987f3dbf"
   },
   "honorarios.dashboard.proy": {
    "text": [
@@ -24259,7 +24259,7 @@
     "▲ Superávit",
     "ENTIDADES EN DÉFICIT",
     "16",
-    "suma de SEP y las fuentes · de 759 (saldo Total)",
+    "suma de SEP y las fuentes · de 772 (saldo Total)",
     "Por fuente de financiamiento — haz clic en una tarjeta para ir a su pestaña",
     "🎓",
     "SEP",
@@ -24422,7 +24422,7 @@
     "Gasto",
     "0 M",
     "Sin datos cargados todavía",
-    "0 de 56 entidades en déficit",
+    "0 de 69 entidades en déficit",
     "💼 Fondos Fijos — control operativo",
     "Abrir control",
     "No participa en el ingreso, gasto, saldo ni déficit consolidados. Gasto aceptado: $0 · Pendiente General: $0 · Pendiente SIGFE: $0.",
@@ -24617,7 +24617,7 @@
    "svg": [
     "0da71b7ddecd3d"
    ],
-   "htmlHash": "0254832c1adeef"
+   "htmlHash": "1296676eadb419"
   },
   "honorarios.sep": {
    "text": [
@@ -26882,7 +26882,7 @@
     "▲ Superávit",
     "ENTIDADES EN DÉFICIT",
     "16",
-    "suma de SEP y las fuentes · de 759 (saldo Total)",
+    "suma de SEP y las fuentes · de 772 (saldo Total)",
     "Por fuente de financiamiento — haz clic en una tarjeta para ir a su pestaña",
     "🎓",
     "SEP",
@@ -27047,7 +27047,7 @@
     "Gasto",
     "0 M",
     "Sin datos cargados todavía",
-    "0 de 56 entidades en déficit",
+    "0 de 69 entidades en déficit",
     "💼 Fondos Fijos — control operativo",
     "Abrir control",
     "No participa en el ingreso, gasto, saldo ni déficit consolidados. Gasto aceptado: $0 · Pendiente General: $0 · Pendiente SIGFE: $0.",
@@ -27251,7 +27251,7 @@
    "svg": [
     "07ecea9c51c27c"
    ],
-   "htmlHash": "13367fc2ad5247"
+   "htmlHash": "14c6315638062e"
   },
   "jardines.dashboard.real": {
    "text": [
@@ -27282,7 +27282,7 @@
     "▲ Superávit",
     "ENTIDADES EN DÉFICIT",
     "16",
-    "suma de SEP y las fuentes · de 759 (saldo Total)",
+    "suma de SEP y las fuentes · de 772 (saldo Total)",
     "Por fuente de financiamiento — haz clic en una tarjeta para ir a su pestaña",
     "🎓",
     "SEP",
@@ -27447,7 +27447,7 @@
     "Gasto",
     "0 M",
     "Sin datos cargados todavía",
-    "0 de 56 entidades en déficit",
+    "0 de 69 entidades en déficit",
     "💼 Fondos Fijos — control operativo",
     "Abrir control",
     "No participa en el ingreso, gasto, saldo ni déficit consolidados. Gasto aceptado: $0 · Pendiente General: $0 · Pendiente SIGFE: $0.",
@@ -27643,7 +27643,7 @@
    "svg": [
     "11a5c9805cb573"
    ],
-   "htmlHash": "11de702c06433b"
+   "htmlHash": "037ced148a4cef"
   },
   "jardines.dashboard.proy": {
    "text": [
@@ -27674,7 +27674,7 @@
     "▲ Superávit",
     "ENTIDADES EN DÉFICIT",
     "16",
-    "suma de SEP y las fuentes · de 759 (saldo Total)",
+    "suma de SEP y las fuentes · de 772 (saldo Total)",
     "Por fuente de financiamiento — haz clic en una tarjeta para ir a su pestaña",
     "🎓",
     "SEP",
@@ -27838,7 +27838,7 @@
     "Gasto",
     "0 M",
     "Sin datos cargados todavía",
-    "0 de 56 entidades en déficit",
+    "0 de 69 entidades en déficit",
     "💼 Fondos Fijos — control operativo",
     "Abrir control",
     "No participa en el ingreso, gasto, saldo ni déficit consolidados. Gasto aceptado: $0 · Pendiente General: $0 · Pendiente SIGFE: $0.",
@@ -28033,7 +28033,7 @@
    "svg": [
     "194c70ef06da74"
    ],
-   "htmlHash": "165af5869a4bf9"
+   "htmlHash": "198bb5fb4a5436"
   },
   "jardines.of.faep.total": {
    "text": [
@@ -32240,14 +32240,14 @@
   "compras_conceptos.dashboard.total": {
    "text": [
     "Panel principal — resumen por fuente de financiamiento",
-    "Cifras en vista Total (Real+Proy). SEP: acumulado hasta Diciembre (selector de la pestaña SEP). Fuentes: \"Real hasta\" propio de cada entidad (por defecto Julio). Saldo consolidado: $4.759.324.158.",
+    "Cifras en vista Total (Real+Proy). SEP: acumulado hasta Diciembre (selector de la pestaña SEP). Fuentes: \"Real hasta\" propio de cada entidad (por defecto Julio). Saldo consolidado: $4.760.101.935.",
     "📅 Mes de cierre: sin definir (los ingresos de SEP usan Julio)",
     "Total (Real+Proy)",
     "Real",
     "Proyectado",
     "🖨 Exportar PDF",
     "INGRESO",
-    "$10.256.611.735",
+    "$10.257.389.512",
     "SEP + 13 fuentes · Total (Real+Proy)",
     "GASTO REMUNERACIONES",
     "$4.617.286.850",
@@ -32262,11 +32262,11 @@
     "$5.497.287.577",
     "Total (Real+Proy)",
     "SALDO CONSOLIDADO",
-    "$4.759.324.158",
+    "$4.760.101.935",
     "▲ Superávit",
     "ENTIDADES EN DÉFICIT",
     "19",
-    "suma de SEP y las fuentes · de 759 (saldo Total)",
+    "suma de SEP y las fuentes · de 772 (saldo Total)",
     "Por fuente de financiamiento — haz clic en una tarjeta para ir a su pestaña",
     "🎓",
     "SEP",
@@ -32425,14 +32425,14 @@
     "Contingencia Infra.",
     "▲ Superávit",
     "SALDO TOTAL (REAL+PROY)",
-    "$3.300.000",
+    "$4.077.777",
     "Ingreso",
-    "5,20 M",
+    "5,98 M",
     "Gasto",
     "1,90 M",
     "Ejecución (Gasto / Ingreso)",
-    "36,5%",
-    "2 de 56 entidades en déficit",
+    "31,8%",
+    "2 de 69 entidades en déficit",
     "💼 Fondos Fijos — control operativo",
     "Abrir control",
     "No participa en el ingreso, gasto, saldo ni déficit consolidados. Gasto aceptado: $0 · Pendiente General: $0 · Pendiente SIGFE: $0.",
@@ -32480,7 +32480,7 @@
     "55,5 M",
     "49,7 M",
     "🏫 Contingencia Infra.",
-    "5,20 M",
+    "5,98 M",
     "1,90 M",
     "Composición del gasto",
     "Remuneraciones",
@@ -32536,7 +32536,7 @@
     "FIGA $390.242.000 $156.453.145 $0 $149.341.290 $305.794.435 $84.447.565 78,4%",
     "Aporte Fiscal Educ. $361.884.000 $150.063.430 $0 $144.575.570 $294.639.000 $67.245.000 81,4%",
     "Aporte Fiscal JUNJI $55.534.290 $41.267.995 $0 $8.434.005 $49.702.000 $5.832.290 89,5%",
-    "Contingencia Infra. $5.200.000 $450.000 $0 $1.450.000 $1.900.000 $3.300.000 36,5%",
+    "Contingencia Infra. $5.977.777 $450.000 $0 $1.450.000 $1.900.000 $4.077.777 31,8%",
     "Evolución mensual consolidada",
     "Ingreso",
     "Gasto",
@@ -32560,7 +32560,7 @@
     "Dic",
     "Ver datos en tabla",
     "Mes Ingreso Gasto Saldo del mes",
-    "Enero $877.294.000 $476.571.750 $400.722.250",
+    "Enero $878.071.777 $476.571.750 $401.500.027",
     "Febrero $855.213.000 $468.548.500 $386.664.500",
     "Marzo $839.704.000 $470.359.817 $369.344.183",
     "Abril $853.248.000 $476.210.750 $377.037.250",
@@ -32572,7 +32572,7 @@
     "Octubre $854.512.147 $453.589.002 $400.923.145",
     "Noviembre $854.512.147 $453.529.002 $400.983.145",
     "Diciembre $854.512.147 $453.539.002 $400.973.145",
-    "Total $10.256.611.735 $5.497.287.577 $4.759.324.158",
+    "Total $10.257.389.512 $5.497.287.577 $4.760.101.935",
     "Atención — entidades con peor saldo",
     "Las 8 entidades en Déficit con el saldo más negativo entre SEP y todas las fuentes (Total (Real+Proy)) — 19 en total. Déficit = saldo negativo (en JUNJI, también si el saldo de Operación para B&S es negativo). Clic para abrir su detalle.",
     "JUNJI · GESPARVU 5404002",
@@ -32612,12 +32612,12 @@
     "activo [dashVista=total] = Total (Real+Proy)"
    ],
    "kpi": [
-    "INGRESO | $10.256.611.735",
+    "INGRESO | $10.257.389.512",
     "GASTO REMUNERACIONES | $4.617.286.850",
     "GASTO HONORARIOS (SUBT. 21) | $0",
     "GASTO BIENES Y SERVICIOS | $880.000.727",
     "GASTO TOTAL | $5.497.287.577",
-    "SALDO CONSOLIDADO | $4.759.324.158",
+    "SALDO CONSOLIDADO | $4.760.101.935",
     "ENTIDADES EN DÉFICIT | 19",
     "card sep: ing=5060664595 rem=2731906570 hon=0 bys=186005567 gas=2917912137 saldo=2142752458",
     "card general: ing=564301715 rem=201850285 hon=0 bys=16992000 gas=218842285 saldo=345459430",
@@ -32632,24 +32632,24 @@
     "card figa: ing=390242000 rem=156453145 hon=0 bys=149341290 gas=305794435 saldo=84447565",
     "card aporte_educ: ing=361884000 rem=150063430 hon=0 bys=144575570 gas=294639000 saldo=67245000",
     "card aporte_junji: ing=55534290 rem=41267995 hon=0 bys=8434005 gas=49702000 saldo=5832290",
-    "card contingencia_infra: ing=5200000 rem=450000 hon=0 bys=1450000 gas=1900000 saldo=3300000"
+    "card contingencia_infra: ing=5977777 rem=450000 hon=0 bys=1450000 gas=1900000 saldo=4077777"
    ],
    "svg": [
-    "058371f64f0672"
+    "02a58b2e15853b"
    ],
-   "htmlHash": "017d2c7a436aca"
+   "htmlHash": "0a63c7f4f54949"
   },
   "compras_conceptos.dashboard.real": {
    "text": [
     "Panel principal — resumen por fuente de financiamiento",
-    "Cifras en vista Real (ejecutado). SEP: acumulado hasta Diciembre (selector de la pestaña SEP). Fuentes: \"Real hasta\" propio de cada entidad (por defecto Julio). Saldo consolidado: $3.042.954.288.",
+    "Cifras en vista Real (ejecutado). SEP: acumulado hasta Diciembre (selector de la pestaña SEP). Fuentes: \"Real hasta\" propio de cada entidad (por defecto Julio). Saldo consolidado: $3.043.732.065.",
     "📅 Mes de cierre: sin definir (los ingresos de SEP usan Julio)",
     "Total (Real+Proy)",
     "Real",
     "Proyectado",
     "🖨 Exportar PDF",
     "INGRESO",
-    "$6.313.319.145",
+    "$6.314.096.922",
     "SEP + 13 fuentes · Real (ejecutado)",
     "GASTO REMUNERACIONES",
     "$2.727.328.715",
@@ -32664,11 +32664,11 @@
     "$3.270.364.857",
     "Real (ejecutado)",
     "SALDO CONSOLIDADO",
-    "$3.042.954.288",
+    "$3.043.732.065",
     "▲ Superávit",
     "ENTIDADES EN DÉFICIT",
     "19",
-    "suma de SEP y las fuentes · de 759 (saldo Total)",
+    "suma de SEP y las fuentes · de 772 (saldo Total)",
     "Por fuente de financiamiento — haz clic en una tarjeta para ir a su pestaña",
     "🎓",
     "SEP",
@@ -32827,14 +32827,14 @@
     "Contingencia Infra.",
     "▲ Superávit",
     "SALDO REAL (EJECUTADO)",
-    "$3.300.000",
+    "$4.077.777",
     "Ingreso",
-    "5,20 M",
+    "5,98 M",
     "Gasto",
     "1,90 M",
     "Ejecución (Gasto / Ingreso)",
-    "36,5%",
-    "2 de 56 entidades en déficit",
+    "31,8%",
+    "2 de 69 entidades en déficit",
     "💼 Fondos Fijos — control operativo",
     "Abrir control",
     "No participa en el ingreso, gasto, saldo ni déficit consolidados. Gasto aceptado: $0 · Pendiente General: $0 · Pendiente SIGFE: $0.",
@@ -32882,7 +32882,7 @@
     "32,4 M",
     "29,1 M",
     "🏫 Contingencia Infra.",
-    "5,20 M",
+    "5,98 M",
     "1,90 M",
     "Composición del gasto",
     "Remuneraciones",
@@ -32938,7 +32938,7 @@
     "FIGA $387.792.000 $155.873.145 $0 $149.251.290 $305.124.435 $82.667.565 78,7%",
     "Aporte Fiscal Educ. $179.801.000 $75.862.000 $0 $71.993.000 $147.855.000 $31.946.000 82,2%",
     "Aporte Fiscal JUNJI $32.395.000 $24.073.000 $0 $5.049.000 $29.122.000 $3.273.000 89,9%",
-    "Contingencia Infra. $5.200.000 $450.000 $0 $1.450.000 $1.900.000 $3.300.000 36,5%",
+    "Contingencia Infra. $5.977.777 $450.000 $0 $1.450.000 $1.900.000 $4.077.777 31,8%",
     "Evolución mensual consolidada",
     "Ingreso",
     "Gasto",
@@ -32962,7 +32962,7 @@
     "Dic",
     "Ver datos en tabla",
     "Mes Ingreso Gasto Saldo del mes",
-    "Enero $877.294.000 $476.571.750 $400.722.250",
+    "Enero $878.071.777 $476.571.750 $401.500.027",
     "Febrero $855.213.000 $468.548.500 $386.664.500",
     "Marzo $839.704.000 $470.359.817 $369.344.183",
     "Abril $853.248.000 $476.210.750 $377.037.250",
@@ -32974,7 +32974,7 @@
     "Octubre $94.431.429 $61.809.858 $32.621.571",
     "Noviembre $94.431.429 $61.749.858 $32.681.571",
     "Diciembre $94.431.429 $61.759.858 $32.671.571",
-    "Total $6.313.319.145 $3.270.364.857 $3.042.954.288",
+    "Total $6.314.096.922 $3.270.364.857 $3.043.732.065",
     "Atención — entidades con peor saldo",
     "Las 8 entidades en Déficit con el saldo más negativo entre SEP y todas las fuentes (Real (ejecutado)) — 21 en total. Déficit = saldo negativo (en JUNJI, también si el saldo de Operación para B&S es negativo). Clic para abrir su detalle.",
     "JUNJI · GESPARVU 5401006",
@@ -33006,12 +33006,12 @@
     "activo [dashVista=real] = Real"
    ],
    "kpi": [
-    "INGRESO | $6.313.319.145",
+    "INGRESO | $6.314.096.922",
     "GASTO REMUNERACIONES | $2.727.328.715",
     "GASTO HONORARIOS (SUBT. 21) | $0",
     "GASTO BIENES Y SERVICIOS | $543.036.142",
     "GASTO TOTAL | $3.270.364.857",
-    "SALDO CONSOLIDADO | $3.042.954.288",
+    "SALDO CONSOLIDADO | $3.043.732.065",
     "ENTIDADES EN DÉFICIT | 19",
     "card sep: ing=2941061000 rem=1561757145 hon=0 bys=93790567 gas=1655547712 saldo=1285513288",
     "card general: ing=329176000 rem=117746000 hon=0 bys=5407000 gas=123153000 saldo=206023000",
@@ -33026,12 +33026,12 @@
     "card figa: ing=387792000 rem=155873145 hon=0 bys=149251290 gas=305124435 saldo=82667565",
     "card aporte_educ: ing=179801000 rem=75862000 hon=0 bys=71993000 gas=147855000 saldo=31946000",
     "card aporte_junji: ing=32395000 rem=24073000 hon=0 bys=5049000 gas=29122000 saldo=3273000",
-    "card contingencia_infra: ing=5200000 rem=450000 hon=0 bys=1450000 gas=1900000 saldo=3300000"
+    "card contingencia_infra: ing=5977777 rem=450000 hon=0 bys=1450000 gas=1900000 saldo=4077777"
    ],
    "svg": [
-    "1284d80c6b6692"
+    "0971d0195c4312"
    ],
-   "htmlHash": "1fb41fe0fd507f"
+   "htmlHash": "19efb4404d1cfd"
   },
   "compras_conceptos.dashboard.proy": {
    "text": [
@@ -33062,7 +33062,7 @@
     "▲ Superávit",
     "ENTIDADES EN DÉFICIT",
     "19",
-    "suma de SEP y las fuentes · de 759 (saldo Total)",
+    "suma de SEP y las fuentes · de 772 (saldo Total)",
     "Por fuente de financiamiento — haz clic en una tarjeta para ir a su pestaña",
     "🎓",
     "SEP",
@@ -33226,7 +33226,7 @@
     "Gasto",
     "0 M",
     "Sin datos cargados todavía",
-    "2 de 56 entidades en déficit",
+    "2 de 69 entidades en déficit",
     "💼 Fondos Fijos — control operativo",
     "Abrir control",
     "No participa en el ingreso, gasto, saldo ni déficit consolidados. Gasto aceptado: $0 · Pendiente General: $0 · Pendiente SIGFE: $0.",
@@ -33421,7 +33421,7 @@
    "svg": [
     "194c70ef06da74"
    ],
-   "htmlHash": "044804196718c4"
+   "htmlHash": "0e385614fb8cb4"
   },
   "compras_conceptos.of.junji.total": {
    "text": [
@@ -37387,7 +37387,7 @@
     "Honorarios (Subt. 21)",
     "Total (Rem. + Hon. + B&S)",
     "🖨 Exportar PDF",
-    "Consolidado: suma SEP y las 13 fuentes (en SEP el ingreso es real hasta Julio y las remuneraciones hasta el corte de cada RBD). Sin meta: el % se calcula contra el Ingreso anual Total (Real+Proy) de la selección ($10.256.611.735). Corte real/proyectado: \"Real hasta\" de cada entidad — entre Abril y Diciembre (cortes distintos entre entidades).",
+    "Consolidado: suma SEP y las 13 fuentes (en SEP el ingreso es real hasta Julio y las remuneraciones hasta el corte de cada RBD). Sin meta: el % se calcula contra el Ingreso anual Total (Real+Proy) de la selección ($10.257.389.512). Corte real/proyectado: \"Real hasta\" de cada entidad — entre Abril y Diciembre (cortes distintos entre entidades).",
     "% Ejec. Remuneraciones — Real",
     "26,6%",
     "Solo lo ejecutado ($2.727.328.715) sobre el Ingreso anual Total",
@@ -37436,7 +37436,7 @@
     "Nov",
     "Dic",
     "Mes Tipo Ingreso (mes) Gasto Rem. (mes) Δ vs mes ant. % Ejec. Rem. acum. Gasto Hon. (mes) Δ vs mes ant. % Ejec. Hon. acum. Gasto B&S (mes) Δ vs mes ant. % Ejec. B&S acum. % Ejec. Total acum.",
-    "Enero Real $877.294.000 $411.120.000 — 4,0% $0 — 0,0% $65.451.750 — 0,6% 4,6%",
+    "Enero Real $878.071.777 $411.120.000 — 4,0% $0 — 0,0% $65.451.750 — 0,6% 4,6%",
     "Febrero Real $855.213.000 $406.960.000 ▼ $4.160.000 8,0% $0 sin cambio 0,0% $61.588.500 ▼ $3.863.250 1,2% 9,2%",
     "Marzo Real $839.704.000 $397.713.000 ▼ $9.247.000 11,9% $0 sin cambio 0,0% $72.646.817 ▲ $11.058.317 1,9% 13,8%",
     "Abril Real $853.248.000 $403.255.000 ▲ $5.542.000 15,8% $0 sin cambio 0,0% $72.955.750 ▲ $308.933 2,7% 18,4%",
@@ -37468,9 +37468,9 @@
     "% Ejec. Total — Real+Proy a diciembre | 53,6%"
    ],
    "svg": [
-    "0eed218735120d"
+    "128456f1b6ce68"
    ],
-   "htmlHash": "1f2986fcc89370"
+   "htmlHash": "0c03d45de298a3"
   },
   "compras_conceptos.rep.vz.fuentes": {
    "text": [
@@ -37653,14 +37653,14 @@
   "honorarios_fuentes.dashboard.total": {
    "text": [
     "Panel principal — resumen por fuente de financiamiento",
-    "Cifras en vista Total (Real+Proy). SEP: acumulado hasta Diciembre (selector de la pestaña SEP). Fuentes: \"Real hasta\" propio de cada entidad (por defecto Julio). Saldo consolidado: $4.723.329.443.",
+    "Cifras en vista Total (Real+Proy). SEP: acumulado hasta Diciembre (selector de la pestaña SEP). Fuentes: \"Real hasta\" propio de cada entidad (por defecto Julio). Saldo consolidado: $4.724.107.220.",
     "📅 Mes de cierre: sin definir (los ingresos de SEP usan Julio)",
     "Total (Real+Proy)",
     "Real",
     "Proyectado",
     "🖨 Exportar PDF",
     "INGRESO",
-    "$10.224.410.305",
+    "$10.225.188.082",
     "SEP + 13 fuentes · Total (Real+Proy)",
     "GASTO REMUNERACIONES",
     "$4.594.896.850",
@@ -37675,11 +37675,11 @@
     "$5.501.080.862",
     "Total (Real+Proy)",
     "SALDO CONSOLIDADO",
-    "$4.723.329.443",
+    "$4.724.107.220",
     "▲ Superávit",
     "ENTIDADES EN DÉFICIT",
     "26",
-    "suma de SEP y las fuentes · de 759 (saldo Total)",
+    "suma de SEP y las fuentes · de 772 (saldo Total)",
     "Por fuente de financiamiento — haz clic en una tarjeta para ir a su pestaña",
     "🎓",
     "SEP",
@@ -37841,14 +37841,14 @@
     "Contingencia Infra.",
     "▲ Superávit",
     "SALDO TOTAL (REAL+PROY)",
-    "$3.070.000",
+    "$3.847.777",
     "Ingreso",
-    "5,20 M",
+    "5,98 M",
     "Gasto",
     "2,13 M",
     "Ejecución (Gasto / Ingreso)",
-    "41,0%",
-    "2 de 56 entidades en déficit",
+    "35,6%",
+    "2 de 69 entidades en déficit",
     "💼 Fondos Fijos — control operativo",
     "Abrir control",
     "No participa en el ingreso, gasto, saldo ni déficit consolidados. Gasto aceptado: $200.000 · Pendiente General: $0 · Pendiente SIGFE: $200.000.",
@@ -37896,7 +37896,7 @@
     "55,5 M",
     "50,1 M",
     "🏫 Contingencia Infra.",
-    "5,20 M",
+    "5,98 M",
     "2,13 M",
     "Composición del gasto",
     "Remuneraciones",
@@ -37955,7 +37955,7 @@
     "FIGA $390.242.000 $156.453.145 $465.000 $149.341.290 $306.259.435 $83.982.565 78,5%",
     "Aporte Fiscal Educ. $361.884.000 $150.063.430 $515.000 $144.575.570 $295.154.000 $66.730.000 81,6%",
     "Aporte Fiscal JUNJI $55.534.290 $41.267.995 $375.000 $8.434.005 $50.077.000 $5.457.290 90,2%",
-    "Contingencia Infra. $5.200.000 $450.000 $230.000 $1.450.000 $2.130.000 $3.070.000 41,0%",
+    "Contingencia Infra. $5.977.777 $450.000 $230.000 $1.450.000 $2.130.000 $3.847.777 35,6%",
     "Evolución mensual consolidada",
     "Ingreso",
     "Gasto",
@@ -37979,7 +37979,7 @@
     "Dic",
     "Ver datos en tabla",
     "Mes Ingreso Gasto Saldo del mes",
-    "Enero $886.639.000 $481.904.750 $404.734.250",
+    "Enero $887.416.777 $481.904.750 $405.512.027",
     "Febrero $851.453.000 $467.902.500 $383.550.500",
     "Marzo $835.846.000 $470.285.817 $365.560.183",
     "Abril $849.729.000 $474.216.750 $375.512.250",
@@ -37991,7 +37991,7 @@
     "Octubre $850.737.861 $452.729.859 $398.008.002",
     "Noviembre $850.737.861 $452.589.859 $398.148.002",
     "Diciembre $850.737.861 $453.399.859 $397.338.002",
-    "Total $10.224.410.305 $5.501.080.862 $4.723.329.443",
+    "Total $10.225.188.082 $5.501.080.862 $4.724.107.220",
     "Atención — entidades con peor saldo",
     "Las 8 entidades en Déficit con el saldo más negativo entre SEP y todas las fuentes (Total (Real+Proy)) — 26 en total. Déficit = saldo negativo (en JUNJI, también si el saldo de Operación para B&S es negativo). Clic para abrir su detalle.",
     "JUNJI · GESPARVU 5404002",
@@ -38030,12 +38030,12 @@
     "activo [dashVista=total] = Total (Real+Proy)"
    ],
    "kpi": [
-    "INGRESO | $10.224.410.305",
+    "INGRESO | $10.225.188.082",
     "GASTO REMUNERACIONES | $4.594.896.850",
     "GASTO HONORARIOS (SUBT. 21) | $35.485.000",
     "GASTO BIENES Y SERVICIOS | $870.699.012",
     "GASTO TOTAL | $5.501.080.862",
-    "SALDO CONSOLIDADO | $4.723.329.443",
+    "SALDO CONSOLIDADO | $4.724.107.220",
     "ENTIDADES EN DÉFICIT | 26",
     "card sep: ing=5060664595 rem=2731906570 hon=17840000 bys=186005567 gas=2935752137 saldo=2124912458",
     "card general: ing=565001715 rem=201850285 hon=3430000 bys=17257000 gas=222537285 saldo=342464430",
@@ -38050,24 +38050,24 @@
     "card figa: ing=390242000 rem=156453145 hon=465000 bys=149341290 gas=306259435 saldo=83982565",
     "card aporte_educ: ing=361884000 rem=150063430 hon=515000 bys=144575570 gas=295154000 saldo=66730000",
     "card aporte_junji: ing=55534290 rem=41267995 hon=375000 bys=8434005 gas=50077000 saldo=5457290",
-    "card contingencia_infra: ing=5200000 rem=450000 hon=230000 bys=1450000 gas=2130000 saldo=3070000"
+    "card contingencia_infra: ing=5977777 rem=450000 hon=230000 bys=1450000 gas=2130000 saldo=3847777"
    ],
    "svg": [
-    "181a987b39ec05"
+    "1d973ecc4d1e84"
    ],
-   "htmlHash": "11a25b21925c8f"
+   "htmlHash": "0b7210343d108f"
   },
   "honorarios_fuentes.dashboard.real": {
    "text": [
     "Panel principal — resumen por fuente de financiamiento",
-    "Cifras en vista Real (ejecutado). SEP: acumulado hasta Diciembre (selector de la pestaña SEP). Fuentes: \"Real hasta\" propio de cada entidad (por defecto Julio). Saldo consolidado: $3.022.815.288.",
+    "Cifras en vista Real (ejecutado). SEP: acumulado hasta Diciembre (selector de la pestaña SEP). Fuentes: \"Real hasta\" propio de cada entidad (por defecto Julio). Saldo consolidado: $3.023.593.065.",
     "📅 Mes de cierre: sin definir (los ingresos de SEP usan Julio)",
     "Total (Real+Proy)",
     "Real",
     "Proyectado",
     "🖨 Exportar PDF",
     "INGRESO",
-    "$6.299.989.145",
+    "$6.300.766.922",
     "SEP + 13 fuentes · Real (ejecutado)",
     "GASTO REMUNERACIONES",
     "$2.714.913.715",
@@ -38082,11 +38082,11 @@
     "$3.277.173.857",
     "Real (ejecutado)",
     "SALDO CONSOLIDADO",
-    "$3.022.815.288",
+    "$3.023.593.065",
     "▲ Superávit",
     "ENTIDADES EN DÉFICIT",
     "26",
-    "suma de SEP y las fuentes · de 759 (saldo Total)",
+    "suma de SEP y las fuentes · de 772 (saldo Total)",
     "Por fuente de financiamiento — haz clic en una tarjeta para ir a su pestaña",
     "🎓",
     "SEP",
@@ -38248,14 +38248,14 @@
     "Contingencia Infra.",
     "▲ Superávit",
     "SALDO REAL (EJECUTADO)",
-    "$3.150.000",
+    "$3.927.777",
     "Ingreso",
-    "5,20 M",
+    "5,98 M",
     "Gasto",
     "2,05 M",
     "Ejecución (Gasto / Ingreso)",
-    "39,4%",
-    "2 de 56 entidades en déficit",
+    "34,3%",
+    "2 de 69 entidades en déficit",
     "💼 Fondos Fijos — control operativo",
     "Abrir control",
     "No participa en el ingreso, gasto, saldo ni déficit consolidados. Gasto aceptado: $200.000 · Pendiente General: $0 · Pendiente SIGFE: $200.000.",
@@ -38303,7 +38303,7 @@
     "32,4 M",
     "29,3 M",
     "🏫 Contingencia Infra.",
-    "5,20 M",
+    "5,98 M",
     "2,05 M",
     "Composición del gasto",
     "Remuneraciones",
@@ -38362,7 +38362,7 @@
     "FIGA $387.792.000 $155.873.145 $225.000 $149.251.290 $305.349.435 $82.442.565 78,7%",
     "Aporte Fiscal Educ. $179.801.000 $75.862.000 $395.000 $71.993.000 $148.250.000 $31.551.000 82,5%",
     "Aporte Fiscal JUNJI $32.395.000 $24.073.000 $150.000 $5.049.000 $29.272.000 $3.123.000 90,4%",
-    "Contingencia Infra. $5.200.000 $450.000 $150.000 $1.450.000 $2.050.000 $3.150.000 39,4%",
+    "Contingencia Infra. $5.977.777 $450.000 $150.000 $1.450.000 $2.050.000 $3.927.777 34,3%",
     "Evolución mensual consolidada",
     "Ingreso",
     "Gasto",
@@ -38386,7 +38386,7 @@
     "Dic",
     "Ver datos en tabla",
     "Mes Ingreso Gasto Saldo del mes",
-    "Enero $886.639.000 $481.754.750 $404.884.250",
+    "Enero $887.416.777 $481.754.750 $405.662.027",
     "Febrero $851.453.000 $467.902.500 $383.550.500",
     "Marzo $835.846.000 $470.135.817 $365.710.183",
     "Abril $849.729.000 $473.851.750 $375.877.250",
@@ -38398,7 +38398,7 @@
     "Octubre $94.431.429 $61.889.858 $32.541.571",
     "Noviembre $94.431.429 $61.749.858 $32.681.571",
     "Diciembre $94.431.429 $62.559.858 $31.871.571",
-    "Total $6.299.989.145 $3.277.173.857 $3.022.815.288",
+    "Total $6.300.766.922 $3.277.173.857 $3.023.593.065",
     "Atención — entidades con peor saldo",
     "Las 8 entidades en Déficit con el saldo más negativo entre SEP y todas las fuentes (Real (ejecutado)) — 28 en total. Déficit = saldo negativo (en JUNJI, también si el saldo de Operación para B&S es negativo). Clic para abrir su detalle.",
     "JUNJI · GESPARVU 5401006",
@@ -38430,12 +38430,12 @@
     "activo [dashVista=real] = Real"
    ],
    "kpi": [
-    "INGRESO | $6.299.989.145",
+    "INGRESO | $6.300.766.922",
     "GASTO REMUNERACIONES | $2.714.913.715",
     "GASTO HONORARIOS (SUBT. 21) | $24.030.000",
     "GASTO BIENES Y SERVICIOS | $538.230.142",
     "GASTO TOTAL | $3.277.173.857",
-    "SALDO CONSOLIDADO | $3.022.815.288",
+    "SALDO CONSOLIDADO | $3.023.593.065",
     "ENTIDADES EN DÉFICIT | 26",
     "card sep: ing=2941061000 rem=1561757145 hon=13390000 bys=93790567 gas=1668937712 saldo=1272123288",
     "card general: ing=329876000 rem=117746000 hon=1640000 bys=5672000 gas=125058000 saldo=204818000",
@@ -38450,12 +38450,12 @@
     "card figa: ing=387792000 rem=155873145 hon=225000 bys=149251290 gas=305349435 saldo=82442565",
     "card aporte_educ: ing=179801000 rem=75862000 hon=395000 bys=71993000 gas=148250000 saldo=31551000",
     "card aporte_junji: ing=32395000 rem=24073000 hon=150000 bys=5049000 gas=29272000 saldo=3123000",
-    "card contingencia_infra: ing=5200000 rem=450000 hon=150000 bys=1450000 gas=2050000 saldo=3150000"
+    "card contingencia_infra: ing=5977777 rem=450000 hon=150000 bys=1450000 gas=2050000 saldo=3927777"
    ],
    "svg": [
-    "1b6ef4d70aad6c"
+    "1c12ebd1ab7a1d"
    ],
-   "htmlHash": "1baa940c1f0db0"
+   "htmlHash": "0d702ac078b1b0"
   },
   "honorarios_fuentes.dashboard.proy": {
    "text": [
@@ -38486,7 +38486,7 @@
     "▲ Superávit",
     "ENTIDADES EN DÉFICIT",
     "26",
-    "suma de SEP y las fuentes · de 759 (saldo Total)",
+    "suma de SEP y las fuentes · de 772 (saldo Total)",
     "Por fuente de financiamiento — haz clic en una tarjeta para ir a su pestaña",
     "🎓",
     "SEP",
@@ -38650,7 +38650,7 @@
     "Gasto",
     "0,08 M",
     "Hay gasto pero no hay ingreso cargado",
-    "2 de 56 entidades en déficit",
+    "2 de 69 entidades en déficit",
     "💼 Fondos Fijos — control operativo",
     "Abrir control",
     "No participa en el ingreso, gasto, saldo ni déficit consolidados. Gasto aceptado: $200.000 · Pendiente General: $0 · Pendiente SIGFE: $200.000.",
@@ -38846,7 +38846,7 @@
    "svg": [
     "092bd0c6dcd2ea"
    ],
-   "htmlHash": "14d3660da6e909"
+   "htmlHash": "0ca8fe6c3c5489"
   },
   "honorarios_fuentes.of.general.total": {
    "text": [
@@ -46562,7 +46562,7 @@
     "Honorarios (Subt. 21)",
     "Total (Rem. + Hon. + B&S)",
     "🖨 Exportar PDF",
-    "Consolidado: suma SEP y las 13 fuentes (en SEP el ingreso es real hasta Julio y las remuneraciones hasta el corte de cada RBD). Sin meta: el % se calcula contra el Ingreso anual Total (Real+Proy) de la selección ($10.224.410.305). Corte real/proyectado: \"Real hasta\" de cada entidad — entre Abril y Diciembre (cortes distintos entre entidades). Honorarios (Subt. 21): boletas siempre reales y proyección siempre proyectada; en las fuentes son una línea propia de gasto (sin 70/30).",
+    "Consolidado: suma SEP y las 13 fuentes (en SEP el ingreso es real hasta Julio y las remuneraciones hasta el corte de cada RBD). Sin meta: el % se calcula contra el Ingreso anual Total (Real+Proy) de la selección ($10.225.188.082). Corte real/proyectado: \"Real hasta\" de cada entidad — entre Abril y Diciembre (cortes distintos entre entidades). Honorarios (Subt. 21): boletas siempre reales y proyección siempre proyectada; en las fuentes son una línea propia de gasto (sin 70/30).",
     "% Ejec. Remuneraciones — Real",
     "26,6%",
     "Solo lo ejecutado ($2.714.913.715) sobre el Ingreso anual Total",
@@ -46611,9 +46611,9 @@
     "Nov",
     "Dic",
     "Mes Tipo Ingreso (mes) Gasto Rem. (mes) Δ vs mes ant. % Ejec. Rem. acum. Gasto Hon. (mes) Δ vs mes ant. % Ejec. Hon. acum. Gasto B&S (mes) Δ vs mes ant. % Ejec. B&S acum. % Ejec. Total acum.",
-    "Enero Real $886.639.000 $410.907.000 — 4,0% $5.450.000 — 0,1% $65.547.750 — 0,6% 4,7%",
+    "Enero Real $887.416.777 $410.907.000 — 4,0% $5.450.000 — 0,1% $65.547.750 — 0,6% 4,7%",
     "Febrero Real $851.453.000 $405.003.000 ▼ $5.904.000 8,0% $1.975.000 ▼ $3.475.000 0,1% $60.924.500 ▼ $4.623.250 1,2% 9,3%",
-    "Marzo Real $835.846.000 $395.754.000 ▼ $9.249.000 11,9% $2.630.000 ▲ $655.000 0,1% $71.901.817 ▲ $10.977.317 1,9% 13,9%",
+    "Marzo Real $835.846.000 $395.754.000 ▼ $9.249.000 11,8% $2.630.000 ▲ $655.000 0,1% $71.901.817 ▲ $10.977.317 1,9% 13,9%",
     "Abril Real $849.729.000 $400.938.000 ▲ $5.184.000 15,8% $1.145.000 ▼ $1.485.000 0,1% $72.133.750 ▲ $231.933 2,6% 18,5%",
     "Mayo Mixto $853.075.000 $381.505.000 ▼ $19.433.000 19,5% $1.695.000 ▲ $550.000 0,1% $72.207.750 ▲ $74.000 3,4% 23,0%",
     "Junio Mixto $832.416.000 $371.164.000 ▼ $10.341.000 23,1% $10.305.000 ▲ $8.610.000 0,2% $62.666.750 ▼ $9.541.000 4,0% 27,3%",
@@ -46621,7 +46621,7 @@
     "Agosto Mixto $850.237.861 $372.262.570 ▲ $4.349.570 30,4% $1.835.000 ▼ $20.000 0,3% $78.327.289 ▲ $4.707.039 5,5% 36,1%",
     "Septiembre Mixto $850.737.861 $372.362.570 ▲ $100.000 34,0% $1.850.000 ▲ $15.000 0,3% $78.482.289 ▲ $155.000 6,2% 40,5%",
     "Octubre Mixto $850.737.861 $372.362.570 sin cambio 37,7% $2.035.000 ▲ $185.000 0,3% $78.332.289 ▼ $150.000 7,0% 44,9%",
-    "Noviembre Mixto $850.737.861 $372.362.570 sin cambio 41,3% $1.955.000 ▼ $80.000 0,3% $78.272.289 ▼ $60.000 7,8% 49,4%",
+    "Noviembre Mixto $850.737.861 $372.362.570 sin cambio 41,3% $1.955.000 ▼ $80.000 0,3% $78.272.289 ▼ $60.000 7,7% 49,4%",
     "Diciembre Mixto $850.737.861 $372.362.570 sin cambio 44,9% $2.755.000 ▲ $800.000 0,3% $78.282.289 ▲ $10.000 8,5% 53,8%"
    ],
    "campos": [
@@ -46643,9 +46643,9 @@
     "% Ejec. Total — Real+Proy a diciembre | 53,8%"
    ],
    "svg": [
-    "0e02f04702ee7e"
+    "017ac53db9b236"
    ],
-   "htmlHash": "143066a3da08c1"
+   "htmlHash": "05639dcb9b7f65"
   },
   "honorarios_fuentes.rep.vz.general-junji": {
    "text": [
@@ -46917,7 +46917,7 @@
     "▲ Superávit",
     "ENTIDADES EN DÉFICIT",
     "14",
-    "suma de SEP y las fuentes · de 759 (saldo Total)",
+    "suma de SEP y las fuentes · de 772 (saldo Total)",
     "Por fuente de financiamiento — haz clic en una tarjeta para ir a su pestaña",
     "🎓",
     "SEP",
@@ -47082,7 +47082,7 @@
     "Gasto",
     "0 M",
     "Sin datos cargados todavía",
-    "0 de 56 entidades en déficit",
+    "0 de 69 entidades en déficit",
     "💼 Fondos Fijos — control operativo",
     "Abrir control",
     "No participa en el ingreso, gasto, saldo ni déficit consolidados. Gasto aceptado: $0 · Pendiente General: $0 · Pendiente SIGFE: $0.",
@@ -47282,7 +47282,7 @@
    "svg": [
     "08fbea481f5724"
    ],
-   "htmlHash": "1a979dba54c9b2"
+   "htmlHash": "1efd7cc29c0051"
   },
   "junji_rem.dashboard.real": {
    "text": [
@@ -47313,7 +47313,7 @@
     "▲ Superávit",
     "ENTIDADES EN DÉFICIT",
     "14",
-    "suma de SEP y las fuentes · de 759 (saldo Total)",
+    "suma de SEP y las fuentes · de 772 (saldo Total)",
     "Por fuente de financiamiento — haz clic en una tarjeta para ir a su pestaña",
     "🎓",
     "SEP",
@@ -47478,7 +47478,7 @@
     "Gasto",
     "0 M",
     "Sin datos cargados todavía",
-    "0 de 56 entidades en déficit",
+    "0 de 69 entidades en déficit",
     "💼 Fondos Fijos — control operativo",
     "Abrir control",
     "No participa en el ingreso, gasto, saldo ni déficit consolidados. Gasto aceptado: $0 · Pendiente General: $0 · Pendiente SIGFE: $0.",
@@ -47674,7 +47674,7 @@
    "svg": [
     "096321e12499ce"
    ],
-   "htmlHash": "034baabfe18ba7"
+   "htmlHash": "0403b385d16198"
   },
   "junji_rem.dashboard.proy": {
    "text": [
@@ -47705,7 +47705,7 @@
     "▲ Superávit",
     "ENTIDADES EN DÉFICIT",
     "14",
-    "suma de SEP y las fuentes · de 759 (saldo Total)",
+    "suma de SEP y las fuentes · de 772 (saldo Total)",
     "Por fuente de financiamiento — haz clic en una tarjeta para ir a su pestaña",
     "🎓",
     "SEP",
@@ -47869,7 +47869,7 @@
     "Gasto",
     "0 M",
     "Sin datos cargados todavía",
-    "0 de 56 entidades en déficit",
+    "0 de 69 entidades en déficit",
     "💼 Fondos Fijos — control operativo",
     "Abrir control",
     "No participa en el ingreso, gasto, saldo ni déficit consolidados. Gasto aceptado: $0 · Pendiente General: $0 · Pendiente SIGFE: $0.",
@@ -48064,7 +48064,7 @@
    "svg": [
     "18f7040530581e"
    ],
-   "htmlHash": "066040cac6272f"
+   "htmlHash": "1c4eb42d12c163"
   },
   "junji_rem.of.junji.total": {
    "text": [
@@ -50967,7 +50967,7 @@
    ],
    "printWrap": [],
    "visibleLineas": 366,
-   "visibleSha1": "cdd06de209f0f0c7f771b4c54754e1395f43ef21"
+   "visibleSha1": "6e875ff34f5c6550ba024d4a39eeef3871f75821"
   },
   "print.ejecucion-sep-1128": {
    "kind": "impresion",
@@ -60408,7 +60408,7 @@
    ],
    "printWrap": [],
    "visibleLineas": 366,
-   "visibleSha1": "11fc08d7564ca4d02f3bd86659324213b1a3d534"
+   "visibleSha1": "fa2a3d7526a3635e6f8b6bd08aaa20b93c208913"
   },
   "jardines.exp.vz.fuentes.csv": {
    "filename": "visualizador_fuente_2026-08-19.csv",
@@ -62004,7 +62004,7 @@
    ],
    "printWrap": [],
    "visibleLineas": 366,
-   "visibleSha1": "dbf323b8555120b3c8fde765dd551222a4e5fba4"
+   "visibleSha1": "e53eb0c8ad2e678daed686ff09544c3fa18060cc"
   },
   "compras_conceptos.exp.vz.fuentes.csv": {
    "filename": "visualizador_fuente_2026-08-19.csv",
@@ -63692,7 +63692,7 @@
    ],
    "printWrap": [],
    "visibleLineas": 368,
-   "visibleSha1": "609d81aee08a110bf292dd8298806cd903d6e67c"
+   "visibleSha1": "83aac9e98e10d468d807808a8d4a01d0f4a0439b"
   },
   "honorarios_fuentes.exp.vz.general-junji.csv": {
    "filename": "visualizador_fuente_2026-08-19.csv",
@@ -66229,7 +66229,7 @@
    ],
    "printWrap": [],
    "visibleLineas": 373,
-   "visibleSha1": "68f9226512fbf04b846790c9903ef458f03cb176"
+   "visibleSha1": "ee3ed7a218e0d48b16ea66bb16eedf26c4bd032c"
   },
   "junji_rem.exp.vz.junji.csv": {
    "filename": "visualizador_fuente_2026-08-19.csv",

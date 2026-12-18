@@ -62,6 +62,8 @@ await correrSpec('honorarios_series', async (t) => {
   await page.click('#ejecFuenteChips .of-chip[data-ejec-fuente="consolidado"]');
   await h.waitIdle();
   t.eq((await lineas()).length, 4, '% Ejecución Consolidado: también 4 líneas');
+  // El clon de impresión del PDF pedido antes (mismo id) puede seguir en el DOM unos instantes: esperar a que quede solo la tabla viva.
+  await page.waitForFunction(() => document.querySelectorAll('#ejecTbody').length === 1, null, { timeout: 15000 });
   const filasC = await page.evaluate(() => Array.from(document.querySelectorAll('#ejecTbody tr')).map(tr => Array.from(tr.children).map(td => td.textContent.trim())));
   const honMes = filasC.map(r => leerCLP(r[6]));
   t.ok(honMes.every(v => Number.isFinite(v)), 'Consolidado: los 12 meses de «Gasto Hon. (mes)» son números');

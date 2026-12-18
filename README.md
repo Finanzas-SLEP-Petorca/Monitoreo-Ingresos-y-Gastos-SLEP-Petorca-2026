@@ -829,7 +829,7 @@ escolar (Plan de Reactivación Educativa)», glosas 06 y 07 (Solicitud N° 862).
   principal) se usa el nombre corto **«Contingencia Infra.»** con el ícono 🏫.
 - **Ingreso**: una sola línea (`incomeShape: 'single'`). **Bienes y Servicios por concepto** (`bysMode: 'concepto'`): montos mensuales «sin documento» por concepto y «Registro de compras»
   por documento con un concepto en vez del código de cuenta, como Subt. 31 / FAEP / Aportes. Sin código SUPEREDUC (`codigoSupereduc: null`): no se rinde por el libro de compras.
-- **Universo `rbd_ac`**: los 55 RBD + la fila AC; **sin jardines infantiles** (es infraestructura escolar; no es de JUNJI).
+- **Universo `rbd_ac_gesparvu`**: los 55 RBD + la fila AC + los 13 jardines infantiles (69 entidades), a pedido del usuario (como FAEP, Subt. 31 y FIGA).
 - **Honorarios por concepto** (como las demás fuentes sin Plan de Cuentas) y Remuneraciones con la línea estándar de las fuentes por concepto (puede quedar en $0).
 - Estado, KPIs, % Ejecución, Visualizador, Reporte personalizado, Atención, consolidado y exportaciones: igual que las otras fuentes `single` + `concepto`. Parte en $0: ninguna cifra
   existente cambia. Los datos viven en el mismo documento de cada entidad, `otras_fuentes.contingencia_infra.{…}` (no cambia `firestore.rules`).

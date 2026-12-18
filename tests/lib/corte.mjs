@@ -26,7 +26,7 @@ export const FUENTES = [
   { key: 'figa', label: 'FIGA', corto: 'FIGA', universo: 'rbd_ac_gesparvu' },
   { key: 'aporte_educ', label: 'Aporte Fiscal Extraord. Educación', corto: 'Aporte Fiscal Educ.', universo: 'rbd_ac' },
   { key: 'aporte_junji', label: 'Aporte Fiscal Extraord. JUNJI', corto: 'Aporte Fiscal JUNJI', universo: 'gesparvu' },
-  { key: 'contingencia_infra', label: 'Contingencia para mantención y reparación de infraestructura Escolar (Plan de Reactivación Educativa)', corto: 'Contingencia Infra.', universo: 'rbd_ac' },
+  { key: 'contingencia_infra', label: 'Contingencia para mantención y reparación de infraestructura Escolar (Plan de Reactivación Educativa)', corto: 'Contingencia Infra.', universo: 'rbd_ac_gesparvu' },
 ];
 // Universos de entidades de las fuentes: 'rbd_ac' (55 RBD + AC), 'gesparvu' (13 jardines) y 'rbd_ac_gesparvu' (los tres, en ese orden: FAEP y FIGA desde «ajustes de fuentes»).
 // Es lo que debe listar cada pestaña y de lo que participa cada documento; se calcula aquí, sin pasar por el código del panel.
