@@ -335,6 +335,7 @@ const NOMBRES_TAB = {
   'asig. familiar': 'of-asignacion_familiar', asignacion_familiar: 'of-asignacion_familiar', 'fondos fijos': 'of-fondos_fijos', fondos_fijos: 'of-fondos_fijos',
   'aporte educ.': 'of-aporte_educ', aporte_educ: 'of-aporte_educ', 'aporte educ': 'of-aporte_educ',
   'aporte junji': 'of-aporte_junji', aporte_junji: 'of-aporte_junji',
+  'contingencia infra.': 'of-contingencia_infra', 'contingencia infra': 'of-contingencia_infra', contingencia_infra: 'of-contingencia_infra',
   '% ejecución': 'ejecucion', '% ejecucion': 'ejecucion', ejecucion: 'ejecucion', 'ejecución': 'ejecucion',
   reportes: 'reportes',
 };
