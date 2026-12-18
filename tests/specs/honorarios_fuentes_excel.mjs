@@ -28,6 +28,7 @@ const HOJAS = {
   junji: ['ING_OPERACION', 'ING_HOMOLOGACION', 'ING_CARRERA_DOCENTE_PARVULARIA', 'ING_BDL', 'REM_OPERACION', 'REM_HOMOLOGACION', 'REM_CARRERA_DOCENTE_PARVULARIA', 'REM_BDL', 'COMPRAS', 'BYS_ITEMS', 'HONORARIOS', 'HON_PROYECCION', 'META'],
   faep: ['INGRESO', 'REMUNERACIONES', 'COMPRAS', 'BYS_ITEMS', 'HONORARIOS', 'HON_PROYECCION', 'META'], figa: ['INGRESO', 'REMUNERACIONES', 'COMPRAS', 'BYS_ITEMS', 'HONORARIOS', 'HON_PROYECCION', 'META'],
   aporte_educ: ['INGRESO', 'REMUNERACIONES', 'COMPRAS', 'BYS_ITEMS', 'HONORARIOS', 'HON_PROYECCION', 'META'], aporte_junji: ['INGRESO', 'REMUNERACIONES', 'COMPRAS', 'BYS_ITEMS', 'HONORARIOS', 'HON_PROYECCION', 'META'],
+  contingencia_infra: ['INGRESO', 'REMUNERACIONES', 'COMPRAS', 'BYS_ITEMS', 'HONORARIOS', 'HON_PROYECCION', 'META'],
 };
 const exportar = async (h, disparar) => { const dl = await capturarDescarga(h.page, disparar); return { ...dl, libro: await leerXlsx(h.page, dl.buffer) }; };
 async function importar(h, inputSelector, dl) {

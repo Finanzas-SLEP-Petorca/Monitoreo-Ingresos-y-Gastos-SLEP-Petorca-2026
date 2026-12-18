@@ -23,11 +23,11 @@ La barra de pestañas va en tres grupos, siempre en este orden:
    se llamaba "Panel principal": la tabla "Estado por RBD" con la regla 70/30; conserva todo su contenido).
 2. **Fuentes de financiamiento** (una pestaña por fuente, sin selector): General, PIE, Mantenimiento,
    Pro-Retención, JUNJI, FAEP, Subt. 31, Recup. LLMM, Asig. Familiar, **💼 Fondos Fijos** (control operativo: no es una fuente de
-   financiamiento, ver «Fondos Fijos»), FIGA, Aporte Educ. y Aporte JUNJI. Son **12 fuentes** más la pestaña de Fondos Fijos.
+   financiamiento, ver «Fondos Fijos»), FIGA, Aporte Educ., Aporte JUNJI y **🏫 Contingencia Infra.** Son **13 fuentes** más la pestaña de Fondos Fijos.
 3. **Análisis**: 📉 % Ejecución y 📈 Reportes (siempre al final).
 
 Los rótulos de las fuentes son cortos (General, PIE, Mantenimiento, Pro-Retención, JUNJI, FAEP, Subt. 31, Recup. LLMM, Asig. Familiar,
-Fondos Fijos, FIGA, Aporte Educ. y Aporte JUNJI; el nombre completo está en el `title` de cada botón y en el título de su pestaña). Con las 17
+Fondos Fijos, FIGA, Aporte Educ., Aporte JUNJI y Contingencia Infra.; el nombre completo está en el `title` de cada botón y en el título de su pestaña). Con las 18
 pestañas la barra ya no cabe en una sola fila a todos los anchos: envuelve por grupos y, de 760 px hacia abajo, hace scroll horizontal (ver abajo). En pantallas más angostas la barra
 envuelve por grupos (y el grupo de fuentes se parte en varias líneas si hace falta) y, desde 760 px o menos,
 pasa a una sola fila con scroll horizontal propio: el borde que tiene más pestañas ocultas se difumina para
@@ -43,7 +43,7 @@ hacia abajo. A 1440 px o más el diseño es el mismo de siempre.
 #### % Ejecución por fuente
 
 La pestaña **% Ejecución** tiene una fila de botones para elegir la fuente: **SEP** (comportamiento de
-siempre, contra la meta 70/30), las fuentes con gasto (11 de las 12: **Recuperación LLMM**, que es solo de ingresos, no tiene serie de ejecución) y **Consolidado** (SEP + las 12). Para las fuentes que no son
+siempre, contra la meta 70/30), las fuentes con gasto (12 de las 13: **Recuperación LLMM**, que es solo de ingresos, no tiene serie de ejecución) y **Consolidado** (SEP + las 13). Para las fuentes que no son
 SEP no hay meta ni techo, así que el % de ejecución se define **sobre el Ingreso anual Total (Real+Proy)** de
 la selección (suma de sus líneas de ingreso: 4 en JUNJI —Operación, Homologación, Carrera Docente Parvularia y BDL—, 2 en General y PIE —Ingreso + Ingreso Carrera Docente—):
 
@@ -71,12 +71,12 @@ NINGUNO (mes > el mayor) y **Mixto** entre medio — es decir, cuando la selecci
 remuneraciones de un mismo RBD tienen cortes distintos (p. ej. ingresos hasta agosto y remuneraciones hasta julio: agosto sale "Mixto"). El
 Reporte personalizado, que colorea celda por celda, deja sin color la que mezcla ambos tipos.
 
-El **Panel principal** resume SEP + las 12 fuentes de un vistazo (todo en tiempo real, sin cargar nada aparte):
+El **Panel principal** resume SEP + las 13 fuentes de un vistazo (todo en tiempo real, sin cargar nada aparte):
 
 - **Chips Total (Real+Proy) / Real / Proyectado**: cambian todas las cifras y gráficos de la pantalla.
 - **Franja consolidada**: Ingreso, Gasto Remuneraciones, Gasto Bienes y Servicios, Gasto Total, Saldo y
-  entidades en déficit (suma de SEP y las 12 fuentes; siempre sobre el Total, ver "Estado de una entidad"). La franja y los gráficos NO incluyen Fondos Fijos.
-- **Una tarjeta por fuente** (13: SEP y las 12 fuentes): saldo destacado (verde/rojo con ▲/▼ y etiqueta, nunca solo color), Ingreso
+  entidades en déficit (suma de SEP y las 13 fuentes; siempre sobre el Total, ver "Estado de una entidad"). La franja y los gráficos NO incluyen Fondos Fijos.
+- **Una tarjeta por fuente** (14: SEP y las 13 fuentes): saldo destacado (verde/rojo con ▲/▼ y etiqueta, nunca solo color), Ingreso
   vs. Gasto en mini barras, % de ejecución (Gasto/Ingreso, con barra de progreso) y "N de M entidades en
   déficit". **Clic (o Enter/Espacio) en una tarjeta abre la pestaña de esa fuente.** Las cifras coinciden
   exactamente con las tarjetas KPI de la pestaña correspondiente en la misma vista (para SEP, "Ingreso" =
@@ -124,11 +124,11 @@ que tanto la pantalla de login como el panel interno compartan la misma paleta.
 El panel se puede usar sin ratón y con lector de pantalla. Qué hay y cómo se comprueba:
 
 - **Estructura de la página.** `<header>` (banner), `<nav aria-label="Secciones del panel">` con la barra de pestañas y un único `<main>` que
-  contiene los 17 paneles. Los cuatro diálogos (detalle por RBD, detalle de una fuente, detalle de Fondos Fijos y "❓ Cómo usar") cuelgan fuera de la zona principal
+  contiene los 18 paneles. Los cuatro diálogos (detalle por RBD, detalle de una fuente, detalle de Fondos Fijos y "❓ Cómo usar") cuelgan fuera de la zona principal
   (si el de Fondos Fijos quedara dentro de ella, no se podría inertizar el fondo).
 - **Pestañas** (patrón WAI-ARIA *tabs*). Los tres grupos (Inicio / Fuentes de financiamiento / Análisis) son `role="tablist"`; cada pestaña es
   `role="tab"` con `aria-selected` y `aria-controls`, y cada panel `role="tabpanel"` con `aria-labelledby`. Solo la pestaña activa está en el orden de
-  **Tab** (las otras 16 tienen `tabindex="-1"`). Con el foco en la barra: **← / →** pasan a la pestaña vecina **y la abren** (las 17 forman una sola
+  **Tab** (las otras 17 tienen `tabindex="-1"`). Con el foco en la barra: **← / →** pasan a la pestaña vecina **y la abren** (las 18 forman una sola
   secuencia aunque estén en tres grupos; del final se vuelve al principio), **Inicio / Fin** van a la primera / última, **Enter** o **Espacio** también
   activan. Al abrir una pestaña desde una tarjeta del Panel principal, el foco pasa a esa pestaña (antes se perdía).
 - **Diálogos modales.** Cada uno es `role="dialog" aria-modal="true"` con nombre (su título). Al abrirlo el foco entra al botón **✕ Cerrar**, **Tab /
@@ -430,7 +430,7 @@ El mismo bloque «Honorarios (Subt. 21)» de SEP (fila mensual de boletas siempr
 
 ### Cargar un Excel en una fuente = REEMPLAZO TOTAL (el panel es un espejo exacto del Excel)
 
-**Alcance:** las 12 fuentes de financiamiento (Subv. General, PIE, Mantenimiento, Pro-Retención, JUNJI, FAEP, Subt. 31, Recuperación LLMM, Asignación Familiar, FIGA y los dos Aportes
+**Alcance:** las 13 fuentes de financiamiento (Subv. General, PIE, Mantenimiento, Pro-Retención, JUNJI, FAEP, Subt. 31, Recuperación LLMM, Asignación Familiar, FIGA y los dos Aportes
 Fiscales), **el importador de SEP** («⬆ Importar Excel» de la pestaña principal) **y el de Fondos Fijos** («⬆ Importar Control Fondos Fijos»). Los tres usan la **misma maquinaria** (plan,
 resumen de control, `writeBatch` con `mergeFields`, respaldo + «Deshacer», cuadratura, «Vaciar»); solo cambia el mapa «hoja → campos» (secciones siguientes).
 
@@ -563,14 +563,14 @@ Cada tabla del detalle por RBD marca sus columnas de mes en verde ("Real") o nar
   `13`, `null`, `7,5`…) equivale a "sin definir".
 - **Corte efectivo del ingreso de un RBD** = su `ingreso_real_hasta_mes` si es válido → el mes de cierre global si está
   definido → `DATA.n_meses` (hoy 7 = julio, constante embebida en `index.html`). **Mientras no se defina nada, las cifras son exactamente las de antes.**
-  Remuneraciones y las 12 fuentes mantienen su propio corte (por defecto `DATA.n_meses`): el mes de cierre solo mueve el
+  Remuneraciones y las 13 fuentes mantienen su propio corte (por defecto `DATA.n_meses`): el mes de cierre solo mueve el
   default de los **ingresos de SEP** sin corte propio.
 - **Control en la pestaña SEP** (arriba de las tarjetas KPI): "📅 Mes de cierre: Septiembre · fijado por … el …" (o "sin definir" mientras nadie lo fije). Solo quien
   está en `ADMIN_EMAILS` ve además el selector **"Cambiar a:"** y el botón **"Aplicar a todas las entidades"**; el resto
   lo ve como texto de solo lectura. Cambiar el selector guarda en `_meta` y **no toca ningún corte explícito** de una entidad.
 - **"Aplicar a todas las entidades"** (solo admin, como "Migrar DC"): pide confirmación mostrando cuántas entidades
   cambian y por origen (SEP — Ingresos, SEP — Remuneraciones y cada fuente) y fija el mes de cierre en todas: `ingreso_real_hasta_mes`
-  y `rem.real_hasta_mes` de SEP y `otras_fuentes.{fuente}.real_hasta_mes` de las 12 fuentes (cada entidad en las fuentes de su
+  y `rem.real_hasta_mes` de SEP y `otras_fuentes.{fuente}.real_hasta_mes` de las 13 fuentes (cada entidad en las fuentes de su
   universo: RBD + AC; GESPARVU en JUNJI y Aporte JUNJI; los tres en FAEP, Subt. 31, Recuperación LLMM y FIGA; RBD + GESPARVU en Asignación Familiar). Solo escribe lo que cambia (un ingreso sin corte propio ya sigue
   al cierre, así que no recibe campo), un `set` con `merge:true` por documento, en `writeBatch` de a lo más 400 operaciones
   (cada documento cuenta 2: el `set` y el `serverTimestamp` de la auditoría; hasta 200 documentos por lote); la pantalla se
@@ -620,7 +620,7 @@ Es la última pestaña de la barra y tiene dos vistas, que se eligen con los chi
 
 **Visualizador (multi-fuente).** Consolida **todas las fuentes de financiamiento** al estilo del
 Visualizador de la plataforma de Rendición de Cuentas de SUPEREDUC (Manual, Cap. VII): filtros por
-Fuente (SEP + las 12 fuentes, chips con "Todas / Ninguna") y por Entidad (55 RBD, "AC" y los 13
+Fuente (SEP + las 13 fuentes, chips con "Todas / Ninguna") y por Entidad (55 RBD, "AC" y los 13
 GESPARVU —jardines infantiles—, con buscador; al elegir solo AC o solo GESPARVU quedan únicamente las fuentes
 cuyo universo los incluye), un panel **Saldo disponible** (Ingresos − Gastos) y dos tablas
 expandibles, **Ingresos** y **Gastos**, con columnas **Real / Proyectado / Total**:
@@ -641,7 +641,7 @@ expandibles, **Ingresos** y **Gastos**, con columnas **Real / Proyectado / Total
   fuente coinciden con las tarjetas del Panel principal y de cada pestaña.
 
 **Reporte personalizado.** Cruce **entidad × concepto × mes(es)** con coloreo real/proyectado por
-celda, ahora para **SEP y las 12 fuentes de financiamiento**:
+celda, ahora para **SEP y las 13 fuentes de financiamiento**:
 
 - **Entidades**: los 55 RBD + "AC — Administración Central" + los 13 GESPARVU, en la misma lista
   (agrupada con encabezados, con buscador y Todos/Ninguno; todas marcadas por defecto). Un par
@@ -679,9 +679,9 @@ acumulado hasta el mes" de la pestaña SEP, que solo afecta a las tarjetas KPI (
 ### Pestaña "Otras Fuentes"
 
 Primer paso de una ampliación mayor: hacer el seguimiento de fuentes de financiamiento distintas
-de SEP. Hoy son 12: Subvención General, PIE, Subvención de Apoyo al Mantenimiento («Mantenimiento»), Subvención Pro-Retención,
-JUNJI, FAEP, Subtítulo 31 (Proyectos), Recuperación Licencias Médicas, Asignación Familiar, FIGA, Aporte Fiscal Extraordinario Educación y Aporte Fiscal Extraordinario JUNJI
-(estos dos últimos van como fuentes separadas a pedido del usuario; Subt. 31, Recuperación LLMM y Asignación Familiar se agregaron después, ver «Fuentes agregadas»). A diferencia de SEP, estas fuentes **no tienen marco anual ni meta 70/30** —
+de SEP. Hoy son 13: Subvención General, PIE, Subvención de Apoyo al Mantenimiento («Mantenimiento»), Subvención Pro-Retención,
+JUNJI, FAEP, Subtítulo 31 (Proyectos), Recuperación Licencias Médicas, Asignación Familiar, FIGA, Aporte Fiscal Extraordinario Educación, Aporte Fiscal Extraordinario JUNJI y Contingencia para mantención y reparación de infraestructura Escolar
+(estos dos últimos van como fuentes separadas a pedido del usuario; Subt. 31, Recuperación LLMM, Asignación Familiar y Contingencia Infra. se agregaron después, ver «Fuentes agregadas»). A diferencia de SEP, estas fuentes **no tienen marco anual ni meta 70/30** —
 el seguimiento es simplemente Ingreso vs. Gasto por fuente, con un Estado de solo dos valores
 (Superávit/Déficit; ver "Estado de una entidad").
 
@@ -818,6 +818,23 @@ AC) y tiene una sola línea de Ingreso (a diferencia de la fuente JUNJI, que tie
 - **Lectura tolerante**: todos esos campos se leen con `mesesDesde` / `num` / `objetoPlano` (texto numérico → número; nulos, objetos, arreglos y textos → 0) y no tumban el documento ni escriben nada.
 - **Universo**: lo guardado fuera del universo de la fuente se ignora al leer y una fila fuera de él en un Excel se rechaza con aviso (ver `universo`).
 
+### Contingencia para mantención y reparación de infraestructura Escolar (Plan de Reactivación Educativa)
+
+Fuente número 13 (`contingencia_infra`, pestaña **🏫 Contingencia Infra.**, tarjeta «Contingencia Infra.» en el Panel principal). Es una transferencia de la
+Dirección de Educación Pública: Partida 09, Capítulo 17, Programa 02, Subtítulo 24, Ítem 03, Asignación 062 «Contingencia para mantención y reparación de infraestructura
+escolar (Plan de Reactivación Educativa)», glosas 06 y 07 (Solicitud N° 862). Decisiones que se tomaron al agregarla (cámbialas en `FUENTES_OTRAS` / `DASH_META` / `EJEC_FUENTES` si no calzan):
+
+- **Nombre**: el nombre oficial completo («Contingencia para mantención y reparación de infraestructura Escolar (Plan de Reactivación Educativa)») va en el título del panel, en el
+  tooltip de la pestaña y de la tarjeta, y en los textos largos; en la barra de pestañas y en los espacios cortos (chips de % Ejecución, Visualizador, Reportes, tarjeta del Panel
+  principal) se usa el nombre corto **«Contingencia Infra.»** con el ícono 🏫.
+- **Ingreso**: una sola línea (`incomeShape: 'single'`). **Bienes y Servicios por concepto** (`bysMode: 'concepto'`): montos mensuales «sin documento» por concepto y «Registro de compras»
+  por documento con un concepto en vez del código de cuenta, como Subt. 31 / FAEP / Aportes. Sin código SUPEREDUC (`codigoSupereduc: null`): no se rinde por el libro de compras.
+- **Universo `rbd_ac`**: los 55 RBD + la fila AC; **sin jardines infantiles** (es infraestructura escolar; no es de JUNJI).
+- **Honorarios por concepto** (como las demás fuentes sin Plan de Cuentas) y Remuneraciones con la línea estándar de las fuentes por concepto (puede quedar en $0).
+- Estado, KPIs, % Ejecución, Visualizador, Reporte personalizado, Atención, consolidado y exportaciones: igual que las otras fuentes `single` + `concepto`. Parte en $0: ninguna cifra
+  existente cambia. Los datos viven en el mismo documento de cada entidad, `otras_fuentes.contingencia_infra.{…}` (no cambia `firestore.rules`).
+- Excel de la fuente: hojas `INGRESO`, `REMUNERACIONES`, `COMPRAS`, `BYS_ITEMS`, `HONORARIOS`, `HON_PROYECCION` y `META`; carga con reemplazo total como el resto.
+
 ### Fondos Fijos (control operativo)
 
 Pestaña 💼 **Fondos Fijos** (entre Asig. Familiar y FIGA): **no es una fuente de financiamiento ni genera ingreso**; controla los anticipos de cada RBD y GESPARVU (68 entidades; **AC no es entidad de Fondos Fijos**) y concilia su rendición con
@@ -866,7 +883,7 @@ con el mismo criterio que las remuneraciones de SEP:
   que devuelve `{ real, proy, total }` (cada uno `{ ingreso, rem, bys, gasto, saldo }`) más
   `nEntidades / nDeficit / nSuperavit`; por entidad el desglose es `of.rp`.
 
-**Importar / exportar.** Cada una de las 12 pestañas de fuente tiene su propia fila de botones, igual
+**Importar / exportar.** Cada una de las 13 pestañas de fuente tiene su propia fila de botones, igual
 criterio que la pestaña SEP pero leyendo/escribiendo `otras_fuentes` en vez de los datos de SEP:
 
 - **⬇ Compras SUPEREDUC (CSV)** — solo en las 4 fuentes `bysMode:'compras'` (no en JUNJI/FAEP/Subt. 31/
@@ -973,15 +990,15 @@ el catálogo SEP, la coherencia de Adm. Central y la revisión visual de las 8 p
 
 ### Estado de una entidad: una sola regla (L-07 / L-08)
 
-Una única función, `estadoDeEntidad(recurso, gasto, conRiesgo)`, decide el Estado de **SEP y de las 12 fuentes** (antes SEP lo decidía con el % ya
+Una única función, `estadoDeEntidad(recurso, gasto, conRiesgo)`, decide el Estado de **SEP y de las 13 fuentes** (antes SEP lo decidía con el % ya
 redondeado a 1 decimal y las fuentes con el signo del saldo, así que un mismo caso salía distinto). Trabaja con montos en pesos enteros y **sin
 redondear ningún porcentaje**: los % que se muestran siguen redondeados a 1 decimal, pero no deciden nada.
 
 | Estado | Regla | Dónde existe |
 |---|---|---|
-| **Déficit** | el saldo es negativo (gasto total > recurso total). Un saldo de exactamente $0 **no** es déficit; recurso $0 con gasto > $0 sí | SEP y las 12 fuentes |
+| **Déficit** | el saldo es negativo (gasto total > recurso total). Un saldo de exactamente $0 **no** es déficit; recurso $0 con gasto > $0 sí | SEP y las 13 fuentes |
 | **Riesgo** | no es déficit y gasto / recurso ≥ 90 % **exacto** (se compara `gasto × 10 ≥ recurso × 9`, sin punto flotante); sin recurso no hay cociente | solo SEP |
-| **Superávit** | todo lo demás (también recurso $0 sin gasto) | SEP y las 12 fuentes |
+| **Superávit** | todo lo demás (también recurso $0 sin gasto) | SEP y las 13 fuentes |
 
 - **SEP**: recurso = Ingreso SEP (Preferente + Prioritario) + Carrera Docente; gasto = remuneraciones + Bienes y Servicios (compras + proyección), año completo
   (Real + Proy). Un 99,996 % se muestra "100,0 %" pero es **Riesgo** (no Déficit); un 89,999 % se muestra "90,0 %" y es **Superávit**; un 100 % exacto (saldo $0)
@@ -1075,7 +1092,7 @@ en una colección propia y separada (`sep_carga_rbd`) que no comparte datos con 
 - **Modelo de datos**: un documento por entidad en `sep_carga_rbd/{id}` —cada RBD de `DATA.registros` (55), `AC` (Administración Central) y cada GESPARVU
   (13)— con los campos `rbd`, `nombre`, `ingreso_items` (Preferente / Prioritario / Carrera Docente, cada uno `{item, meses, total}`),
   `ingreso_real_hasta_mes` (corte propio de ingresos, opcional), `rem` (`meses`, `total`, `real_hasta_mes`), `bys_proyeccion.items.{código}`
-  (proyección de B&S por cuenta), `compras.{id}` (Subt. 22/29 de SEP), `otras_fuentes.{fuente}` (las 12 fuentes: ingreso/s —`ingreso`, `ingreso_carrera_docente` en General / PIE, `ingreso_llmm_*` en Recuperación LLMM—, `gasto_rem`, `compras` (con `codigo`, o con `concepto` en las 5 fuentes por concepto, donde conviven con `bys_items`),
+  (proyección de B&S por cuenta), `compras.{id}` (Subt. 22/29 de SEP), `otras_fuentes.{fuente}` (las 13 fuentes: ingreso/s —`ingreso`, `ingreso_carrera_docente` en General / PIE, `ingreso_llmm_*` en Recuperación LLMM—, `gasto_rem`, `compras` (con `codigo`, o con `concepto` en las 5 fuentes por concepto, donde conviven con `bys_items`),
   `bys_proy_items`, `real_hasta_mes`), `fondos_fijos` (control operativo de los RBD y GESPARVU, ver «Fondos Fijos»), `lastModifiedBy` y `lastModifiedAt`. El antiguo `agregado.items` ya no se guarda (el B&S por ítem y mes se deriva de
   las compras); los totales nunca se leen de Firestore, siempre se recalculan. Más un documento `sep_carga_rbd/_meta`
   con la lista compartida de conceptos de gasto (`items_22`, `items_29`, que el panel ignora) y el **mes de cierre global**
