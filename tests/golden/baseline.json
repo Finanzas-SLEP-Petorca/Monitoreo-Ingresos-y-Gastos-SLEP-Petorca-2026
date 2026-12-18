@@ -5,7 +5,7 @@
   "html_bajo_prueba": "árbol de trabajo (index.html)",
   "html_sha1": "7090338fbc3820a770eca74dd3d1b024d375f0d7",
   "fixture_sha1": "ecc4594e51c6ceb6cd125835198a76ae771228d4",
-  "fixture_cierre_sha1": "e6985d28c8af66c6111f2aff39fad7d40935c6fa",
+  "fixture_cierre_sha1": "1d903c1a5d3d7c01233d07b07406b50720a2cd7a",
   "fixture": {
    "generado_por": "tests/fixtures/generate.mjs",
    "nota": "Fixture sintético determinista (PRNG con semilla fija). No contiene cifras reales.",
@@ -11719,7 +11719,7 @@
    "text": [
     "Panel principal — resumen por fuente de financiamiento",
     "Cifras en vista Total (Real+Proy). SEP: acumulado hasta Diciembre (selector de la pestaña SEP). Fuentes: \"Real hasta\" propio de cada entidad (por defecto Julio; el mes de cierre es Septiembre, se aplica con \"Aplicar a todas las entidades\"). Saldo consolidado: $4.711.932.583.",
-    "📅 Mes de cierre: Septiembre · ⚠ 21 entidades con corte distinto al cierre global Ver en la pestaña SEP",
+    "📅 Mes de cierre: Septiembre · ⚠ 8 entidades con corte distinto al cierre global Ver en la pestaña SEP",
     "Total (Real+Proy)",
     "Real",
     "Proyectado",
@@ -12113,13 +12113,13 @@
    "svg": [
     "1fbad05d170a2d"
    ],
-   "htmlHash": "17afe08df86072"
+   "htmlHash": "03101efca7ed95"
   },
   "cierre.dashboard.real": {
    "text": [
     "Panel principal — resumen por fuente de financiamiento",
     "Cifras en vista Real (ejecutado). SEP: acumulado hasta Diciembre (selector de la pestaña SEP). Fuentes: \"Real hasta\" propio de cada entidad (por defecto Julio; el mes de cierre es Septiembre, se aplica con \"Aplicar a todas las entidades\"). Saldo consolidado: $3.603.376.003.",
-    "📅 Mes de cierre: Septiembre · ⚠ 21 entidades con corte distinto al cierre global Ver en la pestaña SEP",
+    "📅 Mes de cierre: Septiembre · ⚠ 8 entidades con corte distinto al cierre global Ver en la pestaña SEP",
     "Total (Real+Proy)",
     "Real",
     "Proyectado",
@@ -12505,13 +12505,13 @@
    "svg": [
     "0be143417811f7"
    ],
-   "htmlHash": "14947fde14e359"
+   "htmlHash": "16bc787c16a18d"
   },
   "cierre.dashboard.proy": {
    "text": [
     "Panel principal — resumen por fuente de financiamiento",
     "Cifras en vista Proyectado. SEP: acumulado hasta Diciembre (selector de la pestaña SEP). Fuentes: \"Real hasta\" propio de cada entidad (por defecto Julio; el mes de cierre es Septiembre, se aplica con \"Aplicar a todas las entidades\"). Saldo consolidado: $1.108.556.580.",
-    "📅 Mes de cierre: Septiembre · ⚠ 21 entidades con corte distinto al cierre global Ver en la pestaña SEP",
+    "📅 Mes de cierre: Septiembre · ⚠ 8 entidades con corte distinto al cierre global Ver en la pestaña SEP",
     "Total (Real+Proy)",
     "Real",
     "Proyectado",
@@ -12900,7 +12900,7 @@
    "svg": [
     "1d88b961162924"
    ],
-   "htmlHash": "053136ecf1e6fa"
+   "htmlHash": "04229ad381fd45"
   },
   "cierre.sep": {
    "text": [
@@ -12911,7 +12911,7 @@
     "· fijado por Wilson Rojas el 20/10/2026 a las 11:30 (hora Chile)",
     "Cambiar a:",
     "Aplicar a todas las entidades",
-    "⚠ 21 entidades con corte distinto al cierre global (Septiembre)",
+    "⚠ 8 entidades con corte distinto al cierre global (Septiembre)",
     "Entidad Fuente Corte actual Detalle",
     "RBD 1121 — LICEO PULMAHUE DE LA LIGUA SEP — Ingresos Agosto Abrir detalle",
     "RBD 1121 — LICEO PULMAHUE DE LA LIGUA SEP — Remuneraciones Julio Abrir detalle",
@@ -12921,19 +12921,6 @@
     "RBD 1121 — LICEO PULMAHUE DE LA LIGUA Subv. General Julio Abrir detalle",
     "GESPARVU 5402002 — RINCONCITO JUNJI Junio Abrir detalle",
     "Administración Central FAEP Diciembre Abrir detalle",
-    "GESPARVU 5402002 — RINCONCITO Contingencia Infra. Julio Abrir detalle",
-    "GESPARVU 5402004 — SANTA MARTA Contingencia Infra. Julio Abrir detalle",
-    "GESPARVU 5401006 — EL CARMEN CUNCUNITA Contingencia Infra. Julio Abrir detalle",
-    "GESPARVU 5401007 — HUMBERTO BASULTO Contingencia Infra. Julio Abrir detalle",
-    "GESPARVU 5401005 — MANITOS DE ANGEL Contingencia Infra. Julio Abrir detalle",
-    "GESPARVU 5401004 — MANITOS DE COLORES Contingencia Infra. Julio Abrir detalle",
-    "GESPARVU 5401003 — PULMAHUE Contingencia Infra. Julio Abrir detalle",
-    "GESPARVU 5401002 — SANTA TERESA Contingencia Infra. Julio Abrir detalle",
-    "GESPARVU 5403002 — BARQUITO DE PAPEL Contingencia Infra. Julio Abrir detalle",
-    "GESPARVU 5403001 — RAYITO DE SOL Contingencia Infra. Julio Abrir detalle",
-    "GESPARVU 5404001 — LAMPARITA Contingencia Infra. Julio Abrir detalle",
-    "GESPARVU 5404003 — MIS PRIMEROS PASOS Contingencia Infra. Julio Abrir detalle",
-    "GESPARVU 5404002 — MUNDO DE PEQUES Contingencia Infra. Julio Abrir detalle",
     "El mes de cierre es el corte Real/Proyectado por defecto de los ingresos de SEP (cada RBD puede tener el suyo en su detalle). Remuneraciones y las fuentes conservan su propio corte; solo un administrador puede cambiar el mes de cierre y fijarlo de una vez en todas las entidades.",
     "▾",
     "REAL (EJECUTADO)",
@@ -13178,7 +13165,7 @@
     "Datos a revisar | 0",
     "⚠ Gasto SEP sin marco | 1"
    ],
-   "htmlHash": "19cd7d29cd27c9"
+   "htmlHash": "13a5dc99d3e9b0"
   },
   "cierre.modal.sep.1121": {
    "text": [
@@ -56485,8 +56472,8 @@
     "410906 · COMBUSTIBLE Y PEAJES Factura exenta electrónica 6450 2026-01-03 2026-01-21 Gasto de prueba 1121-3 76.123.456-7 Librería Central Ltda. $1.935.000 $2.302.650 DC_344 DC_344",
     "Ingreso SEP se divide en 3 filas — Preferente y Prioritario traen enero a julio reales (Liquidación Web Subvenciones Mineduc, por RBD) y agosto a diciembre parten como proyección editable (promedio de esos 7 meses); el selector \"Ingresos reales hasta\" (arriba de la tabla de ingresos) marca hasta qué mes el ingreso se considera Real — por defecto, el mes de cierre de la pestaña SEP — y de ahí en adelante es proyección; Carrera Docente parte en $0 y la completas tú mes a mes. Carrera Docente es de uso exclusivo en remuneraciones, así que se suma completa a la meta de remuneraciones (no al 30% de B&S). Remuneraciones parte en $0 en todos los meses — cárgala tú mes a mes, y el selector \"reales hasta\" de esa fila marca desde qué mes son solo una proyección tuya (no afecta ningún cálculo, es solo para que se vea claro). El total de \"Preferente\"+\"Prioritario\" alimenta \"Ingreso SEP anual\". Bienes y Servicios (Gasto B&S) = compras reales (Subt.22+Subt.29, siempre reales, se cargan como \"Registro de compras\" más abajo) + \"Bienes y Servicios (Proyección)\": puedes agregar cualquier cantidad de ítems (elegidos de la misma lista de cuentas que las compras) con su propia proyección mensual, siempre proyectada, que se SUMA al total de compras de cada mes (no lo reemplaza) — sirve para estimar gasto de meses que todavía no tienen compras documentadas, ya clasificado por ítem."
    ],
-   "visibleLineas": 274,
-   "visibleSha1": "c410c3eb0f54e86d4f622d6d8ed03b1ba8f696ea"
+   "visibleLineas": 261,
+   "visibleSha1": "8df8fb3a0fdd7fb1017f0411daa1462c342f55ab"
   },
   "cierre.print.sep.fila.1128": {
    "kind": "impresion",
@@ -56740,8 +56727,8 @@
     "410906 · COMBUSTIBLE Y PEAJES Documento extranjero 3747 2026-07-17 2026-07-24 Gasto de prueba 1128-1 96.555.444-3 Servicios Integrales Petorca $601.000 $715.190 DOC-1128-1",
     "Ingreso SEP se divide en 3 filas — Preferente y Prioritario traen enero a julio reales (Liquidación Web Subvenciones Mineduc, por RBD) y agosto a diciembre parten como proyección editable (promedio de esos 7 meses); el selector \"Ingresos reales hasta\" (arriba de la tabla de ingresos) marca hasta qué mes el ingreso se considera Real — por defecto, el mes de cierre de la pestaña SEP — y de ahí en adelante es proyección; Carrera Docente parte en $0 y la completas tú mes a mes. Carrera Docente es de uso exclusivo en remuneraciones, así que se suma completa a la meta de remuneraciones (no al 30% de B&S). Remuneraciones parte en $0 en todos los meses — cárgala tú mes a mes, y el selector \"reales hasta\" de esa fila marca desde qué mes son solo una proyección tuya (no afecta ningún cálculo, es solo para que se vea claro). El total de \"Preferente\"+\"Prioritario\" alimenta \"Ingreso SEP anual\". Bienes y Servicios (Gasto B&S) = compras reales (Subt.22+Subt.29, siempre reales, se cargan como \"Registro de compras\" más abajo) + \"Bienes y Servicios (Proyección)\": puedes agregar cualquier cantidad de ítems (elegidos de la misma lista de cuentas que las compras) con su propia proyección mensual, siempre proyectada, que se SUMA al total de compras de cada mes (no lo reemplaza) — sirve para estimar gasto de meses que todavía no tienen compras documentadas, ya clasificado por ítem."
    ],
-   "visibleLineas": 274,
-   "visibleSha1": "c410c3eb0f54e86d4f622d6d8ed03b1ba8f696ea"
+   "visibleLineas": 261,
+   "visibleSha1": "8df8fb3a0fdd7fb1017f0411daa1462c342f55ab"
   },
   "cierre.exp.vz.sep.csv": {
    "filename": "visualizador_fuente_2026-08-19.csv",

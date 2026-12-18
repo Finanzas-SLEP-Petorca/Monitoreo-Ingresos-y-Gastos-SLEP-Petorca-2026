@@ -323,7 +323,7 @@ const docsCierre = JSON.parse(JSON.stringify(docs));
 {
   // Subt. 31 y Recuperación LLMM (RBD + AC + jardines) y Asignación Familiar (RBD + jardines, sin AC) son las fuentes nuevas de `main`: sus documentos también quedan con el corte «Aplicar a todas».
   const KEYS_RBD_AC = ['general', 'pie', 'mantenimiento', 'prorretencion', 'faep', 'subt31_proyectos', 'recuperacion_llmm', 'figa', 'aporte_educ', 'contingencia_infra'];
-  const KEYS_GESPARVU = ['junji', 'aporte_junji', 'faep', 'subt31_proyectos', 'recuperacion_llmm', 'asignacion_familiar', 'figa']; // los jardines también son entidades de FAEP, FIGA y las fuentes nuevas
+  const KEYS_GESPARVU = ['junji', 'aporte_junji', 'faep', 'subt31_proyectos', 'recuperacion_llmm', 'asignacion_familiar', 'figa', 'contingencia_infra']; // los jardines también son entidades de FAEP, FIGA y las fuentes nuevas
   const fijaFuentes = (id, keys) => {
     const d = docsCierre[id];
     d.otras_fuentes = d.otras_fuentes || {};
