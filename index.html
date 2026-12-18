@@ -1824,13 +1824,13 @@ var o=[];var l=Array.isArray(e);for(f=n.s.c;f<=n.e.c;++f)s[f]=ya(f);for(var c=n.
 
         <h4>4. Pestañas de las otras fuentes de financiamiento</h4>
         <p>Cada fuente tiene su propia pestaña, con una fila por entidad (RBD, "AC" para Administración Central, o GESPARVU, los
-        jardines infantiles: JUNJI y Aporte Fiscal JUNJI solo los jardines; FAEP, Subtítulo 31, Recuperación LLMM y FIGA, los RBD, AC y los jardines; Asignación Familiar, los RBD y los jardines, sin AC; General, PIE, Mantenimiento, Pro-Retención, Aporte Fiscal Educación y Contingencia Infra., los RBD y AC), las mismas tarjetas Real / Proyectado / Total y el control "Real hasta el mes".
+        jardines infantiles: JUNJI y Aporte Fiscal JUNJI solo los jardines; FAEP, Subtítulo 31, Recuperación LLMM, FIGA y Contingencia Infra., los RBD, AC y los jardines; Asignación Familiar, los RBD y los jardines, sin AC; General, PIE, Mantenimiento, Pro-Retención, y Aporte Fiscal Educación, los RBD y AC), las mismas tarjetas Real / Proyectado / Total y el control "Real hasta el mes".
         A diferencia de SEP no tienen meta 70/30: el Estado solo indica Superávit o Déficit (Déficit = saldo negativo; en JUNJI también si el saldo de Operación para B&S es negativo). En JUNJI el ingreso tiene cuatro líneas: Operación (financia Remuneraciones y B&S) y
         Homologación, Carrera Docente Parvularia y Bono Desempeño Laboral (BDL), que financian solo Remuneraciones; las cuatro suman al ingreso total. El gasto de Remuneraciones también tiene cuatro líneas (Gasto Remuneraciones Operación, Homologación, Carrera Docente Parvularia y BDL; lo que había en la antigua fila única quedó en Operación): cada línea restringida muestra su saldo propio y el exceso sobre su ingreso se carga a Operación. El saldo de Operación para B&S es Ingreso Operación − Gasto Rem. Operación − exceso − B&S (los honorarios no entran). Cada fila trae botones
         para descargar su Excel (⬇ XLS), su CSV y su PDF individual (🖨), y arriba hay botones para importar y
         exportar toda la fuente.</p>
         <p><strong>Fuentes agregadas.</strong> <strong>Subtítulo 31 (Proyectos)</strong> se sigue como Ingreso vs. Gasto (Remuneraciones, Honorarios y Bienes y Servicios por concepto), igual que FAEP.
-        <strong>Contingencia para mantención y reparación de infraestructura Escolar (Plan de Reactivación Educativa)</strong> (pestaña «Contingencia Infra.») es una transferencia de la Dirección de Educación Pública (Partida 09, Capítulo 17, Programa 02, Subtítulo 24, Ítem 03, Asignación 062): se sigue como Ingreso vs. Gasto, solo para los establecimientos (RBD) y AC, sin jardines infantiles, con Bienes y Servicios por concepto.
+        <strong>Contingencia para mantención y reparación de infraestructura Escolar (Plan de Reactivación Educativa)</strong> (pestaña «Contingencia Infra.») es una transferencia de la Dirección de Educación Pública (Partida 09, Capítulo 17, Programa 02, Subtítulo 24, Ítem 03, Asignación 062): se sigue como Ingreso vs. Gasto, para los establecimientos (RBD), AC y los jardines infantiles, con Bienes y Servicios por concepto.
         <strong>Asignación Familiar</strong> registra Ingresos Percibidos y gasto <em>solo</em> en Remuneraciones y Honorarios: no tiene Bienes y Servicios (ni tabla de compras). <strong>Recuperación Licencias Médicas</strong> es
         una fuente solo de ingresos, con tres líneas (Isapres, FONASA y SIL): no tiene gastos asociados y su saldo es el ingreso recuperado. En <strong>Subv. General y PIE</strong> el ingreso suma dos líneas: «Ingreso» y
         «Ingreso Carrera Docente» (aparte del Ingreso Carrera Docente SEP, que sigue dentro del ingreso SEP).</p>
@@ -2576,7 +2576,7 @@ const FUENTES_OTRAS = [
   { key: 'figa', label: 'FIGA', incomeShape: 'single', bysMode: 'concepto', universo: 'rbd_ac_gesparvu', codigoSupereduc: null },
   { key: 'aporte_educ', label: 'Aporte Fiscal Extraord. Educación', incomeShape: 'single', bysMode: 'concepto', universo: 'rbd_ac', codigoSupereduc: null },
   { key: 'aporte_junji', label: 'Aporte Fiscal Extraord. JUNJI', incomeShape: 'single', bysMode: 'concepto', universo: 'gesparvu', codigoSupereduc: null },
-  { key: 'contingencia_infra', label: 'Contingencia para mantención y reparación de infraestructura Escolar (Plan de Reactivación Educativa)', incomeShape: 'single', bysMode: 'concepto', universo: 'rbd_ac', codigoSupereduc: null },
+  { key: 'contingencia_infra', label: 'Contingencia para mantención y reparación de infraestructura Escolar (Plan de Reactivación Educativa)', incomeShape: 'single', bysMode: 'concepto', universo: 'rbd_ac_gesparvu', codigoSupereduc: null },
 ];
 const FUENTES_OTRAS_BY_KEY = {};
 FUENTES_OTRAS.forEach(f => { FUENTES_OTRAS_BY_KEY[f.key] = f; });

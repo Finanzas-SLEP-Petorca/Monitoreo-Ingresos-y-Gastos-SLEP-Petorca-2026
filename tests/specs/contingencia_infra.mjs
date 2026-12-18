@@ -1,12 +1,12 @@
 // contingencia_infra — la fuente «Contingencia para mantención y reparación de infraestructura Escolar (Plan de Reactivación Educativa)»
 // (key `contingencia_infra`, corto «Contingencia Infra.», ícono 🏫; transferencia DEP: Partida 09, Cap. 17, Prog. 02, Subt. 24, Ítem 03, Asig. 062).
-// Decisiones: ingreso de 1 línea, B&S por concepto (con «Registro de compras» por concepto), universo RBD + AC (SIN jardines), honorarios por concepto, sin código SUPEREDUC.
+// Decisiones: ingreso de 1 línea, B&S por concepto (con «Registro de compras» por concepto), universo RBD + AC + 13 jardines, honorarios por concepto, sin código SUPEREDUC.
 // Fixture `honorarios_fuentes` (trae datos de la fuente) contra el cálculo independiente de tests/lib/honorarios_fuentes.mjs MÁS cifras escritas a mano (no salen de ningún código):
 //   1121 (Real hasta julio, Superávit): ingreso 5.000.000 · rem 300.000 · B&S 400.000 sin documento + 600.000 y 100.000 documentados = 1.100.000 · honorarios 150.000 + proyección 4×20.000 = 230.000
 //        → gasto 1.630.000, saldo 3.370.000;  1122 (Déficit): ingreso 200.000, rem 150.000, B&S 300.000 → saldo -250.000;  AC (Déficit): B&S 50.000 sin ingreso → saldo -50.000.
 //   1. pestaña: botón accesible (texto corto + ícono, título completo), panel con el nombre oficial completo, sin desbordes a 1100 px
-//   2. universo = 55 RBD + AC (56 filas), sin jardines; lo guardado en un jardín no se lee
-//   3. tarjetas (3 vistas) y filas = cálculo independiente + cifras a mano; «2 de 56 entidades en déficit»
+//   2. universo = 55 RBD + AC + 13 jardines (69 filas); el ingreso 777.777 del jardín 5402002 sí se lee
+//   3. tarjetas (3 vistas) y filas = cálculo independiente + cifras a mano; «2 de 69 entidades en déficit»
 //   4. modal de una entidad: registro de compras por concepto y bloque de honorarios por concepto
 //   5. carga por Excel con reemplazo total: exportar → importar idempotente, y un archivo nuevo reemplaza lo de la hoja (la ausente se conserva)
 //   6. no altera SEP ni las demás fuentes; el Panel principal y el consolidado la suman (y el % Ejecución la ofrece)
@@ -62,11 +62,11 @@ await correrSpec('contingencia_infra', async (t) => {
 
   // ================================================================ 2. universo
   const ids = await page.evaluate((k) => Array.from(document.querySelectorAll(`#otrasFuentesTbody-${k} tr[data-rbd]`)).map(tr => tr.dataset.rbd), KEY);
-  t.eq(ids, [...RBD_IDS, 'AC'], '2) 56 filas: los 55 RBD + AC (SIN jardines)');
-  t.ok(GESPARVU_IDS.every(g => !ids.includes(g)), '2) ningún GESPARVU');
-  t.eq(Object.keys(esp.porId).map(String).sort(), [...RBD_IDS, 'AC'].map(String).sort(), '2) (oráculo) el universo es rbd_ac');
+  t.eq(ids, [...RBD_IDS, 'AC', ...GESPARVU_IDS], '2) 69 filas: los 55 RBD + AC + los 13 jardines');
+  t.ok(GESPARVU_IDS.every(g => ids.includes(g)), '2) están los 13 GESPARVU');
+  t.eq(Object.keys(esp.porId).map(String).sort(), [...RBD_IDS, 'AC', ...GESPARVU_IDS].map(String).sort(), '2) (oráculo) el universo es rbd_ac_gesparvu');
   const filas = await leerFilas(page, KEY);
-  t.ok(((docs['5402002'].otras_fuentes || {})[KEY] || {}).ingreso.total === 777777 && !filas['5402002'], '2) el ingreso 777.777 guardado en el documento de un jardín (fuera del universo) no se lee ni crea fila');
+  t.ok(((docs['5402002'].otras_fuentes || {})[KEY] || {}).ingreso.total === 777777 && filas['5402002'] && clp(filas['5402002'].ingreso) === 777777 && filas['5402002'].estado === 'Superávit', '2) el ingreso 777.777 de un jardín (dentro del universo) se lee: fila con ingreso 777.777 y Superávit');
 
   // ================================================================ 3. cifras
   const tj = await leerTarjetas(page, KEY);
@@ -79,7 +79,7 @@ await correrSpec('contingencia_infra', async (t) => {
     if (JSON.stringify(real) !== JSON.stringify(exp)) malasTj.push({ vista, real, exp });
   }
   t.eq(malasTj, [], '3) tarjetas Real / Proyectado / Total = cálculo independiente');
-  t.ok(/2 de 56 entidades en déficit/.test((tj.total['Saldo (Total)'] || {}).nota), '3) «2 de 56 entidades en déficit» (1122 y AC)', (tj.total['Saldo (Total)'] || {}).nota);
+  t.ok(/2 de 69 entidades en déficit/.test((tj.total['Saldo (Total)'] || {}).nota), '3) «2 de 69 entidades en déficit» (1122 y AC)', (tj.total['Saldo (Total)'] || {}).nota);
   const malas = [];
   Object.entries(esp.porId).forEach(([id, e]) => {
     const r = filas[id];
@@ -88,12 +88,12 @@ await correrSpec('contingencia_infra', async (t) => {
       && r.estado === (e.estado === 'deficit' ? 'Déficit' : 'Superávit');
     if (!ok) malas.push(`${id}: ${JSON.stringify(r)} ≠ ${JSON.stringify(e.total)}`);
   });
-  t.eq(malas, [], '3) cada una de las 56 filas = cálculo independiente (ingreso, rem, honorarios, B&S, gasto, saldo y Estado)');
+  t.eq(malas, [], '3) cada una de las 69 filas = cálculo independiente (ingreso, rem, honorarios, B&S, gasto, saldo y Estado)');
   const a = (id) => ({ ing: clp(filas[id].ingreso), rem: clp(filas[id].rem), hon: clp(filas[id].hon), bys: clp(filas[id].bys), gasto: clp(filas[id].gasto), saldo: clp(filas[id].saldo), estado: filas[id].estado });
   t.eq(a('1121'), { ing: 5000000, rem: 300000, hon: 230000, bys: 1100000, gasto: 1630000, saldo: 3370000, estado: 'Superávit' }, '3) 1121 = cifras escritas a mano (Superávit)');
   t.eq(a('1122'), { ing: 200000, rem: 150000, hon: 0, bys: 300000, gasto: 450000, saldo: -250000, estado: 'Déficit' }, '3) 1122 = cifras escritas a mano (Déficit)');
   t.eq(a('AC'), { ing: 0, rem: 0, hon: 0, bys: 50000, gasto: 50000, saldo: -50000, estado: 'Déficit' }, '3) AC = cifras escritas a mano (Déficit)');
-  t.eq([esp.suma.total.ingreso, esp.suma.total.gasto, esp.suma.total.saldo], [5200000, 2130000, 3070000], '3) totales de la fuente a mano: ingreso 5.200.000, gasto 2.130.000, saldo 3.070.000');
+  t.eq([esp.suma.total.ingreso, esp.suma.total.gasto, esp.suma.total.saldo], [5977777, 2130000, 3847777], '3) totales a mano: ingreso 5.977.777 (5.200.000 + 777.777 del jardín 5402002), gasto 2.130.000, saldo 3.847.777');
 
   // ================================================================ 4. modal de una entidad
   await abrirModal(h, KEY, '1121');
@@ -116,8 +116,8 @@ await correrSpec('contingencia_infra', async (t) => {
   t.eq(libro.orden, ['INGRESO', 'REMUNERACIONES', 'COMPRAS', 'BYS_ITEMS', 'HONORARIOS', 'HON_PROYECCION', 'META'], '5) hojas del Excel (por concepto, como Subt. 31)');
   t.ok(libro.orden.every(n => n.length <= 31), '5) nombres de hoja ≤ 31 caracteres');
   t.ok(/^OtrasFuentes_contingencia_infra_/.test(dl.filename) && /\.xlsx$/.test(dl.filename), '5) nombre de archivo con la key', dl.filename);
-  t.eq(libro.hojas.INGRESO.length - 1, 56, '5) la hoja INGRESO trae 56 entidades (RBD + AC)');
-  t.ok(!libro.hojas.INGRESO.some(r => GESPARVU_IDS.map(String).includes(String(r[0]))), '5) sin jardines en el Excel');
+  t.eq(libro.hojas.INGRESO.length - 1, 69, '5) la hoja INGRESO trae 69 entidades (RBD + AC + jardines)');
+  t.ok(GESPARVU_IDS.every(g => libro.hojas.INGRESO.some(r => String(r[0]) === String(g))), '5) los jardines están en el Excel');
   const hon = libro.hojas.HONORARIOS.slice(1).filter(r => r[1] !== '' && r[1] !== undefined);
   t.ok(hon.length >= 1, '5) HONORARIOS trae la boleta del fixture');
   const rId = await subirYConfirmar(h, KEY, dl.buffer, { nombre: dl.filename, confirmar: false });
