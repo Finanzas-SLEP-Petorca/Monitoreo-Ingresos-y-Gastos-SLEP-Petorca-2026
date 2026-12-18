@@ -1,6 +1,6 @@
 # Arnés de pruebas del panel (Playwright + mock local de Firebase)
 
-Pruebas de regresión para `index.html` (panel SEP + 12 fuentes + Fondos Fijos + Panel principal + % Ejecución + Reportes).
+Pruebas de regresión para `index.html` (panel SEP + 13 fuentes + Fondos Fijos + Panel principal + % Ejecución + Reportes).
 Viven **dentro del repo** para que no se pierdan y para detectar regresiones al hacer cambios grandes.
 
 - **Todo es local**: Firebase (Auth + Firestore) se reemplaza por un mock en memoria; cualquier otra petición de red se
@@ -21,7 +21,7 @@ node tests/specs/persistencia.mjs        # un spec directamente (sin la tabla)
 ```
 
 Código de salida: `0` si todo es PASS o KNOWN_BUG; `1` si algo FALLA.
-Duración: ≈ 20 min la suite completa (74 pruebas: fixture + 72 specs + golden; golden ≈ 100 s; los specs más largos son `n_dc`, `escritura_modal_tecleo`, `a11y_contraste`, `corte_ingresos`, `modal_equivalencia`, `sync_estado`, `seguridad_xss` y `mes_cierre_global`). `-v` muestra la salida completa de cada prueba; `--jobs N` corre specs en paralelo.
+Duración: ≈ 20 min la suite completa (75 pruebas: fixture + 73 specs + golden; golden ≈ 100 s; los specs más largos son `n_dc`, `escritura_modal_tecleo`, `a11y_contraste`, `corte_ingresos`, `modal_equivalencia`, `sync_estado`, `seguridad_xss` y `mes_cierre_global`). `-v` muestra la salida completa de cada prueba; `--jobs N` corre specs en paralelo.
 
 ### Qué HTML se prueba (`APP_HTML`)
 
@@ -612,3 +612,8 @@ jobs:
 ```
 
 `pw.mjs` encuentra el Playwright global con `npm root -g` (o `PLAYWRIGHT_MODULE_PATH`). Si el baseline difiere por la versión de Chromium del runner, regenerarlo allí.
+
+> **Fuente «Contingencia para mantención y reparación de infraestructura Escolar» (`contingencia_infra`, 13.ª fuente)**: spec nuevo `contingencia_infra` (pestaña accesible y sin desbordes a 1024/1100/1366 px, universo RBD + AC sin jardines, tarjetas y filas
+> contra el oráculo independiente y contra cifras escritas a mano, modal por concepto, Excel exportar → importar idempotente y reemplazo total, SEP y demás fuentes intactos, Panel principal y % Ejecución). Los datos de la fuente están en los fixtures
+> `compras_conceptos` (ingreso, remuneración, B&S sin documento y documentado) y `honorarios_fuentes` (boleta + proyección); `default` no la trae. Los specs que cuentan fuentes y pestañas pasaron de 12 a 13 / de 17 a 18, y el golden se regeneró
+> revisando cada diferencia (solo la fuente nueva, «SEP + 13 fuentes» y los textos; ninguna cifra de SEP ni de otra fuente cambia). En `e2e-real`, `17_carga_reemplazo_total` agrega C7 (reemplazo total de la fuente nueva con el SDK real).

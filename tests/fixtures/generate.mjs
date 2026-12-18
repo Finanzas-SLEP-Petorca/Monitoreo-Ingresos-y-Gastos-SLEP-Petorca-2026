@@ -322,7 +322,7 @@ docs._meta = { items_22: [], items_29: [], lastModifiedBy: EMAILS[0], lastModifi
 const docsCierre = JSON.parse(JSON.stringify(docs));
 {
   // Subt. 31 y Recuperación LLMM (RBD + AC + jardines) y Asignación Familiar (RBD + jardines, sin AC) son las fuentes nuevas de `main`: sus documentos también quedan con el corte «Aplicar a todas».
-  const KEYS_RBD_AC = ['general', 'pie', 'mantenimiento', 'prorretencion', 'faep', 'subt31_proyectos', 'recuperacion_llmm', 'figa', 'aporte_educ'];
+  const KEYS_RBD_AC = ['general', 'pie', 'mantenimiento', 'prorretencion', 'faep', 'subt31_proyectos', 'recuperacion_llmm', 'figa', 'aporte_educ', 'contingencia_infra'];
   const KEYS_GESPARVU = ['junji', 'aporte_junji', 'faep', 'subt31_proyectos', 'recuperacion_llmm', 'asignacion_familiar', 'figa']; // los jardines también son entidades de FAEP, FIGA y las fuentes nuevas
   const fijaFuentes = (id, keys) => {
     const d = docsCierre[id];
@@ -631,6 +631,23 @@ const docsCC = JSON.parse(JSON.stringify(docsJar));
     aj5402002_1: comp('Capacitación docentes', 'Factura', 810, '2026-06-06', '2026-06-13', 'Capacitación docentes (concepto nuevo)', 220000),
     aj5402002_2: comp('Alimentación', 'Boleta', 811, '2026-02-02', '2026-02-09', 'Alimentación febrero', 90000),
   };
+  // Contingencia para mantención y reparación de infraestructura escolar (concepto; universo RBD + AC, SIN jardines) · 1121 (Real hasta julio) SUPERÁVIT: ingreso ENE 5.000.000, rem ENE 300.000,
+  //   B&S sin documento «Reparación techumbre» ENE 400.000, documentado «Pintura de salas» FEB 600.000 + «Reparación techumbre» AGO 100.000 (después del corte: igual Real);  1122 DÉFICIT: ingreso ENE 200.000,
+  //   rem ENE 150.000, documentado «Gasfitería» FEB 300.000;  AC · compra «Inspección técnica» MAR 50.000 sin ingreso → Déficit;  RUIDO fuera del universo: ingreso 777.777 en el jardín 5402002 (el panel NO lo lee).
+  //   (Los honorarios de 1121 se agregan en `honorarios_fuentes`: boleta 150.000 + proyección 80.000 → gasto total 1.630.000, saldo 3.370.000.)
+  {
+    const ing = (v) => ({ meses: meses12(i => (i === 0 ? v : 0)), total: v });
+    const ci = (id) => de(id, 'contingencia_infra');
+    Object.assign(ci('1121'), { ingreso: ing(5000000), gasto_rem: ing(300000), real_hasta_mes: 7,
+      bys_items: { 'Reparación techumbre': { concepto: 'Reparación techumbre', ...ing(400000) } },
+      compras: {
+        ci1121_1: comp('Pintura de salas', 'Factura electrónica', 3001, '2026-02-10', '2026-02-24', 'Pintura de salas de clases', 600000, 714000, { documentoContable: 'DC_3001' }),
+        ci1121_2: comp('Reparación techumbre', 'Factura', 3002, '2026-08-18', '2026-08-30', 'Techumbre (después del corte: igual Real)', 100000),
+      } });
+    Object.assign(ci('1122'), { ingreso: ing(200000), gasto_rem: ing(150000), compras: { ci1122_1: comp('Gasfitería', 'Boleta', 3011, '2026-02-05', '2026-02-12', 'Gasfitería', 300000) } });
+    Object.assign(ci('AC'), { compras: { ciac_1: comp('Inspección técnica', 'Boleta', 3021, '2026-03-04', '2026-03-11', 'Inspección técnica de obras', 50000) } });
+    Object.assign(ci('5402002'), { ingreso: ing(777777) });
+  }
 }
 
 // ---------- variante "honorarios_fuentes": Honorarios (Subt. 21) por boleta en las 9 fuentes + SEP (PR-3 de Honorarios) ----------
@@ -812,6 +829,11 @@ const docsHF = JSON.parse(JSON.stringify(docsCC));
   const llm = de('1121', 'recuperacion_llmm');
   Object.assign(llm, { ingreso_llmm_isapres: linea(i => (i === 0 ? 40000 : 0)), ingreso_llmm_fonasa: linea(i => (i === 1 ? 30000 : 0)), ingreso_llmm_sil: linea(i => (i === 2 ? 20000 : 0)),
     honorarios: { llmh1121_1: bolc('Reemplazo', 'BOLHE', 1201, '2026-03-02', '2026-03-09', 'Boleta que la fuente sin gasto debe ignorar', 200000) } });
+  // Contingencia para mantención y reparación de infraestructura escolar (ingreso, rem, compras y B&S por concepto vienen de la variante `compras_conceptos`; ver allí) · 1121: boleta «Maestro de obras»
+  //   BOLHE MAR 150.000 + proyección SEP-DIC 20.000 (4 × 20.000 = 80.000) → honorarios 230.000.
+  Object.assign(de('1121', 'contingencia_infra'), {
+    honorarios: { cih1121_1: bolc('Maestro de obras', 'BOLHE', 3101, '2026-03-12', '2026-03-19', 'Maestro de obras', 150000) },
+    hon_proyeccion_items: { 'Maestro de obras': proyK('Maestro de obras', rango(9, 12, 20000)) } });
   Object.assign(de('1121', 'general'), { ingreso_carrera_docente: ing12(700000) });
   Object.assign(de('1121', 'pie'), { ingreso_carrera_docente: ing12(300000) });
   docsHF['1121'].fondos_fijos = { cupo: 500000, meses: { MARZO: { saldo_inicial: 500000, rendido: 150000, observado: 30000, registrado_general: 120000, compensado_sigfe: 0, reposicion: 0, folio: 'FF-3' }, JUNIO: { rendido: 80000, registrado_general: 80000 } } };

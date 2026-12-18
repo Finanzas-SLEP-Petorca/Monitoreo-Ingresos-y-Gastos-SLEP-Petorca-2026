@@ -14,7 +14,7 @@ import { CATALOGO, CUENTAS_HON, mesDeFecha } from './honorarios.mjs';
 
 export { MESES, FUENTES };
 export const FUENTES_CUENTA = ['general', 'pie', 'mantenimiento', 'prorretencion'];
-export const FUENTES_CONCEPTO = ['junji', 'faep', 'subt31_proyectos', 'recuperacion_llmm', 'asignacion_familiar', 'figa', 'aporte_educ', 'aporte_junji'];
+export const FUENTES_CONCEPTO = ['junji', 'faep', 'subt31_proyectos', 'recuperacion_llmm', 'asignacion_familiar', 'figa', 'aporte_educ', 'aporte_junji', 'contingencia_infra'];
 export const esConcepto = (key) => FUENTES_CONCEPTO.includes(key);
 /** Recuperación LLMM es solo de ingresos: no lleva honorarios (una boleta guardada en su documento no cuenta). Asignación Familiar solo lleva Remuneraciones y honorarios (sin B&S). */
 export const SIN_GASTO = ['recuperacion_llmm'];

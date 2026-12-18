@@ -10,10 +10,10 @@
 import { boot } from './boot.mjs';
 import { EMAIL_AUTORIZADO } from './config.mjs';
 
-export const FUENTES = ['general', 'pie', 'mantenimiento', 'prorretencion', 'junji', 'faep', 'figa', 'aporte_educ', 'aporte_junji'];
+export const FUENTES = ['general', 'pie', 'mantenimiento', 'prorretencion', 'junji', 'faep', 'figa', 'aporte_educ', 'aporte_junji', 'contingencia_infra'];
 export const CASOS_MODAL_FUENTE = [
   ['general', '1121'], ['general', 'AC'], ['pie', '1121'], ['mantenimiento', '1121'], ['prorretencion', 'AC'],
-  ['junji', '5402002'], ['faep', '1121'], ['figa', 'AC'], ['aporte_educ', '1121'], ['aporte_junji', '5402002'],
+  ['junji', '5402002'], ['faep', '1121'], ['figa', 'AC'], ['aporte_educ', '1121'], ['aporte_junji', '5402002'], ['contingencia_infra', '1121'],
   ['faep', '5402002'], ['figa', '5404001'], // jardines (GESPARVU) en FAEP y FIGA
 ];
 export const RBD_MODAL_SEP = ['1121', '1120', '1128', '1123', '1125'];

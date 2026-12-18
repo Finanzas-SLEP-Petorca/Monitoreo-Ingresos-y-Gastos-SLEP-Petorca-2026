@@ -10,7 +10,7 @@
 import { MESES, FUENTES, idsDeUniverso, corteFuente, tituloEntidad } from './corte.mjs';
 import { remEfectivoDe, saldosJunjiDe } from './junji_rem.mjs';
 
-export const FUENTES_CONCEPTO = ['junji', 'faep', 'figa', 'aporte_educ', 'aporte_junji'];
+export const FUENTES_CONCEPTO = ['junji', 'faep', 'figa', 'aporte_educ', 'aporte_junji', 'contingencia_infra'];
 export const esConcepto = (key) => FUENTES_CONCEPTO.includes(key);
 export const fuenteInfo = (key) => FUENTES.find(f => f.key === key);
 

@@ -3,9 +3,9 @@
   "esquema": 1,
   "baseline_ref": "0f16ace",
   "html_bajo_prueba": "árbol de trabajo (index.html)",
-  "html_sha1": "53f5e21de66c7185602b284199abe53a625739c8",
+  "html_sha1": "4890befa8778c649a8dcccf972c9c55a0b6f4ade",
   "fixture_sha1": "ecc4594e51c6ceb6cd125835198a76ae771228d4",
-  "fixture_cierre_sha1": "68795eab98878757f6827fee93b16ce2df3655b8",
+  "fixture_cierre_sha1": "e6985d28c8af66c6111f2aff39fad7d40935c6fa",
   "fixture": {
    "generado_por": "tests/fixtures/generate.mjs",
    "nota": "Fixture sintético determinista (PRNG con semilla fija). No contiene cifras reales.",
@@ -13,8 +13,8 @@
    "n_rbd": 55,
    "n_gesparvu": 13
   },
-  "playwright": "1.56.1",
-  "node": "v22.22.0",
+  "playwright": "1.63.0",
+  "node": "v22.23.5",
   "aviso": "Regenerar SOLO cuando un cambio de cifras/texto sea intencional y esté revisado (ver tests/README.md)."
  },
  "views": {
@@ -41,13 +41,13 @@
     "🖨 Exportar PDF",
     "INGRESO",
     "$10.271.765.730",
-    "SEP + 12 fuentes · Total (Real+Proy)",
+    "SEP + 13 fuentes · Total (Real+Proy)",
     "GASTO REMUNERACIONES",
     "$4.673.736.280",
     "Total (Real+Proy)",
     "GASTO HONORARIOS (SUBT. 21)",
     "$0",
-    "SEP + 12 fuentes · Total (Real+Proy)",
+    "SEP + 13 fuentes · Total (Real+Proy)",
     "GASTO BIENES Y SERVICIOS",
     "$886.096.867",
     "Total (Real+Proy)",
@@ -59,7 +59,7 @@
     "▲ Superávit",
     "ENTIDADES EN DÉFICIT",
     "15",
-    "suma de SEP y las fuentes · de 703 (saldo Total)",
+    "suma de SEP y las fuentes · de 759 (saldo Total)",
     "Por fuente de financiamiento — haz clic en una tarjeta para ir a su pestaña",
     "🎓",
     "SEP",
@@ -214,6 +214,17 @@
     "Ejecución (Gasto / Ingreso)",
     "88,9%",
     "0 de 13 entidades en déficit",
+    "🏫",
+    "Contingencia Infra.",
+    "Sin datos",
+    "SALDO TOTAL (REAL+PROY)",
+    "$0",
+    "Ingreso",
+    "0 M",
+    "Gasto",
+    "0 M",
+    "Sin datos cargados todavía",
+    "0 de 56 entidades en déficit",
     "💼 Fondos Fijos — control operativo",
     "Abrir control",
     "No participa en el ingreso, gasto, saldo ni déficit consolidados. Gasto aceptado: $0 · Pendiente General: $0 · Pendiente SIGFE: $0.",
@@ -260,6 +271,9 @@
     "🍼 Aporte Fiscal JUNJI",
     "55,5 M",
     "49,4 M",
+    "🏫 Contingencia Infra.",
+    "0 M",
+    "0 M",
     "Composición del gasto",
     "Remuneraciones",
     "Honorarios (Subt. 21)",
@@ -296,6 +310,8 @@
     "🍼 Aporte Fiscal JUNJI",
     "84%",
     "16%",
+    "🏫 Contingencia Infra.",
+    "sin gasto",
     "Ver datos en tabla",
     "Fuente Ingreso Remuneraciones Honorarios (Subt. 21) Bienes y Servicios Gasto Total Saldo Gasto/Ingreso",
     "SEP $5.060.664.595 $2.731.906.570 $0 $186.005.567 $2.917.912.137 $2.142.752.458 57,7%",
@@ -311,6 +327,7 @@
     "FIGA $386.772.000 $155.033.145 $0 $148.906.290 $303.939.435 $82.832.565 78,6%",
     "Aporte Fiscal Educ. $361.884.000 $150.063.430 $0 $144.260.570 $294.324.000 $67.560.000 81,3%",
     "Aporte Fiscal JUNJI $55.534.290 $41.267.995 $0 $8.124.005 $49.392.000 $6.142.290 88,9%",
+    "Contingencia Infra. $0 $0 $0 $0 $0 $0 —",
     "Evolución mensual consolidada",
     "Ingreso",
     "Gasto",
@@ -405,12 +422,13 @@
     "card asignacion_familiar: ing=0 rem=0 hon=0 bys=0 gas=0 saldo=0",
     "card figa: ing=386772000 rem=155033145 hon=0 bys=148906290 gas=303939435 saldo=82832565",
     "card aporte_educ: ing=361884000 rem=150063430 hon=0 bys=144260570 gas=294324000 saldo=67560000",
-    "card aporte_junji: ing=55534290 rem=41267995 hon=0 bys=8124005 gas=49392000 saldo=6142290"
+    "card aporte_junji: ing=55534290 rem=41267995 hon=0 bys=8124005 gas=49392000 saldo=6142290",
+    "card contingencia_infra: ing=0 rem=0 hon=0 bys=0 gas=0 saldo=0"
    ],
    "svg": [
     "1fbad05d170a2d"
    ],
-   "htmlHash": "1b2b79cfd48e05"
+   "htmlHash": "15557fd89250a4"
   },
   "dashboard.real": {
    "text": [
@@ -423,13 +441,13 @@
     "🖨 Exportar PDF",
     "INGRESO",
     "$6.319.118.000",
-    "SEP + 12 fuentes · Real (ejecutado)",
+    "SEP + 13 fuentes · Real (ejecutado)",
     "GASTO REMUNERACIONES",
     "$2.769.407.715",
     "Real (ejecutado)",
     "GASTO HONORARIOS (SUBT. 21)",
     "$0",
-    "SEP + 12 fuentes · Real (ejecutado)",
+    "SEP + 13 fuentes · Real (ejecutado)",
     "GASTO BIENES Y SERVICIOS",
     "$545.351.857",
     "Real (ejecutado)",
@@ -441,7 +459,7 @@
     "▲ Superávit",
     "ENTIDADES EN DÉFICIT",
     "15",
-    "suma de SEP y las fuentes · de 703 (saldo Total)",
+    "suma de SEP y las fuentes · de 759 (saldo Total)",
     "Por fuente de financiamiento — haz clic en una tarjeta para ir a su pestaña",
     "🎓",
     "SEP",
@@ -596,6 +614,17 @@
     "Ejecución (Gasto / Ingreso)",
     "88,9%",
     "0 de 13 entidades en déficit",
+    "🏫",
+    "Contingencia Infra.",
+    "Sin datos",
+    "SALDO REAL (EJECUTADO)",
+    "$0",
+    "Ingreso",
+    "0 M",
+    "Gasto",
+    "0 M",
+    "Sin datos cargados todavía",
+    "0 de 56 entidades en déficit",
     "💼 Fondos Fijos — control operativo",
     "Abrir control",
     "No participa en el ingreso, gasto, saldo ni déficit consolidados. Gasto aceptado: $0 · Pendiente General: $0 · Pendiente SIGFE: $0.",
@@ -642,6 +671,9 @@
     "🍼 Aporte Fiscal JUNJI",
     "32,4 M",
     "28,8 M",
+    "🏫 Contingencia Infra.",
+    "0 M",
+    "0 M",
     "Composición del gasto",
     "Remuneraciones",
     "Honorarios (Subt. 21)",
@@ -678,6 +710,8 @@
     "🍼 Aporte Fiscal JUNJI",
     "84%",
     "16%",
+    "🏫 Contingencia Infra.",
+    "sin gasto",
     "Ver datos en tabla",
     "Fuente Ingreso Remuneraciones Honorarios (Subt. 21) Bienes y Servicios Gasto Total Saldo Gasto/Ingreso",
     "SEP $2.941.061.000 $1.561.757.145 $0 $93.790.567 $1.655.547.712 $1.285.513.288 56,3%",
@@ -693,6 +727,7 @@
     "FIGA $386.772.000 $155.033.145 $0 $148.906.290 $303.939.435 $82.832.565 78,6%",
     "Aporte Fiscal Educ. $179.801.000 $75.862.000 $0 $71.678.000 $147.540.000 $32.261.000 82,1%",
     "Aporte Fiscal JUNJI $32.395.000 $24.073.000 $0 $4.739.000 $28.812.000 $3.583.000 88,9%",
+    "Contingencia Infra. $0 $0 $0 $0 $0 $0 —",
     "Evolución mensual consolidada",
     "Ingreso",
     "Gasto",
@@ -779,12 +814,13 @@
     "card asignacion_familiar: ing=0 rem=0 hon=0 bys=0 gas=0 saldo=0",
     "card figa: ing=386772000 rem=155033145 hon=0 bys=148906290 gas=303939435 saldo=82832565",
     "card aporte_educ: ing=179801000 rem=75862000 hon=0 bys=71678000 gas=147540000 saldo=32261000",
-    "card aporte_junji: ing=32395000 rem=24073000 hon=0 bys=4739000 gas=28812000 saldo=3583000"
+    "card aporte_junji: ing=32395000 rem=24073000 hon=0 bys=4739000 gas=28812000 saldo=3583000",
+    "card contingencia_infra: ing=0 rem=0 hon=0 bys=0 gas=0 saldo=0"
    ],
    "svg": [
     "0b50f3947a6e1f"
    ],
-   "htmlHash": "08b992d164fd15"
+   "htmlHash": "02d7c12e0dfc1f"
   },
   "dashboard.proy": {
    "text": [
@@ -797,13 +833,13 @@
     "🖨 Exportar PDF",
     "INGRESO",
     "$3.952.647.730",
-    "SEP + 12 fuentes · Proyectado",
+    "SEP + 13 fuentes · Proyectado",
     "GASTO REMUNERACIONES",
     "$1.904.328.565",
     "Proyectado",
     "GASTO HONORARIOS (SUBT. 21)",
     "$0",
-    "SEP + 12 fuentes · Proyectado",
+    "SEP + 13 fuentes · Proyectado",
     "GASTO BIENES Y SERVICIOS",
     "$340.745.010",
     "Proyectado",
@@ -815,7 +851,7 @@
     "▲ Superávit",
     "ENTIDADES EN DÉFICIT",
     "15",
-    "suma de SEP y las fuentes · de 703 (saldo Total)",
+    "suma de SEP y las fuentes · de 759 (saldo Total)",
     "Por fuente de financiamiento — haz clic en una tarjeta para ir a su pestaña",
     "🎓",
     "SEP",
@@ -968,6 +1004,17 @@
     "Ejecución (Gasto / Ingreso)",
     "88,9%",
     "0 de 13 entidades en déficit",
+    "🏫",
+    "Contingencia Infra.",
+    "Sin datos",
+    "SALDO PROYECTADO",
+    "$0",
+    "Ingreso",
+    "0 M",
+    "Gasto",
+    "0 M",
+    "Sin datos cargados todavía",
+    "0 de 56 entidades en déficit",
     "💼 Fondos Fijos — control operativo",
     "Abrir control",
     "No participa en el ingreso, gasto, saldo ni déficit consolidados. Gasto aceptado: $0 · Pendiente General: $0 · Pendiente SIGFE: $0.",
@@ -1014,6 +1061,9 @@
     "🍼 Aporte Fiscal JUNJI",
     "23,1 M",
     "20,6 M",
+    "🏫 Contingencia Infra.",
+    "0 M",
+    "0 M",
     "Composición del gasto",
     "Remuneraciones",
     "Honorarios (Subt. 21)",
@@ -1049,6 +1099,8 @@
     "🍼 Aporte Fiscal JUNJI",
     "84%",
     "16%",
+    "🏫 Contingencia Infra.",
+    "sin gasto",
     "Ver datos en tabla",
     "Fuente Ingreso Remuneraciones Honorarios (Subt. 21) Bienes y Servicios Gasto Total Saldo Gasto/Ingreso",
     "SEP $2.119.603.595 $1.170.149.425 $0 $92.215.000 $1.262.364.425 $857.239.170 59,6%",
@@ -1064,6 +1116,7 @@
     "FIGA $0 $0 $0 $0 $0 $0 —",
     "Aporte Fiscal Educ. $182.083.000 $74.201.430 $0 $72.582.570 $146.784.000 $35.299.000 80,6%",
     "Aporte Fiscal JUNJI $23.139.290 $17.194.995 $0 $3.385.005 $20.580.000 $2.559.290 88,9%",
+    "Contingencia Infra. $0 $0 $0 $0 $0 $0 —",
     "Evolución mensual consolidada",
     "Ingreso",
     "Gasto",
@@ -1150,12 +1203,13 @@
     "card asignacion_familiar: ing=0 rem=0 hon=0 bys=0 gas=0 saldo=0",
     "card figa: ing=0 rem=0 hon=0 bys=0 gas=0 saldo=0",
     "card aporte_educ: ing=182083000 rem=74201430 hon=0 bys=72582570 gas=146784000 saldo=35299000",
-    "card aporte_junji: ing=23139290 rem=17194995 hon=0 bys=3385005 gas=20580000 saldo=2559290"
+    "card aporte_junji: ing=23139290 rem=17194995 hon=0 bys=3385005 gas=20580000 saldo=2559290",
+    "card contingencia_infra: ing=0 rem=0 hon=0 bys=0 gas=0 saldo=0"
    ],
    "svg": [
     "12eddf6f108077"
    ],
-   "htmlHash": "0772c28ce5f589"
+   "htmlHash": "1de2ba0ee612c0"
   },
   "dashboard.atencion-modal": {
    "text": [
@@ -1601,7 +1655,7 @@
     "input [rbd=5401006,fuente=junji,modo=of_bys_item,concepto=Seguros & garantías,mes=NOVIEMBRE] = 393857",
     "input [rbd=5401006,fuente=junji,modo=of_bys_item,concepto=Seguros & garantías,mes=DICIEMBRE] = 393857"
    ],
-   "htmlHash": "0a5651f19abecc"
+   "htmlHash": "0c0dccb587c7e9"
   },
   "sep.default": {
    "text": [
@@ -1856,7 +1910,7 @@
     "Datos a revisar | 0",
     "⚠ Gasto SEP sin marco | 1"
    ],
-   "htmlHash": "17949efb791906"
+   "htmlHash": "1cf48951b67ceb"
   },
   "sep.filtro-deficit": {
    "text": [
@@ -1958,7 +2012,7 @@
     "Datos a revisar | 0",
     "⚠ Gasto SEP sin marco | 1"
    ],
-   "htmlHash": "164435de604d8a"
+   "htmlHash": "06cf72e067915d"
   },
   "sep.filtro-riesgo": {
    "text": [
@@ -2051,7 +2105,7 @@
     "Datos a revisar | 0",
     "⚠ Gasto SEP sin marco | 1"
    ],
-   "htmlHash": "185bffa1e12516"
+   "htmlHash": "1911971c6e1b72"
   },
   "sep.busqueda-liceo": {
    "text": [
@@ -2160,7 +2214,7 @@
     "Datos a revisar | 0",
     "⚠ Gasto SEP sin marco | 1"
    ],
-   "htmlHash": "0870a456a0b993"
+   "htmlHash": "113f4381fe43ad"
   },
   "sep.corte-julio": {
    "text": [
@@ -2415,7 +2469,7 @@
     "Datos a revisar | 0",
     "⚠ Gasto SEP sin marco | 1"
    ],
-   "htmlHash": "00a17c753faf37"
+   "htmlHash": "12aeb7a25a058f"
   },
   "sep.orden-rbd": {
    "text": [
@@ -2814,7 +2868,7 @@
     "select [field=codigo] opciones(52) = 410501,410502,410503,410601,410602,410603,410604,410605,410606,410607,410608,410609,410801,410802,410803,410804,410806,410901,410903,410904,410905,410906,410909,410910,410913,410918,411001,411403,411404,411501,411502,411503,411504,411601,411602,411603,411604,411608,411610,411701,411702,411703,411704,410701,410702,410703,410704,410705,410706,410707,411802",
     "select [field=tipoDocumento] = Tipo de documento…"
    ],
-   "htmlHash": "1bef05c8e5a5ea"
+   "htmlHash": "19150000cf2c5d"
   },
   "modal.sep.1120": {
    "text": [
@@ -3065,7 +3119,7 @@
     "select [field=codigo] opciones(52) = 410501,410502,410503,410601,410602,410603,410604,410605,410606,410607,410608,410609,410801,410802,410803,410804,410806,410901,410903,410904,410905,410906,410909,410910,410913,410918,411001,411403,411404,411501,411502,411503,411504,411601,411602,411603,411604,411608,411610,411701,411702,411703,411704,410701,410702,410703,410704,410705,410706,410707,411802",
     "select [field=tipoDocumento] = Tipo de documento…"
    ],
-   "htmlHash": "06f1b472df2677"
+   "htmlHash": "1e69e04932f95d"
   },
   "modal.sep.1128": {
    "text": [
@@ -3365,7 +3419,7 @@
     "select [field=codigo] opciones(52) = 410501,410502,410503,410601,410602,410603,410604,410605,410606,410607,410608,410609,410801,410802,410803,410804,410806,410901,410903,410904,410905,410906,410909,410910,410913,410918,411001,411403,411404,411501,411502,411503,411504,411601,411602,411603,411604,411608,411610,411701,411702,411703,411704,410701,410702,410703,410704,410705,410706,410707,411802",
     "select [field=tipoDocumento] = Tipo de documento…"
    ],
-   "htmlHash": "0b86d1e1d322b5"
+   "htmlHash": "05c21d666c03a6"
   },
   "modal.sep.1123": {
    "text": [
@@ -3668,7 +3722,7 @@
     "select [field=codigo] opciones(52) = 410501,410502,410503,410601,410602,410603,410604,410605,410606,410607,410608,410609,410801,410802,410803,410804,410806,410901,410903,410904,410905,410906,410909,410910,410913,410918,411001,411403,411404,411501,411502,411503,411504,411601,411602,411603,411604,411608,411610,411701,411702,411703,411704,410701,410702,410703,410704,410705,410706,410707,411802",
     "select [field=tipoDocumento] = Tipo de documento…"
    ],
-   "htmlHash": "14cc4a1f462b74"
+   "htmlHash": "1e3170e7e8392c"
   },
   "modal.sep.1125": {
    "text": [
@@ -3951,7 +4005,7 @@
     "select [field=codigo] opciones(52) = 410501,410502,410503,410601,410602,410603,410604,410605,410606,410607,410608,410609,410801,410802,410803,410804,410806,410901,410903,410904,410905,410906,410909,410910,410913,410918,411001,411403,411404,411501,411502,411503,411504,411601,411602,411603,411604,411608,411610,411701,411702,411703,411704,410701,410702,410703,410704,410705,410706,410707,411802",
     "select [field=tipoDocumento] = Tipo de documento…"
    ],
-   "htmlHash": "1961acd7de4742"
+   "htmlHash": "1de758f504a94a"
   },
   "of.general.total": {
    "text": [
@@ -4076,7 +4130,7 @@
     "Gasto Total (Total) | $218.842.285",
     "Saldo (Total) | $345.459.430"
    ],
-   "htmlHash": "1fea43a1b3a2a5"
+   "htmlHash": "0a7f13360e8a09"
   },
   "of.general.real": {
    "text": [
@@ -4201,7 +4255,7 @@
     "Gasto Total (Total) | $218.842.285",
     "Saldo (Total) | $345.459.430"
    ],
-   "htmlHash": "0db5134d311893"
+   "htmlHash": "0e1650c0f45394"
   },
   "of.general.proy": {
    "text": [
@@ -4326,7 +4380,7 @@
     "Gasto Total (Total) | $218.842.285",
     "Saldo (Total) | $345.459.430"
    ],
-   "htmlHash": "17a6f0bd4b29f0"
+   "htmlHash": "0154c00df96188"
   },
   "of.pie.total": {
    "text": [
@@ -4451,7 +4505,7 @@
     "Gasto Total (Total) | $223.181.425",
     "Saldo (Total) | $359.048.290"
    ],
-   "htmlHash": "171363fab31171"
+   "htmlHash": "0fafccef55b0fa"
   },
   "of.mantenimiento.total": {
    "text": [
@@ -4576,7 +4630,7 @@
     "Gasto Total (Total) | $22.056.000",
     "Saldo (Total) | $614.120.575"
    ],
-   "htmlHash": "0fe4b388741996"
+   "htmlHash": "09252252e0c9d7"
   },
   "of.prorretencion.total": {
    "text": [
@@ -4701,7 +4755,7 @@
     "Gasto Total (Total) | $701.676.720",
     "Saldo (Total) | $1.068.832.415"
    ],
-   "htmlHash": "0e8b050dd5ee31"
+   "htmlHash": "00a85da95afc4b"
   },
   "of.junji.total": {
    "text": [
@@ -4804,7 +4858,7 @@
     "Gasto Total (Total) | $536.832.000",
     "Saldo (Total) | -$50.460.005"
    ],
-   "htmlHash": "12b425352ed1e7"
+   "htmlHash": "14e6edff789e37"
   },
   "of.junji.real": {
    "text": [
@@ -4907,7 +4961,7 @@
     "Gasto Total (Total) | $536.832.000",
     "Saldo (Total) | -$50.460.005"
    ],
-   "htmlHash": "01f69af85680cf"
+   "htmlHash": "1ac777b70c853e"
   },
   "of.junji.proy": {
    "text": [
@@ -5010,7 +5064,7 @@
     "Gasto Total (Total) | $536.832.000",
     "Saldo (Total) | -$50.460.005"
    ],
-   "htmlHash": "0fc46b98860d5d"
+   "htmlHash": "129a555c03fc4c"
   },
   "of.faep.total": {
    "text": [
@@ -5147,7 +5201,7 @@
     "Gasto Total (Total) | $291.677.145",
     "Saldo (Total) | $75.644.565"
    ],
-   "htmlHash": "18efe843891f7d"
+   "htmlHash": "064ffd5d774a09"
   },
   "of.faep.real": {
    "text": [
@@ -5284,7 +5338,7 @@
     "Gasto Total (Total) | $291.677.145",
     "Saldo (Total) | $75.644.565"
    ],
-   "htmlHash": "01ad6fc86c57d9"
+   "htmlHash": "1812f5d81bf863"
   },
   "of.faep.proy": {
    "text": [
@@ -5421,7 +5475,7 @@
     "Gasto Total (Total) | $291.677.145",
     "Saldo (Total) | $75.644.565"
    ],
-   "htmlHash": "044bceaa9bbba5"
+   "htmlHash": "02730b659749f6"
   },
   "of.figa.total": {
    "text": [
@@ -5558,7 +5612,7 @@
     "Gasto Total (Total) | $303.939.435",
     "Saldo (Total) | $82.832.565"
    ],
-   "htmlHash": "15468152c7694b"
+   "htmlHash": "09051f3d0df9a2"
   },
   "of.aporte_educ.total": {
    "text": [
@@ -5682,7 +5736,7 @@
     "Gasto Total (Total) | $294.324.000",
     "Saldo (Total) | $67.560.000"
    ],
-   "htmlHash": "10015ee095f175"
+   "htmlHash": "00b63de07e22b5"
   },
   "of.aporte_junji.total": {
    "text": [
@@ -5763,7 +5817,7 @@
     "Gasto Total (Total) | $49.392.000",
     "Saldo (Total) | $6.142.290"
    ],
-   "htmlHash": "141fc0fe87f1b7"
+   "htmlHash": "0e0e9701e243ed"
   },
   "modal.of.general.1121": {
    "text": [
@@ -6008,7 +6062,7 @@
     "input [rbd=1121,fuente=general,modo=of_bys_proy_item,concepto=Alimentación,mes=NOVIEMBRE] = 317000",
     "input [rbd=1121,fuente=general,modo=of_bys_proy_item,concepto=Alimentación,mes=DICIEMBRE] = 317000"
    ],
-   "htmlHash": "1eb291816bac6e"
+   "htmlHash": "1a5b946b14e1d3"
   },
   "modal.of.general.AC": {
    "text": [
@@ -6262,7 +6316,7 @@
     "input [rbd=AC,fuente=general,modo=of_bys_proy_item,concepto=Alimentación,mes=NOVIEMBRE] = 2000000",
     "input [rbd=AC,fuente=general,modo=of_bys_proy_item,concepto=Alimentación,mes=DICIEMBRE] = 2000000"
    ],
-   "htmlHash": "02c18add74ca03"
+   "htmlHash": "0354ea6707c276"
   },
   "modal.of.pie.1121": {
    "text": [
@@ -6505,7 +6559,7 @@
     "input [rbd=1121,fuente=pie,modo=of_bys_proy_item,concepto=Material didáctico,mes=NOVIEMBRE] = 505000",
     "input [rbd=1121,fuente=pie,modo=of_bys_proy_item,concepto=Material didáctico,mes=DICIEMBRE] = 505000"
    ],
-   "htmlHash": "01b4cc742b53f5"
+   "htmlHash": "0341106c167ee2"
   },
   "modal.of.mantenimiento.1121": {
    "text": [
@@ -6716,7 +6770,7 @@
     "input [rbd=1121,fuente=mantenimiento,modo=of_bys_proy_item,concepto=Servicios básicos,mes=NOVIEMBRE] = 522000",
     "input [rbd=1121,fuente=mantenimiento,modo=of_bys_proy_item,concepto=Servicios básicos,mes=DICIEMBRE] = 522000"
    ],
-   "htmlHash": "0b1e31c1022dc3"
+   "htmlHash": "1f48e4dc5b5b06"
   },
   "modal.of.mantenimiento.AC": {
    "text": [
@@ -6930,7 +6984,7 @@
     "input [rbd=AC,fuente=mantenimiento,modo=of_bys_proy_item,concepto=Servicios básicos,mes=NOVIEMBRE] = 2000000",
     "input [rbd=AC,fuente=mantenimiento,modo=of_bys_proy_item,concepto=Servicios básicos,mes=DICIEMBRE] = 2000000"
    ],
-   "htmlHash": "0656a71dfcf8e6"
+   "htmlHash": "1b67eb4002f3d0"
   },
   "modal.of.prorretencion.AC": {
    "text": [
@@ -7161,7 +7215,7 @@
     "input [rbd=AC,fuente=prorretencion,modo=of_bys_proy_item,concepto=Mantención menor,mes=NOVIEMBRE] = 2000000",
     "input [rbd=AC,fuente=prorretencion,modo=of_bys_proy_item,concepto=Mantención menor,mes=DICIEMBRE] = 2000000"
    ],
-   "htmlHash": "17166d7202bf45"
+   "htmlHash": "1c22590f28aaff"
   },
   "modal.of.junji.5402002": {
    "text": [
@@ -7607,7 +7661,7 @@
     "input [rbd=5402002,fuente=junji,modo=of_bys_item,concepto=Mantención menor,mes=NOVIEMBRE] = 508143",
     "input [rbd=5402002,fuente=junji,modo=of_bys_item,concepto=Mantención menor,mes=DICIEMBRE] = 508143"
    ],
-   "htmlHash": "08a96032e7cc48"
+   "htmlHash": "0a95ff362f32ab"
   },
   "modal.of.junji.5404002": {
    "text": [
@@ -8053,7 +8107,7 @@
     "input [rbd=5404002,fuente=junji,modo=of_bys_item,concepto=Mantención menor,mes=NOVIEMBRE] = 584286",
     "input [rbd=5404002,fuente=junji,modo=of_bys_item,concepto=Mantención menor,mes=DICIEMBRE] = 584286"
    ],
-   "htmlHash": "0ecc2df1295202"
+   "htmlHash": "1b58e63d49a2b3"
   },
   "modal.of.faep.1121": {
    "text": [
@@ -8312,7 +8366,7 @@
     "input [rbd=1121,fuente=faep,modo=of_bys_item,concepto=Servicios básicos,mes=NOVIEMBRE] = 1232714",
     "input [rbd=1121,fuente=faep,modo=of_bys_item,concepto=Servicios básicos,mes=DICIEMBRE] = 1232714"
    ],
-   "htmlHash": "012f8f2bc25a63"
+   "htmlHash": "15ee765de1a351"
   },
   "modal.of.faep.AC": {
    "text": [
@@ -8571,7 +8625,7 @@
     "input [rbd=AC,fuente=faep,modo=of_bys_item,concepto=Servicios básicos,mes=NOVIEMBRE] = 4928000",
     "input [rbd=AC,fuente=faep,modo=of_bys_item,concepto=Servicios básicos,mes=DICIEMBRE] = 4928000"
    ],
-   "htmlHash": "07374b9dee0894"
+   "htmlHash": "020cfb4569a217"
   },
   "modal.of.figa.AC": {
    "text": [
@@ -8830,7 +8884,7 @@
     "input [rbd=AC,fuente=figa,modo=of_bys_item,concepto=Mantención menor,mes=NOVIEMBRE] = 4700000",
     "input [rbd=AC,fuente=figa,modo=of_bys_item,concepto=Mantención menor,mes=DICIEMBRE] = 4700000"
    ],
-   "htmlHash": "1cfd9710aab2e9"
+   "htmlHash": "1bc62e29427d0a"
   },
   "modal.of.aporte_educ.1121": {
    "text": [
@@ -9089,7 +9143,7 @@
     "input [rbd=1121,fuente=aporte_educ,modo=of_bys_item,concepto=Transporte escolar,mes=NOVIEMBRE] = 1019286",
     "input [rbd=1121,fuente=aporte_educ,modo=of_bys_item,concepto=Transporte escolar,mes=DICIEMBRE] = 1019286"
    ],
-   "htmlHash": "05c409e7ff771e"
+   "htmlHash": "0e19993773cd57"
   },
   "modal.of.aporte_junji.5402002": {
    "text": [
@@ -9335,7 +9389,7 @@
     "input [rbd=5402002,fuente=aporte_junji,modo=of_bys_item,concepto=Alimentación,mes=NOVIEMBRE] = 124143",
     "input [rbd=5402002,fuente=aporte_junji,modo=of_bys_item,concepto=Alimentación,mes=DICIEMBRE] = 124143"
    ],
-   "htmlHash": "0d9dc67753e020"
+   "htmlHash": "077b23cb137aef"
   },
   "ejec.sep.agregado": {
    "text": [
@@ -9353,6 +9407,7 @@
     "FIGA",
     "Aporte Educ.",
     "Aporte JUNJI",
+    "Contingencia Infra.",
     "Consolidado",
     "Personal (Remuneraciones + Honorarios)",
     "Bienes y Servicios (22+29)",
@@ -9423,7 +9478,7 @@
    "svg": [
     "172bb22eeacfd8"
    ],
-   "htmlHash": "1a283dac32aa7f"
+   "htmlHash": "1c670e13e02062"
   },
   "ejec.sep.1121": {
    "text": [
@@ -9441,6 +9496,7 @@
     "FIGA",
     "Aporte Educ.",
     "Aporte JUNJI",
+    "Contingencia Infra.",
     "Consolidado",
     "Personal (Remuneraciones + Honorarios)",
     "Bienes y Servicios (22+29)",
@@ -9515,7 +9571,7 @@
    "svg": [
     "11df295c82df6c"
    ],
-   "htmlHash": "096b5394d55e1d"
+   "htmlHash": "00521316b58c26"
   },
   "ejec.sep.1121.solo-bys": {
    "text": [
@@ -9533,6 +9589,7 @@
     "FIGA",
     "Aporte Educ.",
     "Aporte JUNJI",
+    "Contingencia Infra.",
     "Consolidado",
     "Personal (Remuneraciones + Honorarios)",
     "Bienes y Servicios (22+29)",
@@ -9605,7 +9662,7 @@
    "svg": [
     "00cf95145057be"
    ],
-   "htmlHash": "0b819e27f5730f"
+   "htmlHash": "043930cc01349e"
   },
   "ejec.general": {
    "text": [
@@ -9623,6 +9680,7 @@
     "FIGA",
     "Aporte Educ.",
     "Aporte JUNJI",
+    "Contingencia Infra.",
     "Consolidado",
     "Remuneraciones",
     "Bienes y Servicios",
@@ -9713,7 +9771,7 @@
    "svg": [
     "1667dce19e5b2e"
    ],
-   "htmlHash": "0b32e0f0b9639e"
+   "htmlHash": "06043ede9f93c7"
   },
   "ejec.pie": {
    "text": [
@@ -9731,6 +9789,7 @@
     "FIGA",
     "Aporte Educ.",
     "Aporte JUNJI",
+    "Contingencia Infra.",
     "Consolidado",
     "Remuneraciones",
     "Bienes y Servicios",
@@ -9821,7 +9880,7 @@
    "svg": [
     "06acc2bbcb2fe5"
    ],
-   "htmlHash": "07283f12190c7c"
+   "htmlHash": "12f4e050a64f83"
   },
   "ejec.mantenimiento": {
    "text": [
@@ -9839,6 +9898,7 @@
     "FIGA",
     "Aporte Educ.",
     "Aporte JUNJI",
+    "Contingencia Infra.",
     "Consolidado",
     "Remuneraciones",
     "Bienes y Servicios",
@@ -9929,7 +9989,7 @@
    "svg": [
     "131acb8efd28b2"
    ],
-   "htmlHash": "1afbffdf2515c3"
+   "htmlHash": "01a6a65f04f8e6"
   },
   "ejec.prorretencion": {
    "text": [
@@ -9947,6 +10007,7 @@
     "FIGA",
     "Aporte Educ.",
     "Aporte JUNJI",
+    "Contingencia Infra.",
     "Consolidado",
     "Remuneraciones",
     "Bienes y Servicios",
@@ -10037,7 +10098,7 @@
    "svg": [
     "16f77a8d646139"
    ],
-   "htmlHash": "06bbf8e8c90fd8"
+   "htmlHash": "07c2c8f4414537"
   },
   "ejec.junji": {
    "text": [
@@ -10055,6 +10116,7 @@
     "FIGA",
     "Aporte Educ.",
     "Aporte JUNJI",
+    "Contingencia Infra.",
     "Consolidado",
     "Remuneraciones",
     "Bienes y Servicios",
@@ -10145,7 +10207,7 @@
    "svg": [
     "0fdcc8d1b8a58c"
    ],
-   "htmlHash": "0a5818d56a09f8"
+   "htmlHash": "1f26e1f7e752df"
   },
   "ejec.faep": {
    "text": [
@@ -10163,6 +10225,7 @@
     "FIGA",
     "Aporte Educ.",
     "Aporte JUNJI",
+    "Contingencia Infra.",
     "Consolidado",
     "Remuneraciones",
     "Bienes y Servicios",
@@ -10253,7 +10316,7 @@
    "svg": [
     "0331dcb724fd0d"
    ],
-   "htmlHash": "0111aa4f55da21"
+   "htmlHash": "16bf9af0fc74fd"
   },
   "ejec.figa": {
    "text": [
@@ -10271,6 +10334,7 @@
     "FIGA",
     "Aporte Educ.",
     "Aporte JUNJI",
+    "Contingencia Infra.",
     "Consolidado",
     "Remuneraciones",
     "Bienes y Servicios",
@@ -10361,7 +10425,7 @@
    "svg": [
     "0d727062489eb7"
    ],
-   "htmlHash": "1e0a0366a5b10d"
+   "htmlHash": "105f72d31860dd"
   },
   "ejec.aporte_educ": {
    "text": [
@@ -10379,6 +10443,7 @@
     "FIGA",
     "Aporte Educ.",
     "Aporte JUNJI",
+    "Contingencia Infra.",
     "Consolidado",
     "Remuneraciones",
     "Bienes y Servicios",
@@ -10469,7 +10534,7 @@
    "svg": [
     "1a983e988014fc"
    ],
-   "htmlHash": "1bbf9c3dff8856"
+   "htmlHash": "0299dbe33ab0b2"
   },
   "ejec.aporte_junji": {
    "text": [
@@ -10487,6 +10552,7 @@
     "FIGA",
     "Aporte Educ.",
     "Aporte JUNJI",
+    "Contingencia Infra.",
     "Consolidado",
     "Remuneraciones",
     "Bienes y Servicios",
@@ -10576,7 +10642,7 @@
    "svg": [
     "0d50f81a58252d"
    ],
-   "htmlHash": "0e2f31184a5ac4"
+   "htmlHash": "01a69ae8867eee"
   },
   "ejec.consolidado": {
    "text": [
@@ -10594,13 +10660,14 @@
     "FIGA",
     "Aporte Educ.",
     "Aporte JUNJI",
+    "Contingencia Infra.",
     "Consolidado",
     "Remuneraciones",
     "Bienes y Servicios",
     "Honorarios (Subt. 21)",
     "Total (Rem. + Hon. + B&S)",
     "🖨 Exportar PDF",
-    "Consolidado: suma SEP y las 12 fuentes (en SEP el ingreso es real hasta Julio y las remuneraciones hasta el corte de cada RBD). Sin meta: el % se calcula contra el Ingreso anual Total (Real+Proy) de la selección ($10.271.765.730). Corte real/proyectado: \"Real hasta\" de cada entidad — entre Abril y Diciembre (cortes distintos entre entidades).",
+    "Consolidado: suma SEP y las 13 fuentes (en SEP el ingreso es real hasta Julio y las remuneraciones hasta el corte de cada RBD). Sin meta: el % se calcula contra el Ingreso anual Total (Real+Proy) de la selección ($10.271.765.730). Corte real/proyectado: \"Real hasta\" de cada entidad — entre Abril y Diciembre (cortes distintos entre entidades).",
     "% Ejec. Remuneraciones — Real",
     "27,0%",
     "Solo lo ejecutado ($2.769.407.715) sobre el Ingreso anual Total",
@@ -10683,7 +10750,7 @@
    "svg": [
     "19316587d32e72"
    ],
-   "htmlHash": "11dd51bd9bbf6f"
+   "htmlHash": "09421879e115fd"
   },
   "ejec.general.1121": {
    "text": [
@@ -10701,6 +10768,7 @@
     "FIGA",
     "Aporte Educ.",
     "Aporte JUNJI",
+    "Contingencia Infra.",
     "Consolidado",
     "Remuneraciones",
     "Bienes y Servicios",
@@ -10791,7 +10859,7 @@
    "svg": [
     "05e4cdf4ecb6ff"
    ],
-   "htmlHash": "174048407f42df"
+   "htmlHash": "0a97114385e811"
   },
   "ejec.general.1121.sin-total": {
    "text": [
@@ -10809,6 +10877,7 @@
     "FIGA",
     "Aporte Educ.",
     "Aporte JUNJI",
+    "Contingencia Infra.",
     "Consolidado",
     "Remuneraciones",
     "Bienes y Servicios",
@@ -10897,7 +10966,7 @@
    "svg": [
     "1e28e65fbbbe5f"
    ],
-   "htmlHash": "09125082ad35f0"
+   "htmlHash": "1cebeb682972ce"
   },
   "ejec.sep.1128": {
    "text": [
@@ -10915,6 +10984,7 @@
     "FIGA",
     "Aporte Educ.",
     "Aporte JUNJI",
+    "Contingencia Infra.",
     "Consolidado",
     "Personal (Remuneraciones + Honorarios)",
     "Bienes y Servicios (22+29)",
@@ -10986,7 +11056,7 @@
    "svg": [
     "11b9748d562e4e"
    ],
-   "htmlHash": "1074703c218d46"
+   "htmlHash": "1608a58e46a8a0"
   },
   "rep.vz.default": {
    "text": [
@@ -11003,6 +11073,7 @@
     "🌐 FIGA",
     "🏛️ Aporte Fiscal Educ.",
     "🍼 Aporte Fiscal JUNJI",
+    "🏫 Contingencia Infra.",
     "Entidades (69 de 69 seleccionadas)",
     "Por fuente",
     "Por código / concepto (consolidado)",
@@ -11030,6 +11101,7 @@
     "▸🌐 FIGA $386.772.000 $0 $386.772.000 📅",
     "▸🏛️ Aporte Fiscal Extraord. Educación $179.801.000 $182.083.000 $361.884.000 📅",
     "▸🍼 Aporte Fiscal Extraord. JUNJI $32.395.000 $23.139.290 $55.534.290 📅",
+    "🏫 Contingencia para mantención y reparación de infraestructura Escolar (Plan de Reactivación Educativa) $0 $0 $0 📅",
     "Total Ingresos $6.319.118.000 $3.952.647.730 $10.271.765.730",
     "Concepto Real Proyectado Total",
     "▸🎓 SEP $1.655.547.712 $1.262.364.425 $2.917.912.137 📅",
@@ -11045,6 +11117,7 @@
     "▸🌐 FIGA $303.939.435 $0 $303.939.435 📅",
     "▸🏛️ Aporte Fiscal Extraord. Educación $147.540.000 $146.784.000 $294.324.000 📅",
     "▸🍼 Aporte Fiscal Extraord. JUNJI $28.812.000 $20.580.000 $49.392.000 📅",
+    "🏫 Contingencia para mantención y reparación de infraestructura Escolar (Plan de Reactivación Educativa) $0 $0 $0 📅",
     "Total Gastos $3.314.759.572 $2.245.073.575 $5.559.833.147"
    ],
    "campos": [
@@ -11061,6 +11134,7 @@
     "activo [vzFuente=figa] = 🌐 FIGA",
     "activo [vzFuente=aporte_educ] = 🏛️ Aporte Fiscal Educ.",
     "activo [vzFuente=aporte_junji] = 🍼 Aporte Fiscal JUNJI",
+    "activo [vzFuente=contingencia_infra] = 🏫 Contingencia Infra.",
     "activo [vzAgrupar=fuente] = Por fuente"
    ],
    "kpi": [
@@ -11068,7 +11142,7 @@
     "SALDO PROYECTADO | $1.707.574.155",
     "SALDO TOTAL (REAL+PROY) | $4.711.932.583"
    ],
-   "htmlHash": "1259602f6189d7"
+   "htmlHash": "173d1c3488595c"
   },
   "rep.vz.expandido": {
    "text": [
@@ -11085,6 +11159,7 @@
     "🌐 FIGA",
     "🏛️ Aporte Fiscal Educ.",
     "🍼 Aporte Fiscal JUNJI",
+    "🏫 Contingencia Infra.",
     "Entidades (69 de 69 seleccionadas)",
     "Por fuente",
     "Por código / concepto (consolidado)",
@@ -11126,6 +11201,7 @@
     "Ingreso $179.801.000 $182.083.000 $361.884.000 📅",
     "▾🍼 Aporte Fiscal Extraord. JUNJI $32.395.000 $23.139.290 $55.534.290 📅",
     "Ingreso $32.395.000 $23.139.290 $55.534.290 📅",
+    "🏫 Contingencia para mantención y reparación de infraestructura Escolar (Plan de Reactivación Educativa) $0 $0 $0 📅",
     "Total Ingresos $6.319.118.000 $3.952.647.730 $10.271.765.730",
     "Concepto Real Proyectado Total",
     "▾🎓 SEP $1.655.547.712 $1.262.364.425 $2.917.912.137 📅",
@@ -11220,6 +11296,7 @@
     "Remuneraciones $24.073.000 $17.194.995 $41.267.995 📅",
     "▾Bienes y Servicios $4.739.000 $3.385.005 $8.124.005 📅",
     "Alimentación $4.739.000 $3.385.005 $8.124.005 📅",
+    "🏫 Contingencia para mantención y reparación de infraestructura Escolar (Plan de Reactivación Educativa) $0 $0 $0 📅",
     "Total Gastos $3.314.759.572 $2.245.073.575 $5.559.833.147"
    ],
    "campos": [
@@ -11236,6 +11313,7 @@
     "activo [vzFuente=figa] = 🌐 FIGA",
     "activo [vzFuente=aporte_educ] = 🏛️ Aporte Fiscal Educ.",
     "activo [vzFuente=aporte_junji] = 🍼 Aporte Fiscal JUNJI",
+    "activo [vzFuente=contingencia_infra] = 🏫 Contingencia Infra.",
     "activo [vzAgrupar=fuente] = Por fuente"
    ],
    "kpi": [
@@ -11243,7 +11321,7 @@
     "SALDO PROYECTADO | $1.707.574.155",
     "SALDO TOTAL (REAL+PROY) | $4.711.932.583"
    ],
-   "htmlHash": "15d7dc7a134115"
+   "htmlHash": "14a0c07770741b"
   },
   "rep.vz.por-codigo": {
    "text": [
@@ -11260,6 +11338,7 @@
     "🌐 FIGA",
     "🏛️ Aporte Fiscal Educ.",
     "🍼 Aporte Fiscal JUNJI",
+    "🏫 Contingencia Infra.",
     "Entidades (69 de 69 seleccionadas)",
     "Por fuente",
     "Por código / concepto (consolidado)",
@@ -11418,6 +11497,7 @@
     "activo [vzFuente=figa] = 🌐 FIGA",
     "activo [vzFuente=aporte_educ] = 🏛️ Aporte Fiscal Educ.",
     "activo [vzFuente=aporte_junji] = 🍼 Aporte Fiscal JUNJI",
+    "activo [vzFuente=contingencia_infra] = 🏫 Contingencia Infra.",
     "activo [vzAgrupar=codigo] = Por código / concepto (consolidado)"
    ],
    "kpi": [
@@ -11425,7 +11505,7 @@
     "SALDO PROYECTADO | $1.707.574.155",
     "SALDO TOTAL (REAL+PROY) | $4.711.932.583"
    ],
-   "htmlHash": "066547eee10f43"
+   "htmlHash": "0f5886d2850e4a"
   },
   "rep.vz.subconjunto": {
    "text": [
@@ -11442,6 +11522,7 @@
     "🌐 FIGA",
     "🏛️ Aporte Fiscal Educ.",
     "🍼 Aporte Fiscal JUNJI",
+    "🏫 Contingencia Infra.",
     "Entidades (3 de 69 seleccionadas)",
     "Por fuente",
     "Por código / concepto (consolidado)",
@@ -11515,7 +11596,7 @@
     "SALDO PROYECTADO | $150.569.290",
     "SALDO TOTAL (REAL+PROY) | $364.819.723"
    ],
-   "htmlHash": "0dff90035c320f"
+   "htmlHash": "1f64b3b6e2da41"
   },
   "rep.vz.sin-seleccion": {
    "text": [
@@ -11532,6 +11613,7 @@
     "🌐 FIGA",
     "🏛️ Aporte Fiscal Educ.",
     "🍼 Aporte Fiscal JUNJI",
+    "🏫 Contingencia Infra.",
     "Entidades (3 de 69 seleccionadas)",
     "Por fuente",
     "Por código / concepto (consolidado)",
@@ -11560,7 +11642,7 @@
     "SALDO PROYECTADO | $0",
     "SALDO TOTAL (REAL+PROY) | $0"
    ],
-   "htmlHash": "0130b013268f5e"
+   "htmlHash": "1b1cf8a4bee8a7"
   },
   "rep.pers.catalogo-grupos": {
    "text": [
@@ -11576,9 +11658,10 @@
     "👨‍👩‍👧 Asig. Familiar (4)",
     "🌐 FIGA (7)",
     "🏛️ Aporte Fiscal Educ. (7)",
-    "🍼 Aporte Fiscal JUNJI (6)"
+    "🍼 Aporte Fiscal JUNJI (6)",
+    "🏫 Contingencia Infra. (5)"
    ],
-   "htmlHash": "0d3501b9070d00"
+   "htmlHash": "1b3f494029c439"
   },
   "rep.pers.sep": {
    "text": [
@@ -11643,13 +11726,13 @@
     "🖨 Exportar PDF",
     "INGRESO",
     "$10.271.765.730",
-    "SEP + 12 fuentes · Total (Real+Proy)",
+    "SEP + 13 fuentes · Total (Real+Proy)",
     "GASTO REMUNERACIONES",
     "$4.673.736.280",
     "Total (Real+Proy)",
     "GASTO HONORARIOS (SUBT. 21)",
     "$0",
-    "SEP + 12 fuentes · Total (Real+Proy)",
+    "SEP + 13 fuentes · Total (Real+Proy)",
     "GASTO BIENES Y SERVICIOS",
     "$886.096.867",
     "Total (Real+Proy)",
@@ -11661,7 +11744,7 @@
     "▲ Superávit",
     "ENTIDADES EN DÉFICIT",
     "15",
-    "suma de SEP y las fuentes · de 703 (saldo Total)",
+    "suma de SEP y las fuentes · de 759 (saldo Total)",
     "Por fuente de financiamiento — haz clic en una tarjeta para ir a su pestaña",
     "🎓",
     "SEP",
@@ -11816,6 +11899,17 @@
     "Ejecución (Gasto / Ingreso)",
     "88,9%",
     "0 de 13 entidades en déficit",
+    "🏫",
+    "Contingencia Infra.",
+    "Sin datos",
+    "SALDO TOTAL (REAL+PROY)",
+    "$0",
+    "Ingreso",
+    "0 M",
+    "Gasto",
+    "0 M",
+    "Sin datos cargados todavía",
+    "0 de 56 entidades en déficit",
     "💼 Fondos Fijos — control operativo",
     "Abrir control",
     "No participa en el ingreso, gasto, saldo ni déficit consolidados. Gasto aceptado: $0 · Pendiente General: $0 · Pendiente SIGFE: $0.",
@@ -11862,6 +11956,9 @@
     "🍼 Aporte Fiscal JUNJI",
     "55,5 M",
     "49,4 M",
+    "🏫 Contingencia Infra.",
+    "0 M",
+    "0 M",
     "Composición del gasto",
     "Remuneraciones",
     "Honorarios (Subt. 21)",
@@ -11898,6 +11995,8 @@
     "🍼 Aporte Fiscal JUNJI",
     "84%",
     "16%",
+    "🏫 Contingencia Infra.",
+    "sin gasto",
     "Ver datos en tabla",
     "Fuente Ingreso Remuneraciones Honorarios (Subt. 21) Bienes y Servicios Gasto Total Saldo Gasto/Ingreso",
     "SEP $5.060.664.595 $2.731.906.570 $0 $186.005.567 $2.917.912.137 $2.142.752.458 57,7%",
@@ -11913,6 +12012,7 @@
     "FIGA $386.772.000 $155.033.145 $0 $148.906.290 $303.939.435 $82.832.565 78,6%",
     "Aporte Fiscal Educ. $361.884.000 $150.063.430 $0 $144.260.570 $294.324.000 $67.560.000 81,3%",
     "Aporte Fiscal JUNJI $55.534.290 $41.267.995 $0 $8.124.005 $49.392.000 $6.142.290 88,9%",
+    "Contingencia Infra. $0 $0 $0 $0 $0 $0 —",
     "Evolución mensual consolidada",
     "Ingreso",
     "Gasto",
@@ -12007,12 +12107,13 @@
     "card asignacion_familiar: ing=0 rem=0 hon=0 bys=0 gas=0 saldo=0",
     "card figa: ing=386772000 rem=155033145 hon=0 bys=148906290 gas=303939435 saldo=82832565",
     "card aporte_educ: ing=361884000 rem=150063430 hon=0 bys=144260570 gas=294324000 saldo=67560000",
-    "card aporte_junji: ing=55534290 rem=41267995 hon=0 bys=8124005 gas=49392000 saldo=6142290"
+    "card aporte_junji: ing=55534290 rem=41267995 hon=0 bys=8124005 gas=49392000 saldo=6142290",
+    "card contingencia_infra: ing=0 rem=0 hon=0 bys=0 gas=0 saldo=0"
    ],
    "svg": [
     "1fbad05d170a2d"
    ],
-   "htmlHash": "11ce4e58921fea"
+   "htmlHash": "170ea50c332ef0"
   },
   "cierre.dashboard.real": {
    "text": [
@@ -12025,13 +12126,13 @@
     "🖨 Exportar PDF",
     "INGRESO",
     "$7.775.464.862",
-    "SEP + 12 fuentes · Real (ejecutado)",
+    "SEP + 13 fuentes · Real (ejecutado)",
     "GASTO REMUNERACIONES",
     "$3.567.312.858",
     "Real (ejecutado)",
     "GASTO HONORARIOS (SUBT. 21)",
     "$0",
-    "SEP + 12 fuentes · Real (ejecutado)",
+    "SEP + 13 fuentes · Real (ejecutado)",
     "GASTO BIENES Y SERVICIOS",
     "$604.776.001",
     "Real (ejecutado)",
@@ -12043,7 +12144,7 @@
     "▲ Superávit",
     "ENTIDADES EN DÉFICIT",
     "15",
-    "suma de SEP y las fuentes · de 703 (saldo Total)",
+    "suma de SEP y las fuentes · de 759 (saldo Total)",
     "Por fuente de financiamiento — haz clic en una tarjeta para ir a su pestaña",
     "🎓",
     "SEP",
@@ -12198,6 +12299,17 @@
     "Ejecución (Gasto / Ingreso)",
     "88,9%",
     "0 de 13 entidades en déficit",
+    "🏫",
+    "Contingencia Infra.",
+    "Sin datos",
+    "SALDO REAL (EJECUTADO)",
+    "$0",
+    "Ingreso",
+    "0 M",
+    "Gasto",
+    "0 M",
+    "Sin datos cargados todavía",
+    "0 de 56 entidades en déficit",
     "💼 Fondos Fijos — control operativo",
     "Abrir control",
     "No participa en el ingreso, gasto, saldo ni déficit consolidados. Gasto aceptado: $0 · Pendiente General: $0 · Pendiente SIGFE: $0.",
@@ -12244,6 +12356,9 @@
     "🍼 Aporte Fiscal JUNJI",
     "41,7 M",
     "37,0 M",
+    "🏫 Contingencia Infra.",
+    "0 M",
+    "0 M",
     "Composición del gasto",
     "Remuneraciones",
     "Honorarios (Subt. 21)",
@@ -12280,6 +12395,8 @@
     "🍼 Aporte Fiscal JUNJI",
     "84%",
     "16%",
+    "🏫 Contingencia Infra.",
+    "sin gasto",
     "Ver datos en tabla",
     "Fuente Ingreso Remuneraciones Honorarios (Subt. 21) Bienes y Servicios Gasto Total Saldo Gasto/Ingreso",
     "SEP $3.816.926.009 $2.092.457.000 $0 $93.790.567 $2.186.247.567 $1.630.678.442 57,3%",
@@ -12295,6 +12412,7 @@
     "FIGA $290.079.000 $116.274.858 $0 $111.679.716 $227.954.574 $62.124.426 78,6%",
     "Aporte Fiscal Educ. $271.413.000 $112.547.572 $0 $108.195.428 $220.743.000 $50.670.000 81,3%",
     "Aporte Fiscal JUNJI $41.650.716 $30.950.998 $0 $6.093.002 $37.044.000 $4.606.716 88,9%",
+    "Contingencia Infra. $0 $0 $0 $0 $0 $0 —",
     "Evolución mensual consolidada",
     "Ingreso",
     "Gasto",
@@ -12381,12 +12499,13 @@
     "card asignacion_familiar: ing=0 rem=0 hon=0 bys=0 gas=0 saldo=0",
     "card figa: ing=290079000 rem=116274858 hon=0 bys=111679716 gas=227954574 saldo=62124426",
     "card aporte_educ: ing=271413000 rem=112547572 hon=0 bys=108195428 gas=220743000 saldo=50670000",
-    "card aporte_junji: ing=41650716 rem=30950998 hon=0 bys=6093002 gas=37044000 saldo=4606716"
+    "card aporte_junji: ing=41650716 rem=30950998 hon=0 bys=6093002 gas=37044000 saldo=4606716",
+    "card contingencia_infra: ing=0 rem=0 hon=0 bys=0 gas=0 saldo=0"
    ],
    "svg": [
     "0be143417811f7"
    ],
-   "htmlHash": "161ba8481050ee"
+   "htmlHash": "07f357402f67b2"
   },
   "cierre.dashboard.proy": {
    "text": [
@@ -12399,13 +12518,13 @@
     "🖨 Exportar PDF",
     "INGRESO",
     "$2.496.300.868",
-    "SEP + 12 fuentes · Proyectado",
+    "SEP + 13 fuentes · Proyectado",
     "GASTO REMUNERACIONES",
     "$1.106.423.422",
     "Proyectado",
     "GASTO HONORARIOS (SUBT. 21)",
     "$0",
-    "SEP + 12 fuentes · Proyectado",
+    "SEP + 13 fuentes · Proyectado",
     "GASTO BIENES Y SERVICIOS",
     "$281.320.866",
     "Proyectado",
@@ -12417,7 +12536,7 @@
     "▲ Superávit",
     "ENTIDADES EN DÉFICIT",
     "15",
-    "suma de SEP y las fuentes · de 703 (saldo Total)",
+    "suma de SEP y las fuentes · de 759 (saldo Total)",
     "Por fuente de financiamiento — haz clic en una tarjeta para ir a su pestaña",
     "🎓",
     "SEP",
@@ -12572,6 +12691,17 @@
     "Ejecución (Gasto / Ingreso)",
     "88,9%",
     "0 de 13 entidades en déficit",
+    "🏫",
+    "Contingencia Infra.",
+    "Sin datos",
+    "SALDO PROYECTADO",
+    "$0",
+    "Ingreso",
+    "0 M",
+    "Gasto",
+    "0 M",
+    "Sin datos cargados todavía",
+    "0 de 56 entidades en déficit",
     "💼 Fondos Fijos — control operativo",
     "Abrir control",
     "No participa en el ingreso, gasto, saldo ni déficit consolidados. Gasto aceptado: $0 · Pendiente General: $0 · Pendiente SIGFE: $0.",
@@ -12618,6 +12748,9 @@
     "🍼 Aporte Fiscal JUNJI",
     "13,9 M",
     "12,3 M",
+    "🏫 Contingencia Infra.",
+    "0 M",
+    "0 M",
     "Composición del gasto",
     "Remuneraciones",
     "Honorarios (Subt. 21)",
@@ -12657,6 +12790,8 @@
     "🍼 Aporte Fiscal JUNJI",
     "84%",
     "16%",
+    "🏫 Contingencia Infra.",
+    "sin gasto",
     "Ver datos en tabla",
     "Fuente Ingreso Remuneraciones Honorarios (Subt. 21) Bienes y Servicios Gasto Total Saldo Gasto/Ingreso",
     "SEP $1.243.738.586 $639.449.570 $0 $92.215.000 $731.664.570 $512.074.016 58,8%",
@@ -12672,6 +12807,7 @@
     "FIGA $96.693.000 $38.758.287 $0 $37.226.574 $75.984.861 $20.708.139 78,6%",
     "Aporte Fiscal Educ. $90.471.000 $37.515.858 $0 $36.065.142 $73.581.000 $16.890.000 81,3%",
     "Aporte Fiscal JUNJI $13.883.574 $10.316.997 $0 $2.031.003 $12.348.000 $1.535.574 88,9%",
+    "Contingencia Infra. $0 $0 $0 $0 $0 $0 —",
     "Evolución mensual consolidada",
     "Ingreso",
     "Gasto",
@@ -12758,12 +12894,13 @@
     "card asignacion_familiar: ing=0 rem=0 hon=0 bys=0 gas=0 saldo=0",
     "card figa: ing=96693000 rem=38758287 hon=0 bys=37226574 gas=75984861 saldo=20708139",
     "card aporte_educ: ing=90471000 rem=37515858 hon=0 bys=36065142 gas=73581000 saldo=16890000",
-    "card aporte_junji: ing=13883574 rem=10316997 hon=0 bys=2031003 gas=12348000 saldo=1535574"
+    "card aporte_junji: ing=13883574 rem=10316997 hon=0 bys=2031003 gas=12348000 saldo=1535574",
+    "card contingencia_infra: ing=0 rem=0 hon=0 bys=0 gas=0 saldo=0"
    ],
    "svg": [
     "1d88b961162924"
    ],
-   "htmlHash": "0f5722ebabfa3b"
+   "htmlHash": "1bf074ea9f8596"
   },
   "cierre.sep": {
    "text": [
@@ -13028,7 +13165,7 @@
     "Datos a revisar | 0",
     "⚠ Gasto SEP sin marco | 1"
    ],
-   "htmlHash": "0525e3ab5910ec"
+   "htmlHash": "13a5dc99d3e9b0"
   },
   "cierre.modal.sep.1121": {
    "text": [
@@ -13367,7 +13504,7 @@
     "select [field=codigo] opciones(52) = 410501,410502,410503,410601,410602,410603,410604,410605,410606,410607,410608,410609,410801,410802,410803,410804,410806,410901,410903,410904,410905,410906,410909,410910,410913,410918,411001,411403,411404,411501,411502,411503,411504,411601,411602,411603,411604,411608,411610,411701,411702,411703,411704,410701,410702,410703,410704,410705,410706,410707,411802",
     "select [field=tipoDocumento] = Tipo de documento…"
    ],
-   "htmlHash": "130e6edebc8337"
+   "htmlHash": "1a2301565cf38b"
   },
   "cierre.modal.sep.1122": {
    "text": [
@@ -13661,7 +13798,7 @@
     "select [field=codigo] opciones(52) = 410501,410502,410503,410601,410602,410603,410604,410605,410606,410607,410608,410609,410801,410802,410803,410804,410806,410901,410903,410904,410905,410906,410909,410910,410913,410918,411001,411403,411404,411501,411502,411503,411504,411601,411602,411603,411604,411608,411610,411701,411702,411703,411704,410701,410702,410703,410704,410705,410706,410707,411802",
     "select [field=tipoDocumento] = Tipo de documento…"
    ],
-   "htmlHash": "1fc843efeeea4d"
+   "htmlHash": "1e671882145a7e"
   },
   "cierre.modal.sep.1123": {
    "text": [
@@ -13964,7 +14101,7 @@
     "select [field=codigo] opciones(52) = 410501,410502,410503,410601,410602,410603,410604,410605,410606,410607,410608,410609,410801,410802,410803,410804,410806,410901,410903,410904,410905,410906,410909,410910,410913,410918,411001,411403,411404,411501,411502,411503,411504,411601,411602,411603,411604,411608,411610,411701,411702,411703,411704,410701,410702,410703,410704,410705,410706,410707,411802",
     "select [field=tipoDocumento] = Tipo de documento…"
    ],
-   "htmlHash": "13405c040a1d44"
+   "htmlHash": "144384ad00eab4"
   },
   "cierre.modal.sep.1128": {
    "text": [
@@ -14264,7 +14401,7 @@
     "select [field=codigo] opciones(52) = 410501,410502,410503,410601,410602,410603,410604,410605,410606,410607,410608,410609,410801,410802,410803,410804,410806,410901,410903,410904,410905,410906,410909,410910,410913,410918,411001,411403,411404,411501,411502,411503,411504,411601,411602,411603,411604,411608,411610,411701,411702,411703,411704,410701,410702,410703,410704,410705,410706,410707,411802",
     "select [field=tipoDocumento] = Tipo de documento…"
    ],
-   "htmlHash": "1b7b9e756961a3"
+   "htmlHash": "17b6c418381d65"
   },
   "cierre.ejec.consolidado": {
    "text": [
@@ -14282,13 +14419,14 @@
     "FIGA",
     "Aporte Educ.",
     "Aporte JUNJI",
+    "Contingencia Infra.",
     "Consolidado",
     "Remuneraciones",
     "Bienes y Servicios",
     "Honorarios (Subt. 21)",
     "Total (Rem. + Hon. + B&S)",
     "🖨 Exportar PDF",
-    "Consolidado: suma SEP y las 12 fuentes (en SEP el ingreso es real entre Agosto y Diciembre (corte propio de cada RBD) y las remuneraciones hasta el corte de cada RBD). Sin meta: el % se calcula contra el Ingreso anual Total (Real+Proy) de la selección ($10.271.765.730). Corte real/proyectado: \"Real hasta\" de cada entidad — entre Mayo y Diciembre (cortes distintos entre entidades).",
+    "Consolidado: suma SEP y las 13 fuentes (en SEP el ingreso es real entre Agosto y Diciembre (corte propio de cada RBD) y las remuneraciones hasta el corte de cada RBD). Sin meta: el % se calcula contra el Ingreso anual Total (Real+Proy) de la selección ($10.271.765.730). Corte real/proyectado: \"Real hasta\" de cada entidad — entre Mayo y Diciembre (cortes distintos entre entidades).",
     "% Ejec. Remuneraciones — Real",
     "34,7%",
     "Solo lo ejecutado ($3.567.312.858) sobre el Ingreso anual Total",
@@ -14371,7 +14509,7 @@
    "svg": [
     "14fd4b775aafa5"
    ],
-   "htmlHash": "0a0334fed2736a"
+   "htmlHash": "0a85c5d795b127"
   },
   "cierre.rep.vz.default": {
    "text": [
@@ -14388,6 +14526,7 @@
     "🌐 FIGA",
     "🏛️ Aporte Fiscal Educ.",
     "🍼 Aporte Fiscal JUNJI",
+    "🏫 Contingencia Infra.",
     "Entidades (69 de 69 seleccionadas)",
     "Por fuente",
     "Por código / concepto (consolidado)",
@@ -14415,6 +14554,7 @@
     "▸🌐 FIGA $290.079.000 $96.693.000 $386.772.000 📅",
     "▸🏛️ Aporte Fiscal Extraord. Educación $271.413.000 $90.471.000 $361.884.000 📅",
     "▸🍼 Aporte Fiscal Extraord. JUNJI $41.650.716 $13.883.574 $55.534.290 📅",
+    "🏫 Contingencia para mantención y reparación de infraestructura Escolar (Plan de Reactivación Educativa) $0 $0 $0 📅",
     "Total Ingresos $7.775.464.862 $2.496.300.868 $10.271.765.730",
     "Concepto Real Proyectado Total",
     "▸🎓 SEP $2.186.247.567 $731.664.570 $2.917.912.137 📅",
@@ -14430,6 +14570,7 @@
     "▸🌐 FIGA $227.954.574 $75.984.861 $303.939.435 📅",
     "▸🏛️ Aporte Fiscal Extraord. Educación $220.743.000 $73.581.000 $294.324.000 📅",
     "▸🍼 Aporte Fiscal Extraord. JUNJI $37.044.000 $12.348.000 $49.392.000 📅",
+    "🏫 Contingencia para mantención y reparación de infraestructura Escolar (Plan de Reactivación Educativa) $0 $0 $0 📅",
     "Total Gastos $4.172.088.859 $1.387.744.288 $5.559.833.147"
    ],
    "campos": [
@@ -14446,6 +14587,7 @@
     "activo [vzFuente=figa] = 🌐 FIGA",
     "activo [vzFuente=aporte_educ] = 🏛️ Aporte Fiscal Educ.",
     "activo [vzFuente=aporte_junji] = 🍼 Aporte Fiscal JUNJI",
+    "activo [vzFuente=contingencia_infra] = 🏫 Contingencia Infra.",
     "activo [vzAgrupar=fuente] = Por fuente"
    ],
    "kpi": [
@@ -14453,7 +14595,7 @@
     "SALDO PROYECTADO | $1.108.556.580",
     "SALDO TOTAL (REAL+PROY) | $4.711.932.583"
    ],
-   "htmlHash": "19fdbab9371dbb"
+   "htmlHash": "09ecca8ecc74d6"
   },
   "cierre.rep.vz.sep": {
    "text": [
@@ -14470,6 +14612,7 @@
     "🌐 FIGA",
     "🏛️ Aporte Fiscal Educ.",
     "🍼 Aporte Fiscal JUNJI",
+    "🏫 Contingencia Infra.",
     "Entidades (69 de 69 seleccionadas)",
     "Por fuente",
     "Por código / concepto (consolidado)",
@@ -14518,7 +14661,7 @@
     "SALDO PROYECTADO | $512.074.016",
     "SALDO TOTAL (REAL+PROY) | $2.142.752.458"
    ],
-   "htmlHash": "1b6dba03211631"
+   "htmlHash": "0d237137474b85"
   },
   "cierre.rep.pers.sep": {
    "text": [
@@ -14554,13 +14697,13 @@
     "🖨 Exportar PDF",
     "INGRESO",
     "$10.271.765.730",
-    "SEP + 12 fuentes · Total (Real+Proy)",
+    "SEP + 13 fuentes · Total (Real+Proy)",
     "GASTO REMUNERACIONES",
     "$4.673.736.280",
     "Total (Real+Proy)",
     "GASTO HONORARIOS (SUBT. 21)",
     "$0",
-    "SEP + 12 fuentes · Total (Real+Proy)",
+    "SEP + 13 fuentes · Total (Real+Proy)",
     "GASTO BIENES Y SERVICIOS",
     "$885.674.867",
     "Total (Real+Proy)",
@@ -14572,7 +14715,7 @@
     "▲ Superávit",
     "ENTIDADES EN DÉFICIT",
     "15",
-    "suma de SEP y las fuentes · de 703 (saldo Total)",
+    "suma de SEP y las fuentes · de 759 (saldo Total)",
     "Por fuente de financiamiento — haz clic en una tarjeta para ir a su pestaña",
     "🎓",
     "SEP",
@@ -14727,6 +14870,17 @@
     "Ejecución (Gasto / Ingreso)",
     "88,9%",
     "0 de 13 entidades en déficit",
+    "🏫",
+    "Contingencia Infra.",
+    "Sin datos",
+    "SALDO TOTAL (REAL+PROY)",
+    "$0",
+    "Ingreso",
+    "0 M",
+    "Gasto",
+    "0 M",
+    "Sin datos cargados todavía",
+    "0 de 56 entidades en déficit",
     "💼 Fondos Fijos — control operativo",
     "Abrir control",
     "No participa en el ingreso, gasto, saldo ni déficit consolidados. Gasto aceptado: $0 · Pendiente General: $0 · Pendiente SIGFE: $0.",
@@ -14773,6 +14927,9 @@
     "🍼 Aporte Fiscal JUNJI",
     "55,5 M",
     "49,4 M",
+    "🏫 Contingencia Infra.",
+    "0 M",
+    "0 M",
     "Composición del gasto",
     "Remuneraciones",
     "Honorarios (Subt. 21)",
@@ -14809,6 +14966,8 @@
     "🍼 Aporte Fiscal JUNJI",
     "84%",
     "16%",
+    "🏫 Contingencia Infra.",
+    "sin gasto",
     "Ver datos en tabla",
     "Fuente Ingreso Remuneraciones Honorarios (Subt. 21) Bienes y Servicios Gasto Total Saldo Gasto/Ingreso",
     "SEP $5.060.664.595 $2.731.906.570 $0 $186.003.567 $2.917.910.137 $2.142.754.458 57,7%",
@@ -14824,6 +14983,7 @@
     "FIGA $386.772.000 $155.033.145 $0 $148.906.290 $303.939.435 $82.832.565 78,6%",
     "Aporte Fiscal Educ. $361.884.000 $150.063.430 $0 $144.260.570 $294.324.000 $67.560.000 81,3%",
     "Aporte Fiscal JUNJI $55.534.290 $41.267.995 $0 $8.124.005 $49.392.000 $6.142.290 88,9%",
+    "Contingencia Infra. $0 $0 $0 $0 $0 $0 —",
     "Evolución mensual consolidada",
     "Ingreso",
     "Gasto",
@@ -14918,12 +15078,13 @@
     "card asignacion_familiar: ing=0 rem=0 hon=0 bys=0 gas=0 saldo=0",
     "card figa: ing=386772000 rem=155033145 hon=0 bys=148906290 gas=303939435 saldo=82832565",
     "card aporte_educ: ing=361884000 rem=150063430 hon=0 bys=144260570 gas=294324000 saldo=67560000",
-    "card aporte_junji: ing=55534290 rem=41267995 hon=0 bys=8124005 gas=49392000 saldo=6142290"
+    "card aporte_junji: ing=55534290 rem=41267995 hon=0 bys=8124005 gas=49392000 saldo=6142290",
+    "card contingencia_infra: ing=0 rem=0 hon=0 bys=0 gas=0 saldo=0"
    ],
    "svg": [
     "1fbad05d170a2d"
    ],
-   "htmlHash": "1b788562e4b643"
+   "htmlHash": "0cc0ee2e36f068"
   },
   "compras.dashboard.real": {
    "text": [
@@ -14936,13 +15097,13 @@
     "🖨 Exportar PDF",
     "INGRESO",
     "$6.319.118.000",
-    "SEP + 12 fuentes · Real (ejecutado)",
+    "SEP + 13 fuentes · Real (ejecutado)",
     "GASTO REMUNERACIONES",
     "$2.769.407.715",
     "Real (ejecutado)",
     "GASTO HONORARIOS (SUBT. 21)",
     "$0",
-    "SEP + 12 fuentes · Real (ejecutado)",
+    "SEP + 13 fuentes · Real (ejecutado)",
     "GASTO BIENES Y SERVICIOS",
     "$544.929.857",
     "Real (ejecutado)",
@@ -14954,7 +15115,7 @@
     "▲ Superávit",
     "ENTIDADES EN DÉFICIT",
     "15",
-    "suma de SEP y las fuentes · de 703 (saldo Total)",
+    "suma de SEP y las fuentes · de 759 (saldo Total)",
     "Por fuente de financiamiento — haz clic en una tarjeta para ir a su pestaña",
     "🎓",
     "SEP",
@@ -15109,6 +15270,17 @@
     "Ejecución (Gasto / Ingreso)",
     "88,9%",
     "0 de 13 entidades en déficit",
+    "🏫",
+    "Contingencia Infra.",
+    "Sin datos",
+    "SALDO REAL (EJECUTADO)",
+    "$0",
+    "Ingreso",
+    "0 M",
+    "Gasto",
+    "0 M",
+    "Sin datos cargados todavía",
+    "0 de 56 entidades en déficit",
     "💼 Fondos Fijos — control operativo",
     "Abrir control",
     "No participa en el ingreso, gasto, saldo ni déficit consolidados. Gasto aceptado: $0 · Pendiente General: $0 · Pendiente SIGFE: $0.",
@@ -15155,6 +15327,9 @@
     "🍼 Aporte Fiscal JUNJI",
     "32,4 M",
     "28,8 M",
+    "🏫 Contingencia Infra.",
+    "0 M",
+    "0 M",
     "Composición del gasto",
     "Remuneraciones",
     "Honorarios (Subt. 21)",
@@ -15191,6 +15366,8 @@
     "🍼 Aporte Fiscal JUNJI",
     "84%",
     "16%",
+    "🏫 Contingencia Infra.",
+    "sin gasto",
     "Ver datos en tabla",
     "Fuente Ingreso Remuneraciones Honorarios (Subt. 21) Bienes y Servicios Gasto Total Saldo Gasto/Ingreso",
     "SEP $2.941.061.000 $1.561.757.145 $0 $93.788.567 $1.655.545.712 $1.285.515.288 56,3%",
@@ -15206,6 +15383,7 @@
     "FIGA $386.772.000 $155.033.145 $0 $148.906.290 $303.939.435 $82.832.565 78,6%",
     "Aporte Fiscal Educ. $179.801.000 $75.862.000 $0 $71.678.000 $147.540.000 $32.261.000 82,1%",
     "Aporte Fiscal JUNJI $32.395.000 $24.073.000 $0 $4.739.000 $28.812.000 $3.583.000 88,9%",
+    "Contingencia Infra. $0 $0 $0 $0 $0 $0 —",
     "Evolución mensual consolidada",
     "Ingreso",
     "Gasto",
@@ -15292,12 +15470,13 @@
     "card asignacion_familiar: ing=0 rem=0 hon=0 bys=0 gas=0 saldo=0",
     "card figa: ing=386772000 rem=155033145 hon=0 bys=148906290 gas=303939435 saldo=82832565",
     "card aporte_educ: ing=179801000 rem=75862000 hon=0 bys=71678000 gas=147540000 saldo=32261000",
-    "card aporte_junji: ing=32395000 rem=24073000 hon=0 bys=4739000 gas=28812000 saldo=3583000"
+    "card aporte_junji: ing=32395000 rem=24073000 hon=0 bys=4739000 gas=28812000 saldo=3583000",
+    "card contingencia_infra: ing=0 rem=0 hon=0 bys=0 gas=0 saldo=0"
    ],
    "svg": [
     "0b50f3947a6e1f"
    ],
-   "htmlHash": "0c100d6b5caff9"
+   "htmlHash": "0878b0cc2bd071"
   },
   "compras.dashboard.proy": {
    "text": [
@@ -15310,13 +15489,13 @@
     "🖨 Exportar PDF",
     "INGRESO",
     "$3.952.647.730",
-    "SEP + 12 fuentes · Proyectado",
+    "SEP + 13 fuentes · Proyectado",
     "GASTO REMUNERACIONES",
     "$1.904.328.565",
     "Proyectado",
     "GASTO HONORARIOS (SUBT. 21)",
     "$0",
-    "SEP + 12 fuentes · Proyectado",
+    "SEP + 13 fuentes · Proyectado",
     "GASTO BIENES Y SERVICIOS",
     "$340.745.010",
     "Proyectado",
@@ -15328,7 +15507,7 @@
     "▲ Superávit",
     "ENTIDADES EN DÉFICIT",
     "15",
-    "suma de SEP y las fuentes · de 703 (saldo Total)",
+    "suma de SEP y las fuentes · de 759 (saldo Total)",
     "Por fuente de financiamiento — haz clic en una tarjeta para ir a su pestaña",
     "🎓",
     "SEP",
@@ -15481,6 +15660,17 @@
     "Ejecución (Gasto / Ingreso)",
     "88,9%",
     "0 de 13 entidades en déficit",
+    "🏫",
+    "Contingencia Infra.",
+    "Sin datos",
+    "SALDO PROYECTADO",
+    "$0",
+    "Ingreso",
+    "0 M",
+    "Gasto",
+    "0 M",
+    "Sin datos cargados todavía",
+    "0 de 56 entidades en déficit",
     "💼 Fondos Fijos — control operativo",
     "Abrir control",
     "No participa en el ingreso, gasto, saldo ni déficit consolidados. Gasto aceptado: $0 · Pendiente General: $0 · Pendiente SIGFE: $0.",
@@ -15527,6 +15717,9 @@
     "🍼 Aporte Fiscal JUNJI",
     "23,1 M",
     "20,6 M",
+    "🏫 Contingencia Infra.",
+    "0 M",
+    "0 M",
     "Composición del gasto",
     "Remuneraciones",
     "Honorarios (Subt. 21)",
@@ -15562,6 +15755,8 @@
     "🍼 Aporte Fiscal JUNJI",
     "84%",
     "16%",
+    "🏫 Contingencia Infra.",
+    "sin gasto",
     "Ver datos en tabla",
     "Fuente Ingreso Remuneraciones Honorarios (Subt. 21) Bienes y Servicios Gasto Total Saldo Gasto/Ingreso",
     "SEP $2.119.603.595 $1.170.149.425 $0 $92.215.000 $1.262.364.425 $857.239.170 59,6%",
@@ -15577,6 +15772,7 @@
     "FIGA $0 $0 $0 $0 $0 $0 —",
     "Aporte Fiscal Educ. $182.083.000 $74.201.430 $0 $72.582.570 $146.784.000 $35.299.000 80,6%",
     "Aporte Fiscal JUNJI $23.139.290 $17.194.995 $0 $3.385.005 $20.580.000 $2.559.290 88,9%",
+    "Contingencia Infra. $0 $0 $0 $0 $0 $0 —",
     "Evolución mensual consolidada",
     "Ingreso",
     "Gasto",
@@ -15663,12 +15859,13 @@
     "card asignacion_familiar: ing=0 rem=0 hon=0 bys=0 gas=0 saldo=0",
     "card figa: ing=0 rem=0 hon=0 bys=0 gas=0 saldo=0",
     "card aporte_educ: ing=182083000 rem=74201430 hon=0 bys=72582570 gas=146784000 saldo=35299000",
-    "card aporte_junji: ing=23139290 rem=17194995 hon=0 bys=3385005 gas=20580000 saldo=2559290"
+    "card aporte_junji: ing=23139290 rem=17194995 hon=0 bys=3385005 gas=20580000 saldo=2559290",
+    "card contingencia_infra: ing=0 rem=0 hon=0 bys=0 gas=0 saldo=0"
    ],
    "svg": [
     "12eddf6f108077"
    ],
-   "htmlHash": "0772c28ce5f589"
+   "htmlHash": "1de2ba0ee612c0"
   },
   "compras.sep": {
    "text": [
@@ -15923,7 +16120,7 @@
     "Datos a revisar | 2",
     "⚠ Gasto SEP sin marco | 1"
    ],
-   "htmlHash": "1d575a47f6d309"
+   "htmlHash": "03d7bf910f5ba4"
   },
   "compras.modal.sep.1121": {
    "text": [
@@ -16297,7 +16494,7 @@
     "select [field=codigo] opciones(52) = 410501,410502,410503,410601,410602,410603,410604,410605,410606,410607,410608,410609,410801,410802,410803,410804,410806,410901,410903,410904,410905,410906,410909,410910,410913,410918,411001,411403,411404,411501,411502,411503,411504,411601,411602,411603,411604,411608,411610,411701,411702,411703,411704,410701,410702,410703,410704,410705,410706,410707,411802",
     "select [field=tipoDocumento] = Tipo de documento…"
    ],
-   "htmlHash": "1e0b773fbde647"
+   "htmlHash": "15f6a16c3d4c97"
   },
   "compras.modal.sep.1121.formulario-nc-2025": {
    "text": [
@@ -16625,7 +16822,7 @@
     "select [field=codigo] opciones(52) = 410501,410502,410503,410601,410602,410603,410604,410605,410606,410607,410608,410609,410801,410802,410803,410804,410806,410901,410903,410904,410905,410906,410909,410910,410913,410918,411001,411403,411404,411501,411502,411503,411504,411601,411602,411603,411604,411608,411610,411701,411702,411703,411704,410701,410702,410703,410704,410705,410706,410707,411802",
     "select [field=tipoDocumento] = Tipo de documento…"
    ],
-   "htmlHash": "0821e582db6e0c"
+   "htmlHash": "148857836a796d"
   },
   "compras.sep.1122-1120": {
    "text": [
@@ -16761,7 +16958,7 @@
     "Gasto Total (Total) | $218.477.285",
     "Saldo (Total) | $345.824.430"
    ],
-   "htmlHash": "1bc2671ce8b18d"
+   "htmlHash": "19fa8e5058f3d7"
   },
   "compras.modal.of.general.1121": {
    "text": [
@@ -17013,7 +17210,7 @@
     "input [rbd=1121,fuente=general,modo=of_bys_proy_item,concepto=Alimentación,mes=NOVIEMBRE] = 317000",
     "input [rbd=1121,fuente=general,modo=of_bys_proy_item,concepto=Alimentación,mes=DICIEMBRE] = 317000"
    ],
-   "htmlHash": "1b62f995a139bc"
+   "htmlHash": "1cc0123550106e"
   },
   "compras.modal.of.general.AC": {
    "text": [
@@ -17271,7 +17468,7 @@
     "input [rbd=AC,fuente=general,modo=of_bys_proy_item,concepto=Alimentación,mes=NOVIEMBRE] = 2000000",
     "input [rbd=AC,fuente=general,modo=of_bys_proy_item,concepto=Alimentación,mes=DICIEMBRE] = 2000000"
    ],
-   "htmlHash": "1366a421f37a88"
+   "htmlHash": "183312042c3d34"
   },
   "compras.modal.of.pie.1121": {
    "text": [
@@ -17516,7 +17713,7 @@
     "input [rbd=1121,fuente=pie,modo=of_bys_proy_item,concepto=Material didáctico,mes=NOVIEMBRE] = 505000",
     "input [rbd=1121,fuente=pie,modo=of_bys_proy_item,concepto=Material didáctico,mes=DICIEMBRE] = 505000"
    ],
-   "htmlHash": "0b096a5396a94e"
+   "htmlHash": "0c43a25af85c4e"
   },
   "compras.ejec.sep.agregado": {
    "text": [
@@ -17534,6 +17731,7 @@
     "FIGA",
     "Aporte Educ.",
     "Aporte JUNJI",
+    "Contingencia Infra.",
     "Consolidado",
     "Personal (Remuneraciones + Honorarios)",
     "Bienes y Servicios (22+29)",
@@ -17604,7 +17802,7 @@
    "svg": [
     "010c6582e4cbf3"
    ],
-   "htmlHash": "0cc2d54fd8e24f"
+   "htmlHash": "195fa7422bb57c"
   },
   "compras.ejec.sep.1121": {
    "text": [
@@ -17622,6 +17820,7 @@
     "FIGA",
     "Aporte Educ.",
     "Aporte JUNJI",
+    "Contingencia Infra.",
     "Consolidado",
     "Personal (Remuneraciones + Honorarios)",
     "Bienes y Servicios (22+29)",
@@ -17696,7 +17895,7 @@
    "svg": [
     "03974bbd4a346d"
    ],
-   "htmlHash": "1a64b7d774871f"
+   "htmlHash": "1334da639e527e"
   },
   "compras.ejec.general": {
    "text": [
@@ -17714,6 +17913,7 @@
     "FIGA",
     "Aporte Educ.",
     "Aporte JUNJI",
+    "Contingencia Infra.",
     "Consolidado",
     "Remuneraciones",
     "Bienes y Servicios",
@@ -17804,7 +18004,7 @@
    "svg": [
     "071e4fa661724d"
    ],
-   "htmlHash": "0a2da47625404d"
+   "htmlHash": "0647a26d7b56b6"
   },
   "compras.ejec.consolidado": {
    "text": [
@@ -17822,13 +18022,14 @@
     "FIGA",
     "Aporte Educ.",
     "Aporte JUNJI",
+    "Contingencia Infra.",
     "Consolidado",
     "Remuneraciones",
     "Bienes y Servicios",
     "Honorarios (Subt. 21)",
     "Total (Rem. + Hon. + B&S)",
     "🖨 Exportar PDF",
-    "Consolidado: suma SEP y las 12 fuentes (en SEP el ingreso es real hasta Julio y las remuneraciones hasta el corte de cada RBD). Sin meta: el % se calcula contra el Ingreso anual Total (Real+Proy) de la selección ($10.271.765.730). Corte real/proyectado: \"Real hasta\" de cada entidad — entre Abril y Diciembre (cortes distintos entre entidades).",
+    "Consolidado: suma SEP y las 13 fuentes (en SEP el ingreso es real hasta Julio y las remuneraciones hasta el corte de cada RBD). Sin meta: el % se calcula contra el Ingreso anual Total (Real+Proy) de la selección ($10.271.765.730). Corte real/proyectado: \"Real hasta\" de cada entidad — entre Abril y Diciembre (cortes distintos entre entidades).",
     "% Ejec. Remuneraciones — Real",
     "27,0%",
     "Solo lo ejecutado ($2.769.407.715) sobre el Ingreso anual Total",
@@ -17911,7 +18112,7 @@
    "svg": [
     "11f7bd595a5a69"
    ],
-   "htmlHash": "0a26b957d2ec0b"
+   "htmlHash": "09e8a34f882b69"
   },
   "compras.rep.vz.por-codigo": {
    "text": [
@@ -17928,6 +18129,7 @@
     "🌐 FIGA",
     "🏛️ Aporte Fiscal Educ.",
     "🍼 Aporte Fiscal JUNJI",
+    "🏫 Contingencia Infra.",
     "Entidades (69 de 69 seleccionadas)",
     "Por fuente",
     "Por código / concepto (consolidado)",
@@ -18007,7 +18209,7 @@
     "SALDO PROYECTADO | $996.675.600",
     "SALDO TOTAL (REAL+PROY) | $2.488.578.888"
    ],
-   "htmlHash": "03f5c2f9c48265"
+   "htmlHash": "099b6961aaa9bf"
   },
   "compras.rep.pers": {
    "text": [
@@ -18034,13 +18236,13 @@
     "🖨 Exportar PDF",
     "INGRESO",
     "$8.769.586.295",
-    "SEP + 12 fuentes · Total (Real+Proy)",
+    "SEP + 13 fuentes · Total (Real+Proy)",
     "GASTO REMUNERACIONES",
     "$3.955.269.873",
     "Total (Real+Proy)",
     "GASTO HONORARIOS (SUBT. 21)",
     "$2.500.000",
-    "SEP + 12 fuentes · Total (Real+Proy)",
+    "SEP + 13 fuentes · Total (Real+Proy)",
     "GASTO BIENES Y SERVICIOS",
     "$807.686.683",
     "Total (Real+Proy)",
@@ -18052,7 +18254,7 @@
     "▲ Superávit",
     "ENTIDADES EN DÉFICIT",
     "20",
-    "suma de SEP y las fuentes · de 703 (saldo Total)",
+    "suma de SEP y las fuentes · de 759 (saldo Total)",
     "Por fuente de financiamiento — haz clic en una tarjeta para ir a su pestaña",
     "🎓",
     "SEP",
@@ -18207,6 +18409,17 @@
     "Ejecución (Gasto / Ingreso)",
     "89,0%",
     "0 de 13 entidades en déficit",
+    "🏫",
+    "Contingencia Infra.",
+    "Sin datos",
+    "SALDO TOTAL (REAL+PROY)",
+    "$0",
+    "Ingreso",
+    "0 M",
+    "Gasto",
+    "0 M",
+    "Sin datos cargados todavía",
+    "0 de 56 entidades en déficit",
     "💼 Fondos Fijos — control operativo",
     "Abrir control",
     "No participa en el ingreso, gasto, saldo ni déficit consolidados. Gasto aceptado: $0 · Pendiente General: $0 · Pendiente SIGFE: $0.",
@@ -18253,6 +18466,9 @@
     "🍼 Aporte Fiscal JUNJI",
     "56,5 M",
     "50,3 M",
+    "🏫 Contingencia Infra.",
+    "0 M",
+    "0 M",
     "Composición del gasto",
     "Remuneraciones",
     "Honorarios (Subt. 21)",
@@ -18289,6 +18505,8 @@
     "🍼 Aporte Fiscal JUNJI",
     "82%",
     "18%",
+    "🏫 Contingencia Infra.",
+    "sin gasto",
     "Ver datos en tabla",
     "Fuente Ingreso Remuneraciones Honorarios (Subt. 21) Bienes y Servicios Gasto Total Saldo Gasto/Ingreso",
     "SEP $3.727.324.590 $2.154.022.071 $0 $151.586.817 $2.305.608.888 $1.421.715.702 61,9%",
@@ -18304,6 +18522,7 @@
     "FIGA $386.772.000 $155.033.145 $0 $148.906.290 $303.939.435 $82.832.565 78,6%",
     "Aporte Fiscal Educ. $361.884.000 $150.063.430 $0 $144.260.570 $294.324.000 $67.560.000 81,3%",
     "Aporte Fiscal JUNJI $56.534.290 $41.267.995 $0 $9.024.005 $50.292.000 $6.242.290 89,0%",
+    "Contingencia Infra. $0 $0 $0 $0 $0 $0 —",
     "Evolución mensual consolidada",
     "Ingreso",
     "Gasto",
@@ -18397,12 +18616,13 @@
     "card asignacion_familiar: ing=0 rem=0 hon=0 bys=0 gas=0 saldo=0",
     "card figa: ing=386772000 rem=155033145 hon=0 bys=148906290 gas=303939435 saldo=82832565",
     "card aporte_educ: ing=361884000 rem=150063430 hon=0 bys=144260570 gas=294324000 saldo=67560000",
-    "card aporte_junji: ing=56534290 rem=41267995 hon=0 bys=9024005 gas=50292000 saldo=6242290"
+    "card aporte_junji: ing=56534290 rem=41267995 hon=0 bys=9024005 gas=50292000 saldo=6242290",
+    "card contingencia_infra: ing=0 rem=0 hon=0 bys=0 gas=0 saldo=0"
    ],
    "svg": [
     "1312a01aad15ef"
    ],
-   "htmlHash": "023fed97a69def"
+   "htmlHash": "1083c939616e32"
   },
   "estado.dashboard.real": {
    "text": [
@@ -18415,13 +18635,13 @@
     "🖨 Exportar PDF",
     "INGRESO",
     "$5.490.008.860",
-    "SEP + 12 fuentes · Real (ejecutado)",
+    "SEP + 13 fuentes · Real (ejecutado)",
     "GASTO REMUNERACIONES",
     "$2.422.107.163",
     "Real (ejecutado)",
     "GASTO HONORARIOS (SUBT. 21)",
     "$0",
-    "SEP + 12 fuentes · Real (ejecutado)",
+    "SEP + 13 fuentes · Real (ejecutado)",
     "GASTO BIENES Y SERVICIOS",
     "$503.690.538",
     "Real (ejecutado)",
@@ -18433,7 +18653,7 @@
     "▲ Superávit",
     "ENTIDADES EN DÉFICIT",
     "20",
-    "suma de SEP y las fuentes · de 703 (saldo Total)",
+    "suma de SEP y las fuentes · de 759 (saldo Total)",
     "Por fuente de financiamiento — haz clic en una tarjeta para ir a su pestaña",
     "🎓",
     "SEP",
@@ -18588,6 +18808,17 @@
     "Ejecución (Gasto / Ingreso)",
     "89,0%",
     "0 de 13 entidades en déficit",
+    "🏫",
+    "Contingencia Infra.",
+    "Sin datos",
+    "SALDO REAL (EJECUTADO)",
+    "$0",
+    "Ingreso",
+    "0 M",
+    "Gasto",
+    "0 M",
+    "Sin datos cargados todavía",
+    "0 de 56 entidades en déficit",
     "💼 Fondos Fijos — control operativo",
     "Abrir control",
     "No participa en el ingreso, gasto, saldo ni déficit consolidados. Gasto aceptado: $0 · Pendiente General: $0 · Pendiente SIGFE: $0.",
@@ -18634,6 +18865,9 @@
     "🍼 Aporte Fiscal JUNJI",
     "33,4 M",
     "29,7 M",
+    "🏫 Contingencia Infra.",
+    "0 M",
+    "0 M",
     "Composición del gasto",
     "Remuneraciones",
     "Honorarios (Subt. 21)",
@@ -18670,6 +18904,8 @@
     "🍼 Aporte Fiscal JUNJI",
     "81%",
     "19%",
+    "🏫 Contingencia Infra.",
+    "sin gasto",
     "Ver datos en tabla",
     "Fuente Ingreso Remuneraciones Honorarios (Subt. 21) Bienes y Servicios Gasto Total Saldo Gasto/Ingreso",
     "SEP $2.203.721.000 $1.296.419.646 $0 $77.526.817 $1.373.946.463 $829.774.537 62,3%",
@@ -18685,6 +18921,7 @@
     "FIGA $386.772.000 $155.033.145 $0 $148.906.290 $303.939.435 $82.832.565 78,6%",
     "Aporte Fiscal Educ. $179.801.000 $75.862.000 $0 $71.678.000 $147.540.000 $32.261.000 82,1%",
     "Aporte Fiscal JUNJI $33.395.000 $24.073.000 $0 $5.639.000 $29.712.000 $3.683.000 89,0%",
+    "Contingencia Infra. $0 $0 $0 $0 $0 $0 —",
     "Evolución mensual consolidada",
     "Ingreso",
     "Gasto",
@@ -18771,12 +19008,13 @@
     "card asignacion_familiar: ing=0 rem=0 hon=0 bys=0 gas=0 saldo=0",
     "card figa: ing=386772000 rem=155033145 hon=0 bys=148906290 gas=303939435 saldo=82832565",
     "card aporte_educ: ing=179801000 rem=75862000 hon=0 bys=71678000 gas=147540000 saldo=32261000",
-    "card aporte_junji: ing=33395000 rem=24073000 hon=0 bys=5639000 gas=29712000 saldo=3683000"
+    "card aporte_junji: ing=33395000 rem=24073000 hon=0 bys=5639000 gas=29712000 saldo=3683000",
+    "card contingencia_infra: ing=0 rem=0 hon=0 bys=0 gas=0 saldo=0"
    ],
    "svg": [
     "0e7d91728f320d"
    ],
-   "htmlHash": "091e34ca4b5496"
+   "htmlHash": "0378688540971b"
   },
   "estado.dashboard.proy": {
    "text": [
@@ -18789,13 +19027,13 @@
     "🖨 Exportar PDF",
     "INGRESO",
     "$3.279.577.435",
-    "SEP + 12 fuentes · Proyectado",
+    "SEP + 13 fuentes · Proyectado",
     "GASTO REMUNERACIONES",
     "$1.533.162.710",
     "Proyectado",
     "GASTO HONORARIOS (SUBT. 21)",
     "$2.500.000",
-    "SEP + 12 fuentes · Proyectado",
+    "SEP + 13 fuentes · Proyectado",
     "GASTO BIENES Y SERVICIOS",
     "$303.996.145",
     "Proyectado",
@@ -18807,7 +19045,7 @@
     "▲ Superávit",
     "ENTIDADES EN DÉFICIT",
     "20",
-    "suma de SEP y las fuentes · de 703 (saldo Total)",
+    "suma de SEP y las fuentes · de 759 (saldo Total)",
     "Por fuente de financiamiento — haz clic en una tarjeta para ir a su pestaña",
     "🎓",
     "SEP",
@@ -18960,6 +19198,17 @@
     "Ejecución (Gasto / Ingreso)",
     "88,9%",
     "0 de 13 entidades en déficit",
+    "🏫",
+    "Contingencia Infra.",
+    "Sin datos",
+    "SALDO PROYECTADO",
+    "$0",
+    "Ingreso",
+    "0 M",
+    "Gasto",
+    "0 M",
+    "Sin datos cargados todavía",
+    "0 de 56 entidades en déficit",
     "💼 Fondos Fijos — control operativo",
     "Abrir control",
     "No participa en el ingreso, gasto, saldo ni déficit consolidados. Gasto aceptado: $0 · Pendiente General: $0 · Pendiente SIGFE: $0.",
@@ -19006,6 +19255,9 @@
     "🍼 Aporte Fiscal JUNJI",
     "23,1 M",
     "20,6 M",
+    "🏫 Contingencia Infra.",
+    "0 M",
+    "0 M",
     "Composición del gasto",
     "Remuneraciones",
     "Honorarios (Subt. 21)",
@@ -19041,6 +19293,8 @@
     "🍼 Aporte Fiscal JUNJI",
     "84%",
     "16%",
+    "🏫 Contingencia Infra.",
+    "sin gasto",
     "Ver datos en tabla",
     "Fuente Ingreso Remuneraciones Honorarios (Subt. 21) Bienes y Servicios Gasto Total Saldo Gasto/Ingreso",
     "SEP $1.523.603.590 $857.602.425 $0 $74.060.000 $931.662.425 $591.941.165 61,1%",
@@ -19056,6 +19310,7 @@
     "FIGA $0 $0 $0 $0 $0 $0 —",
     "Aporte Fiscal Educ. $182.083.000 $74.201.430 $0 $72.582.570 $146.784.000 $35.299.000 80,6%",
     "Aporte Fiscal JUNJI $23.139.290 $17.194.995 $0 $3.385.005 $20.580.000 $2.559.290 88,9%",
+    "Contingencia Infra. $0 $0 $0 $0 $0 $0 —",
     "Evolución mensual consolidada",
     "Ingreso",
     "Gasto",
@@ -19142,12 +19397,13 @@
     "card asignacion_familiar: ing=0 rem=0 hon=0 bys=0 gas=0 saldo=0",
     "card figa: ing=0 rem=0 hon=0 bys=0 gas=0 saldo=0",
     "card aporte_educ: ing=182083000 rem=74201430 hon=0 bys=72582570 gas=146784000 saldo=35299000",
-    "card aporte_junji: ing=23139290 rem=17194995 hon=0 bys=3385005 gas=20580000 saldo=2559290"
+    "card aporte_junji: ing=23139290 rem=17194995 hon=0 bys=3385005 gas=20580000 saldo=2559290",
+    "card contingencia_infra: ing=0 rem=0 hon=0 bys=0 gas=0 saldo=0"
    ],
    "svg": [
     "06b057908c9773"
    ],
-   "htmlHash": "0f9c6cadb902d4"
+   "htmlHash": "0ce27f65d04384"
   },
   "estado.sep": {
    "text": [
@@ -19402,7 +19658,7 @@
     "Datos a revisar | 0",
     "⚠ Gasto SEP sin marco | 1"
    ],
-   "htmlHash": "1f2d8ca9b8e223"
+   "htmlHash": "050b381f565161"
   },
   "estado.sep.filtro-deficit": {
    "text": [
@@ -19510,7 +19766,7 @@
     "Datos a revisar | 0",
     "⚠ Gasto SEP sin marco | 1"
    ],
-   "htmlHash": "12d05cf7a482c8"
+   "htmlHash": "060c22c28549be"
   },
   "estado.sep.filtro-riesgo": {
    "text": [
@@ -19618,7 +19874,7 @@
     "Datos a revisar | 0",
     "⚠ Gasto SEP sin marco | 1"
    ],
-   "htmlHash": "05e18ecc6fcc26"
+   "htmlHash": "15182053a7f681"
   },
   "estado.sep.filtro-superavit": {
    "text": [
@@ -19837,7 +20093,7 @@
     "Datos a revisar | 0",
     "⚠ Gasto SEP sin marco | 1"
    ],
-   "htmlHash": "09af9972297457"
+   "htmlHash": "11c65e56663fc0"
   },
   "estado.sep.busqueda-113": {
    "text": [
@@ -19955,7 +20211,7 @@
     "Datos a revisar | 0",
     "⚠ Gasto SEP sin marco | 1"
    ],
-   "htmlHash": "1b22a5bd464edd"
+   "htmlHash": "15d305847f4dfd"
   },
   "estado.modal.sep.1131": {
    "text": [
@@ -20205,7 +20461,7 @@
     "select [field=codigo] opciones(52) = 410501,410502,410503,410601,410602,410603,410604,410605,410606,410607,410608,410609,410801,410802,410803,410804,410806,410901,410903,410904,410905,410906,410909,410910,410913,410918,411001,411403,411404,411501,411502,411503,411504,411601,411602,411603,411604,411608,411610,411701,411702,411703,411704,410701,410702,410703,410704,410705,410706,410707,411802",
     "select [field=tipoDocumento] = Tipo de documento…"
    ],
-   "htmlHash": "0db273f766e273"
+   "htmlHash": "18c817b23131d5"
   },
   "estado.modal.sep.1136": {
    "text": [
@@ -20453,7 +20709,7 @@
     "select [field=codigo] opciones(52) = 410501,410502,410503,410601,410602,410603,410604,410605,410606,410607,410608,410609,410801,410802,410803,410804,410806,410901,410903,410904,410905,410906,410909,410910,410913,410918,411001,411403,411404,411501,411502,411503,411504,411601,411602,411603,411604,411608,411610,411701,411702,411703,411704,410701,410702,410703,410704,410705,410706,410707,411802",
     "select [field=tipoDocumento] = Tipo de documento…"
    ],
-   "htmlHash": "04c8b23b53a591"
+   "htmlHash": "064996365a0340"
   },
   "estado.of.faep": {
    "text": [
@@ -20590,7 +20846,7 @@
     "Gasto Total (Total) | $306.776.946",
     "Saldo (Total) | $75.544.764"
    ],
-   "htmlHash": "035f4d180f623f"
+   "htmlHash": "16946f127cb021"
   },
   "estado.of.general": {
    "text": [
@@ -20715,7 +20971,7 @@
     "Gasto Total (Total) | $224.842.286",
     "Saldo (Total) | $345.459.429"
    ],
-   "htmlHash": "0a59b204b4eae9"
+   "htmlHash": "1d6c34de3f4c43"
   },
   "estado.of.junji": {
    "text": [
@@ -20816,7 +21072,7 @@
     "Gasto Total (Total) | $332.758.856",
     "Saldo (Total) | -$37.226.291"
    ],
-   "htmlHash": "0d543f2d9b5cb2"
+   "htmlHash": "18959c8f083ab9"
   },
   "estado.of.aporte_junji": {
    "text": [
@@ -20897,7 +21153,7 @@
     "Gasto Total (Total) | $50.292.000",
     "Saldo (Total) | $6.242.290"
    ],
-   "htmlHash": "045c42941dc04c"
+   "htmlHash": "192f981e597365"
   },
   "estado.modal.of.junji.5402002": {
    "text": [
@@ -21275,7 +21531,7 @@
     "select [field=tipoDocumento] = Tipo de documento…",
     "input [rbd=5402002,fuente=junji,modo=of_bys_item,concepto=Alimentación,mes=ENERO] = 1500000"
    ],
-   "htmlHash": "1488033dfe77ba"
+   "htmlHash": "0fcb8184bffca4"
   },
   "estado.modal.of.junji.5402004": {
    "text": [
@@ -21654,7 +21910,7 @@
     "select [field=tipoDocumento] = Tipo de documento…",
     "input [rbd=5402004,fuente=junji,modo=of_bys_item,concepto=Alimentación,mes=ENERO] = 500000"
    ],
-   "htmlHash": "04b77afb740363"
+   "htmlHash": "07686c2776919c"
   },
   "estado.modal.of.junji.5401006": {
    "text": [
@@ -22034,7 +22290,7 @@
     "select [field=tipoDocumento] = Tipo de documento…",
     "input [rbd=5401006,fuente=junji,modo=of_bys_item,concepto=Alimentación,mes=ENERO] = 1200000"
    ],
-   "htmlHash": "1b57946b724bc3"
+   "htmlHash": "0adaf6f9395769"
   },
   "estado.modal.of.junji.5401005": {
    "text": [
@@ -22411,7 +22667,7 @@
     "select [field=tipoDocumento] = Tipo de documento…",
     "input [rbd=5401005,fuente=junji,modo=of_bys_item,concepto=Alimentación,mes=ENERO] = 1000001"
    ],
-   "htmlHash": "1662f1d3ba8f57"
+   "htmlHash": "105d4c8cfd7a5d"
   },
   "estado.modal.of.junji.5401007": {
    "text": [
@@ -22788,7 +23044,7 @@
     "select [field=tipoDocumento] = Tipo de documento…",
     "input [rbd=5401007,fuente=junji,modo=of_bys_item,concepto=Alimentación,mes=ENERO] = 1000000"
    ],
-   "htmlHash": "0f71d0b6c08d85"
+   "htmlHash": "1b5eacc495471f"
   },
   "estado.modal.of.faep.1131": {
    "text": [
@@ -23000,7 +23256,7 @@
     "select [field=tipoDocumento] = Tipo de documento…",
     "select [field=tipoDocumento] = Tipo de documento…"
    ],
-   "htmlHash": "0dd19408a86856"
+   "htmlHash": "05f4db049bd200"
   },
   "estado.ejec.sep.agregado": {
    "text": [
@@ -23018,6 +23274,7 @@
     "FIGA",
     "Aporte Educ.",
     "Aporte JUNJI",
+    "Contingencia Infra.",
     "Consolidado",
     "Personal (Remuneraciones + Honorarios)",
     "Bienes y Servicios (22+29)",
@@ -23088,7 +23345,7 @@
    "svg": [
     "02a5eb860a47b3"
    ],
-   "htmlHash": "01a954a8637f2b"
+   "htmlHash": "1d632414ca2a5a"
   },
   "estado.ejec.sep.1130": {
    "text": [
@@ -23106,6 +23363,7 @@
     "FIGA",
     "Aporte Educ.",
     "Aporte JUNJI",
+    "Contingencia Infra.",
     "Consolidado",
     "Personal (Remuneraciones + Honorarios)",
     "Bienes y Servicios (22+29)",
@@ -23178,7 +23436,7 @@
    "svg": [
     "03182d8eac85f3"
    ],
-   "htmlHash": "13a865c67e0c2d"
+   "htmlHash": "0557a5d33bc5ba"
   },
   "honorarios.dashboard.total": {
    "text": [
@@ -23191,13 +23449,13 @@
     "🖨 Exportar PDF",
     "INGRESO",
     "$10.271.765.730",
-    "SEP + 12 fuentes · Total (Real+Proy)",
+    "SEP + 13 fuentes · Total (Real+Proy)",
     "GASTO REMUNERACIONES",
     "$4.673.736.280",
     "Total (Real+Proy)",
     "GASTO HONORARIOS (SUBT. 21)",
     "$17.840.000",
-    "SEP + 12 fuentes · Total (Real+Proy)",
+    "SEP + 13 fuentes · Total (Real+Proy)",
     "GASTO BIENES Y SERVICIOS",
     "$886.096.867",
     "Total (Real+Proy)",
@@ -23209,7 +23467,7 @@
     "▲ Superávit",
     "ENTIDADES EN DÉFICIT",
     "16",
-    "suma de SEP y las fuentes · de 703 (saldo Total)",
+    "suma de SEP y las fuentes · de 759 (saldo Total)",
     "Por fuente de financiamiento — haz clic en una tarjeta para ir a su pestaña",
     "🎓",
     "SEP",
@@ -23364,6 +23622,17 @@
     "Ejecución (Gasto / Ingreso)",
     "88,9%",
     "0 de 13 entidades en déficit",
+    "🏫",
+    "Contingencia Infra.",
+    "Sin datos",
+    "SALDO TOTAL (REAL+PROY)",
+    "$0",
+    "Ingreso",
+    "0 M",
+    "Gasto",
+    "0 M",
+    "Sin datos cargados todavía",
+    "0 de 56 entidades en déficit",
     "💼 Fondos Fijos — control operativo",
     "Abrir control",
     "No participa en el ingreso, gasto, saldo ni déficit consolidados. Gasto aceptado: $0 · Pendiente General: $0 · Pendiente SIGFE: $0.",
@@ -23410,6 +23679,9 @@
     "🍼 Aporte Fiscal JUNJI",
     "55,5 M",
     "49,4 M",
+    "🏫 Contingencia Infra.",
+    "0 M",
+    "0 M",
     "Composición del gasto",
     "Remuneraciones",
     "Honorarios (Subt. 21)",
@@ -23446,6 +23718,8 @@
     "🍼 Aporte Fiscal JUNJI",
     "84%",
     "16%",
+    "🏫 Contingencia Infra.",
+    "sin gasto",
     "Ver datos en tabla",
     "Fuente Ingreso Remuneraciones Honorarios (Subt. 21) Bienes y Servicios Gasto Total Saldo Gasto/Ingreso",
     "SEP $5.060.664.595 $2.731.906.570 $17.840.000 $186.005.567 $2.935.752.137 $2.124.912.458 58,0%",
@@ -23461,6 +23735,7 @@
     "FIGA $386.772.000 $155.033.145 $0 $148.906.290 $303.939.435 $82.832.565 78,6%",
     "Aporte Fiscal Educ. $361.884.000 $150.063.430 $0 $144.260.570 $294.324.000 $67.560.000 81,3%",
     "Aporte Fiscal JUNJI $55.534.290 $41.267.995 $0 $8.124.005 $49.392.000 $6.142.290 88,9%",
+    "Contingencia Infra. $0 $0 $0 $0 $0 $0 —",
     "Evolución mensual consolidada",
     "Ingreso",
     "Gasto",
@@ -23555,12 +23830,13 @@
     "card asignacion_familiar: ing=0 rem=0 hon=0 bys=0 gas=0 saldo=0",
     "card figa: ing=386772000 rem=155033145 hon=0 bys=148906290 gas=303939435 saldo=82832565",
     "card aporte_educ: ing=361884000 rem=150063430 hon=0 bys=144260570 gas=294324000 saldo=67560000",
-    "card aporte_junji: ing=55534290 rem=41267995 hon=0 bys=8124005 gas=49392000 saldo=6142290"
+    "card aporte_junji: ing=55534290 rem=41267995 hon=0 bys=8124005 gas=49392000 saldo=6142290",
+    "card contingencia_infra: ing=0 rem=0 hon=0 bys=0 gas=0 saldo=0"
    ],
    "svg": [
     "04a1f58d18078c"
    ],
-   "htmlHash": "0e6764dc376aa3"
+   "htmlHash": "0c5e7727dc4225"
   },
   "honorarios.dashboard.real": {
    "text": [
@@ -23573,13 +23849,13 @@
     "🖨 Exportar PDF",
     "INGRESO",
     "$6.319.118.000",
-    "SEP + 12 fuentes · Real (ejecutado)",
+    "SEP + 13 fuentes · Real (ejecutado)",
     "GASTO REMUNERACIONES",
     "$2.769.407.715",
     "Real (ejecutado)",
     "GASTO HONORARIOS (SUBT. 21)",
     "$13.390.000",
-    "SEP + 12 fuentes · Real (ejecutado)",
+    "SEP + 13 fuentes · Real (ejecutado)",
     "GASTO BIENES Y SERVICIOS",
     "$545.351.857",
     "Real (ejecutado)",
@@ -23591,7 +23867,7 @@
     "▲ Superávit",
     "ENTIDADES EN DÉFICIT",
     "16",
-    "suma de SEP y las fuentes · de 703 (saldo Total)",
+    "suma de SEP y las fuentes · de 759 (saldo Total)",
     "Por fuente de financiamiento — haz clic en una tarjeta para ir a su pestaña",
     "🎓",
     "SEP",
@@ -23746,6 +24022,17 @@
     "Ejecución (Gasto / Ingreso)",
     "88,9%",
     "0 de 13 entidades en déficit",
+    "🏫",
+    "Contingencia Infra.",
+    "Sin datos",
+    "SALDO REAL (EJECUTADO)",
+    "$0",
+    "Ingreso",
+    "0 M",
+    "Gasto",
+    "0 M",
+    "Sin datos cargados todavía",
+    "0 de 56 entidades en déficit",
     "💼 Fondos Fijos — control operativo",
     "Abrir control",
     "No participa en el ingreso, gasto, saldo ni déficit consolidados. Gasto aceptado: $0 · Pendiente General: $0 · Pendiente SIGFE: $0.",
@@ -23792,6 +24079,9 @@
     "🍼 Aporte Fiscal JUNJI",
     "32,4 M",
     "28,8 M",
+    "🏫 Contingencia Infra.",
+    "0 M",
+    "0 M",
     "Composición del gasto",
     "Remuneraciones",
     "Honorarios (Subt. 21)",
@@ -23828,6 +24118,8 @@
     "🍼 Aporte Fiscal JUNJI",
     "84%",
     "16%",
+    "🏫 Contingencia Infra.",
+    "sin gasto",
     "Ver datos en tabla",
     "Fuente Ingreso Remuneraciones Honorarios (Subt. 21) Bienes y Servicios Gasto Total Saldo Gasto/Ingreso",
     "SEP $2.941.061.000 $1.561.757.145 $13.390.000 $93.790.567 $1.668.937.712 $1.272.123.288 56,7%",
@@ -23843,6 +24135,7 @@
     "FIGA $386.772.000 $155.033.145 $0 $148.906.290 $303.939.435 $82.832.565 78,6%",
     "Aporte Fiscal Educ. $179.801.000 $75.862.000 $0 $71.678.000 $147.540.000 $32.261.000 82,1%",
     "Aporte Fiscal JUNJI $32.395.000 $24.073.000 $0 $4.739.000 $28.812.000 $3.583.000 88,9%",
+    "Contingencia Infra. $0 $0 $0 $0 $0 $0 —",
     "Evolución mensual consolidada",
     "Ingreso",
     "Gasto",
@@ -23929,12 +24222,13 @@
     "card asignacion_familiar: ing=0 rem=0 hon=0 bys=0 gas=0 saldo=0",
     "card figa: ing=386772000 rem=155033145 hon=0 bys=148906290 gas=303939435 saldo=82832565",
     "card aporte_educ: ing=179801000 rem=75862000 hon=0 bys=71678000 gas=147540000 saldo=32261000",
-    "card aporte_junji: ing=32395000 rem=24073000 hon=0 bys=4739000 gas=28812000 saldo=3583000"
+    "card aporte_junji: ing=32395000 rem=24073000 hon=0 bys=4739000 gas=28812000 saldo=3583000",
+    "card contingencia_infra: ing=0 rem=0 hon=0 bys=0 gas=0 saldo=0"
    ],
    "svg": [
     "0d4363c4adfd21"
    ],
-   "htmlHash": "0f867d1f3a7a1a"
+   "htmlHash": "0a8539760d3525"
   },
   "honorarios.dashboard.proy": {
    "text": [
@@ -23947,13 +24241,13 @@
     "🖨 Exportar PDF",
     "INGRESO",
     "$3.952.647.730",
-    "SEP + 12 fuentes · Proyectado",
+    "SEP + 13 fuentes · Proyectado",
     "GASTO REMUNERACIONES",
     "$1.904.328.565",
     "Proyectado",
     "GASTO HONORARIOS (SUBT. 21)",
     "$4.450.000",
-    "SEP + 12 fuentes · Proyectado",
+    "SEP + 13 fuentes · Proyectado",
     "GASTO BIENES Y SERVICIOS",
     "$340.745.010",
     "Proyectado",
@@ -23965,7 +24259,7 @@
     "▲ Superávit",
     "ENTIDADES EN DÉFICIT",
     "16",
-    "suma de SEP y las fuentes · de 703 (saldo Total)",
+    "suma de SEP y las fuentes · de 759 (saldo Total)",
     "Por fuente de financiamiento — haz clic en una tarjeta para ir a su pestaña",
     "🎓",
     "SEP",
@@ -24118,6 +24412,17 @@
     "Ejecución (Gasto / Ingreso)",
     "88,9%",
     "0 de 13 entidades en déficit",
+    "🏫",
+    "Contingencia Infra.",
+    "Sin datos",
+    "SALDO PROYECTADO",
+    "$0",
+    "Ingreso",
+    "0 M",
+    "Gasto",
+    "0 M",
+    "Sin datos cargados todavía",
+    "0 de 56 entidades en déficit",
     "💼 Fondos Fijos — control operativo",
     "Abrir control",
     "No participa en el ingreso, gasto, saldo ni déficit consolidados. Gasto aceptado: $0 · Pendiente General: $0 · Pendiente SIGFE: $0.",
@@ -24164,6 +24469,9 @@
     "🍼 Aporte Fiscal JUNJI",
     "23,1 M",
     "20,6 M",
+    "🏫 Contingencia Infra.",
+    "0 M",
+    "0 M",
     "Composición del gasto",
     "Remuneraciones",
     "Honorarios (Subt. 21)",
@@ -24199,6 +24507,8 @@
     "🍼 Aporte Fiscal JUNJI",
     "84%",
     "16%",
+    "🏫 Contingencia Infra.",
+    "sin gasto",
     "Ver datos en tabla",
     "Fuente Ingreso Remuneraciones Honorarios (Subt. 21) Bienes y Servicios Gasto Total Saldo Gasto/Ingreso",
     "SEP $2.119.603.595 $1.170.149.425 $4.450.000 $92.215.000 $1.266.814.425 $852.789.170 59,8%",
@@ -24214,6 +24524,7 @@
     "FIGA $0 $0 $0 $0 $0 $0 —",
     "Aporte Fiscal Educ. $182.083.000 $74.201.430 $0 $72.582.570 $146.784.000 $35.299.000 80,6%",
     "Aporte Fiscal JUNJI $23.139.290 $17.194.995 $0 $3.385.005 $20.580.000 $2.559.290 88,9%",
+    "Contingencia Infra. $0 $0 $0 $0 $0 $0 —",
     "Evolución mensual consolidada",
     "Ingreso",
     "Gasto",
@@ -24300,12 +24611,13 @@
     "card asignacion_familiar: ing=0 rem=0 hon=0 bys=0 gas=0 saldo=0",
     "card figa: ing=0 rem=0 hon=0 bys=0 gas=0 saldo=0",
     "card aporte_educ: ing=182083000 rem=74201430 hon=0 bys=72582570 gas=146784000 saldo=35299000",
-    "card aporte_junji: ing=23139290 rem=17194995 hon=0 bys=3385005 gas=20580000 saldo=2559290"
+    "card aporte_junji: ing=23139290 rem=17194995 hon=0 bys=3385005 gas=20580000 saldo=2559290",
+    "card contingencia_infra: ing=0 rem=0 hon=0 bys=0 gas=0 saldo=0"
    ],
    "svg": [
     "0da71b7ddecd3d"
    ],
-   "htmlHash": "10301f0689f691"
+   "htmlHash": "0254832c1adeef"
   },
   "honorarios.sep": {
    "text": [
@@ -24560,7 +24872,7 @@
     "Datos a revisar | 1",
     "⚠ Gasto SEP sin marco | 1"
    ],
-   "htmlHash": "10b14fbc170173"
+   "htmlHash": "007d8d97344cd3"
   },
   "honorarios.sep.corte-marzo": {
    "text": [
@@ -24617,7 +24929,7 @@
     "Datos a revisar | 1",
     "⚠ Gasto SEP sin marco | 1"
    ],
-   "htmlHash": "0132102ed59d41"
+   "htmlHash": "1d5d624ab065ed"
   },
   "honorarios.sep.filtro-deficit": {
    "text": [
@@ -24722,7 +25034,7 @@
     "Datos a revisar | 1",
     "⚠ Gasto SEP sin marco | 1"
    ],
-   "htmlHash": "1585d0c93c3b4c"
+   "htmlHash": "1bf42e785b0bde"
   },
   "honorarios.modal.sep.1121": {
    "text": [
@@ -25128,7 +25440,7 @@
     "select [field=codigo] opciones(52) = 410501,410502,410503,410601,410602,410603,410604,410605,410606,410607,410608,410609,410801,410802,410803,410804,410806,410901,410903,410904,410905,410906,410909,410910,410913,410918,411001,411403,411404,411501,411502,411503,411504,411601,411602,411603,411604,411608,411610,411701,411702,411703,411704,410701,410702,410703,410704,410705,410706,410707,411802",
     "select [field=tipoDocumento] = Tipo de documento…"
    ],
-   "htmlHash": "198cac1e6a2921"
+   "htmlHash": "1668e67e6c9692"
   },
   "honorarios.modal.sep.1121.formulario-edicion-avisos": {
    "text": [
@@ -25473,7 +25785,7 @@
     "select [field=codigo] opciones(52) = 410501,410502,410503,410601,410602,410603,410604,410605,410606,410607,410608,410609,410801,410802,410803,410804,410806,410901,410903,410904,410905,410906,410909,410910,410913,410918,411001,411403,411404,411501,411502,411503,411504,411601,411602,411603,411604,411608,411610,411701,411702,411703,411704,410701,410702,410703,410704,410705,410706,410707,411802",
     "select [field=tipoDocumento] = Tipo de documento…"
    ],
-   "htmlHash": "139fac453ca018"
+   "htmlHash": "181a1c9a5ab982"
   },
   "honorarios.modal.sep.1123": {
    "text": [
@@ -25787,7 +26099,7 @@
     "select [field=codigo] opciones(52) = 410501,410502,410503,410601,410602,410603,410604,410605,410606,410607,410608,410609,410801,410802,410803,410804,410806,410901,410903,410904,410905,410906,410909,410910,410913,410918,411001,411403,411404,411501,411502,411503,411504,411601,411602,411603,411604,411608,411610,411701,411702,411703,411704,410701,410702,410703,410704,410705,410706,410707,411802",
     "select [field=tipoDocumento] = Tipo de documento…"
    ],
-   "htmlHash": "0b38cb2ebbd334"
+   "htmlHash": "023ee4c6d918fb"
   },
   "honorarios.modal.sep.1120": {
    "text": [
@@ -26041,7 +26353,7 @@
     "select [field=codigo] opciones(52) = 410501,410502,410503,410601,410602,410603,410604,410605,410606,410607,410608,410609,410801,410802,410803,410804,410806,410901,410903,410904,410905,410906,410909,410910,410913,410918,411001,411403,411404,411501,411502,411503,411504,411601,411602,411603,411604,411608,411610,411701,411702,411703,411704,410701,410702,410703,410704,410705,410706,410707,411802",
     "select [field=tipoDocumento] = Tipo de documento…"
    ],
-   "htmlHash": "11fc255b570d59"
+   "htmlHash": "1cb9edf5d11da0"
   },
   "honorarios.ejec.sep.agregado": {
    "text": [
@@ -26059,6 +26371,7 @@
     "FIGA",
     "Aporte Educ.",
     "Aporte JUNJI",
+    "Contingencia Infra.",
     "Consolidado",
     "Personal (Remuneraciones + Honorarios)",
     "Bienes y Servicios (22+29)",
@@ -26129,7 +26442,7 @@
    "svg": [
     "023f0d2345a7af"
    ],
-   "htmlHash": "0d028ce9ecd88e"
+   "htmlHash": "17f73baecec87b"
   },
   "honorarios.ejec.sep.1121": {
    "text": [
@@ -26147,6 +26460,7 @@
     "FIGA",
     "Aporte Educ.",
     "Aporte JUNJI",
+    "Contingencia Infra.",
     "Consolidado",
     "Personal (Remuneraciones + Honorarios)",
     "Bienes y Servicios (22+29)",
@@ -26221,7 +26535,7 @@
    "svg": [
     "049b5fa1b50f29"
    ],
-   "htmlHash": "14045d386ac871"
+   "htmlHash": "19f4da84fa939c"
   },
   "honorarios.ejec.consolidado": {
    "text": [
@@ -26239,13 +26553,14 @@
     "FIGA",
     "Aporte Educ.",
     "Aporte JUNJI",
+    "Contingencia Infra.",
     "Consolidado",
     "Remuneraciones",
     "Bienes y Servicios",
     "Honorarios (Subt. 21)",
     "Total (Rem. + Hon. + B&S)",
     "🖨 Exportar PDF",
-    "Consolidado: suma SEP y las 12 fuentes (en SEP el ingreso es real hasta Julio y las remuneraciones hasta el corte de cada RBD). Sin meta: el % se calcula contra el Ingreso anual Total (Real+Proy) de la selección ($10.271.765.730). Corte real/proyectado: \"Real hasta\" de cada entidad — entre Abril y Diciembre (cortes distintos entre entidades). Honorarios (Subt. 21): boletas siempre reales y proyección siempre proyectada; en las fuentes son una línea propia de gasto (sin 70/30).",
+    "Consolidado: suma SEP y las 13 fuentes (en SEP el ingreso es real hasta Julio y las remuneraciones hasta el corte de cada RBD). Sin meta: el % se calcula contra el Ingreso anual Total (Real+Proy) de la selección ($10.271.765.730). Corte real/proyectado: \"Real hasta\" de cada entidad — entre Abril y Diciembre (cortes distintos entre entidades). Honorarios (Subt. 21): boletas siempre reales y proyección siempre proyectada; en las fuentes son una línea propia de gasto (sin 70/30).",
     "% Ejec. Remuneraciones — Real",
     "27,0%",
     "Solo lo ejecutado ($2.769.407.715) sobre el Ingreso anual Total",
@@ -26328,7 +26643,7 @@
    "svg": [
     "1817bfcac5dd07"
    ],
-   "htmlHash": "0a666720cc8003"
+   "htmlHash": "0399a743a09eee"
   },
   "honorarios.rep.vz.sep": {
    "text": [
@@ -26345,6 +26660,7 @@
     "🌐 FIGA",
     "🏛️ Aporte Fiscal Educ.",
     "🍼 Aporte Fiscal JUNJI",
+    "🏫 Contingencia Infra.",
     "Entidades (69 de 69 seleccionadas)",
     "Por fuente",
     "Por código / concepto (consolidado)",
@@ -26404,7 +26720,7 @@
     "SALDO PROYECTADO | $852.789.170",
     "SALDO TOTAL (REAL+PROY) | $2.124.912.458"
    ],
-   "htmlHash": "037c7c066eee04"
+   "htmlHash": "0cdb1ae5f8ede1"
   },
   "honorarios.rep.vz.sep.por-codigo": {
    "text": [
@@ -26421,6 +26737,7 @@
     "🌐 FIGA",
     "🏛️ Aporte Fiscal Educ.",
     "🍼 Aporte Fiscal JUNJI",
+    "🏫 Contingencia Infra.",
     "Entidades (69 de 69 seleccionadas)",
     "Por fuente",
     "Por código / concepto (consolidado)",
@@ -26508,7 +26825,7 @@
     "SALDO PROYECTADO | $852.789.170",
     "SALDO TOTAL (REAL+PROY) | $2.124.912.458"
    ],
-   "htmlHash": "0c8dfe415ea396"
+   "htmlHash": "1566e64da19710"
   },
   "honorarios.rep.pers": {
    "text": [
@@ -26547,13 +26864,13 @@
     "🖨 Exportar PDF",
     "INGRESO",
     "$10.251.411.735",
-    "SEP + 12 fuentes · Total (Real+Proy)",
+    "SEP + 13 fuentes · Total (Real+Proy)",
     "GASTO REMUNERACIONES",
     "$4.616.836.850",
     "Total (Real+Proy)",
     "GASTO HONORARIOS (SUBT. 21)",
     "$0",
-    "SEP + 12 fuentes · Total (Real+Proy)",
+    "SEP + 13 fuentes · Total (Real+Proy)",
     "GASTO BIENES Y SERVICIOS",
     "$873.645.727",
     "Total (Real+Proy)",
@@ -26565,7 +26882,7 @@
     "▲ Superávit",
     "ENTIDADES EN DÉFICIT",
     "16",
-    "suma de SEP y las fuentes · de 703 (saldo Total)",
+    "suma de SEP y las fuentes · de 759 (saldo Total)",
     "Por fuente de financiamiento — haz clic en una tarjeta para ir a su pestaña",
     "🎓",
     "SEP",
@@ -26720,6 +27037,17 @@
     "Ejecución (Gasto / Ingreso)",
     "88,9%",
     "0 de 13 entidades en déficit",
+    "🏫",
+    "Contingencia Infra.",
+    "Sin datos",
+    "SALDO TOTAL (REAL+PROY)",
+    "$0",
+    "Ingreso",
+    "0 M",
+    "Gasto",
+    "0 M",
+    "Sin datos cargados todavía",
+    "0 de 56 entidades en déficit",
     "💼 Fondos Fijos — control operativo",
     "Abrir control",
     "No participa en el ingreso, gasto, saldo ni déficit consolidados. Gasto aceptado: $0 · Pendiente General: $0 · Pendiente SIGFE: $0.",
@@ -26766,6 +27094,9 @@
     "🍼 Aporte Fiscal JUNJI",
     "55,5 M",
     "49,4 M",
+    "🏫 Contingencia Infra.",
+    "0 M",
+    "0 M",
     "Composición del gasto",
     "Remuneraciones",
     "Honorarios (Subt. 21)",
@@ -26802,6 +27133,8 @@
     "🍼 Aporte Fiscal JUNJI",
     "84%",
     "16%",
+    "🏫 Contingencia Infra.",
+    "sin gasto",
     "Ver datos en tabla",
     "Fuente Ingreso Remuneraciones Honorarios (Subt. 21) Bienes y Servicios Gasto Total Saldo Gasto/Ingreso",
     "SEP $5.060.664.595 $2.731.906.570 $0 $186.005.567 $2.917.912.137 $2.142.752.458 57,7%",
@@ -26817,6 +27150,7 @@
     "FIGA $390.242.000 $156.453.145 $0 $148.996.290 $305.449.435 $84.792.565 78,3%",
     "Aporte Fiscal Educ. $361.884.000 $150.063.430 $0 $144.260.570 $294.324.000 $67.560.000 81,3%",
     "Aporte Fiscal JUNJI $55.534.290 $41.267.995 $0 $8.124.005 $49.392.000 $6.142.290 88,9%",
+    "Contingencia Infra. $0 $0 $0 $0 $0 $0 —",
     "Evolución mensual consolidada",
     "Ingreso",
     "Gasto",
@@ -26911,12 +27245,13 @@
     "card asignacion_familiar: ing=0 rem=0 hon=0 bys=0 gas=0 saldo=0",
     "card figa: ing=390242000 rem=156453145 hon=0 bys=148996290 gas=305449435 saldo=84792565",
     "card aporte_educ: ing=361884000 rem=150063430 hon=0 bys=144260570 gas=294324000 saldo=67560000",
-    "card aporte_junji: ing=55534290 rem=41267995 hon=0 bys=8124005 gas=49392000 saldo=6142290"
+    "card aporte_junji: ing=55534290 rem=41267995 hon=0 bys=8124005 gas=49392000 saldo=6142290",
+    "card contingencia_infra: ing=0 rem=0 hon=0 bys=0 gas=0 saldo=0"
    ],
    "svg": [
     "07ecea9c51c27c"
    ],
-   "htmlHash": "0b45697bc7979e"
+   "htmlHash": "13367fc2ad5247"
   },
   "jardines.dashboard.real": {
    "text": [
@@ -26929,13 +27264,13 @@
     "🖨 Exportar PDF",
     "INGRESO",
     "$6.308.119.145",
-    "SEP + 12 fuentes · Real (ejecutado)",
+    "SEP + 13 fuentes · Real (ejecutado)",
     "GASTO REMUNERACIONES",
     "$2.726.878.715",
     "Real (ejecutado)",
     "GASTO HONORARIOS (SUBT. 21)",
     "$0",
-    "SEP + 12 fuentes · Real (ejecutado)",
+    "SEP + 13 fuentes · Real (ejecutado)",
     "GASTO BIENES Y SERVICIOS",
     "$536.681.142",
     "Real (ejecutado)",
@@ -26947,7 +27282,7 @@
     "▲ Superávit",
     "ENTIDADES EN DÉFICIT",
     "16",
-    "suma de SEP y las fuentes · de 703 (saldo Total)",
+    "suma de SEP y las fuentes · de 759 (saldo Total)",
     "Por fuente de financiamiento — haz clic en una tarjeta para ir a su pestaña",
     "🎓",
     "SEP",
@@ -27102,6 +27437,17 @@
     "Ejecución (Gasto / Ingreso)",
     "88,9%",
     "0 de 13 entidades en déficit",
+    "🏫",
+    "Contingencia Infra.",
+    "Sin datos",
+    "SALDO REAL (EJECUTADO)",
+    "$0",
+    "Ingreso",
+    "0 M",
+    "Gasto",
+    "0 M",
+    "Sin datos cargados todavía",
+    "0 de 56 entidades en déficit",
     "💼 Fondos Fijos — control operativo",
     "Abrir control",
     "No participa en el ingreso, gasto, saldo ni déficit consolidados. Gasto aceptado: $0 · Pendiente General: $0 · Pendiente SIGFE: $0.",
@@ -27148,6 +27494,9 @@
     "🍼 Aporte Fiscal JUNJI",
     "32,4 M",
     "28,8 M",
+    "🏫 Contingencia Infra.",
+    "0 M",
+    "0 M",
     "Composición del gasto",
     "Remuneraciones",
     "Honorarios (Subt. 21)",
@@ -27184,6 +27533,8 @@
     "🍼 Aporte Fiscal JUNJI",
     "84%",
     "16%",
+    "🏫 Contingencia Infra.",
+    "sin gasto",
     "Ver datos en tabla",
     "Fuente Ingreso Remuneraciones Honorarios (Subt. 21) Bienes y Servicios Gasto Total Saldo Gasto/Ingreso",
     "SEP $2.941.061.000 $1.561.757.145 $0 $93.790.567 $1.655.547.712 $1.285.513.288 56,3%",
@@ -27199,6 +27550,7 @@
     "FIGA $387.792.000 $155.873.145 $0 $148.906.290 $304.779.435 $83.012.565 78,6%",
     "Aporte Fiscal Educ. $179.801.000 $75.862.000 $0 $71.678.000 $147.540.000 $32.261.000 82,1%",
     "Aporte Fiscal JUNJI $32.395.000 $24.073.000 $0 $4.739.000 $28.812.000 $3.583.000 88,9%",
+    "Contingencia Infra. $0 $0 $0 $0 $0 $0 —",
     "Evolución mensual consolidada",
     "Ingreso",
     "Gasto",
@@ -27285,12 +27637,13 @@
     "card asignacion_familiar: ing=0 rem=0 hon=0 bys=0 gas=0 saldo=0",
     "card figa: ing=387792000 rem=155873145 hon=0 bys=148906290 gas=304779435 saldo=83012565",
     "card aporte_educ: ing=179801000 rem=75862000 hon=0 bys=71678000 gas=147540000 saldo=32261000",
-    "card aporte_junji: ing=32395000 rem=24073000 hon=0 bys=4739000 gas=28812000 saldo=3583000"
+    "card aporte_junji: ing=32395000 rem=24073000 hon=0 bys=4739000 gas=28812000 saldo=3583000",
+    "card contingencia_infra: ing=0 rem=0 hon=0 bys=0 gas=0 saldo=0"
    ],
    "svg": [
     "11a5c9805cb573"
    ],
-   "htmlHash": "0e10e3dd3dd2e9"
+   "htmlHash": "11de702c06433b"
   },
   "jardines.dashboard.proy": {
    "text": [
@@ -27303,13 +27656,13 @@
     "🖨 Exportar PDF",
     "INGRESO",
     "$3.943.292.590",
-    "SEP + 12 fuentes · Proyectado",
+    "SEP + 13 fuentes · Proyectado",
     "GASTO REMUNERACIONES",
     "$1.889.958.135",
     "Proyectado",
     "GASTO HONORARIOS (SUBT. 21)",
     "$0",
-    "SEP + 12 fuentes · Proyectado",
+    "SEP + 13 fuentes · Proyectado",
     "GASTO BIENES Y SERVICIOS",
     "$336.964.585",
     "Proyectado",
@@ -27321,7 +27674,7 @@
     "▲ Superávit",
     "ENTIDADES EN DÉFICIT",
     "16",
-    "suma de SEP y las fuentes · de 703 (saldo Total)",
+    "suma de SEP y las fuentes · de 759 (saldo Total)",
     "Por fuente de financiamiento — haz clic en una tarjeta para ir a su pestaña",
     "🎓",
     "SEP",
@@ -27475,6 +27828,17 @@
     "Ejecución (Gasto / Ingreso)",
     "88,9%",
     "0 de 13 entidades en déficit",
+    "🏫",
+    "Contingencia Infra.",
+    "Sin datos",
+    "SALDO PROYECTADO",
+    "$0",
+    "Ingreso",
+    "0 M",
+    "Gasto",
+    "0 M",
+    "Sin datos cargados todavía",
+    "0 de 56 entidades en déficit",
     "💼 Fondos Fijos — control operativo",
     "Abrir control",
     "No participa en el ingreso, gasto, saldo ni déficit consolidados. Gasto aceptado: $0 · Pendiente General: $0 · Pendiente SIGFE: $0.",
@@ -27521,6 +27885,9 @@
     "🍼 Aporte Fiscal JUNJI",
     "23,1 M",
     "20,6 M",
+    "🏫 Contingencia Infra.",
+    "0 M",
+    "0 M",
     "Composición del gasto",
     "Remuneraciones",
     "Honorarios (Subt. 21)",
@@ -27556,6 +27923,8 @@
     "🍼 Aporte Fiscal JUNJI",
     "84%",
     "16%",
+    "🏫 Contingencia Infra.",
+    "sin gasto",
     "Ver datos en tabla",
     "Fuente Ingreso Remuneraciones Honorarios (Subt. 21) Bienes y Servicios Gasto Total Saldo Gasto/Ingreso",
     "SEP $2.119.603.595 $1.170.149.425 $0 $92.215.000 $1.262.364.425 $857.239.170 59,6%",
@@ -27571,6 +27940,7 @@
     "FIGA $2.450.000 $580.000 $0 $90.000 $670.000 $1.780.000 27,3%",
     "Aporte Fiscal Educ. $182.083.000 $74.201.430 $0 $72.582.570 $146.784.000 $35.299.000 80,6%",
     "Aporte Fiscal JUNJI $23.139.290 $17.194.995 $0 $3.385.005 $20.580.000 $2.559.290 88,9%",
+    "Contingencia Infra. $0 $0 $0 $0 $0 $0 —",
     "Evolución mensual consolidada",
     "Ingreso",
     "Gasto",
@@ -27657,12 +28027,13 @@
     "card asignacion_familiar: ing=0 rem=0 hon=0 bys=0 gas=0 saldo=0",
     "card figa: ing=2450000 rem=580000 hon=0 bys=90000 gas=670000 saldo=1780000",
     "card aporte_educ: ing=182083000 rem=74201430 hon=0 bys=72582570 gas=146784000 saldo=35299000",
-    "card aporte_junji: ing=23139290 rem=17194995 hon=0 bys=3385005 gas=20580000 saldo=2559290"
+    "card aporte_junji: ing=23139290 rem=17194995 hon=0 bys=3385005 gas=20580000 saldo=2559290",
+    "card contingencia_infra: ing=0 rem=0 hon=0 bys=0 gas=0 saldo=0"
    ],
    "svg": [
     "194c70ef06da74"
    ],
-   "htmlHash": "0c4eb10c55c641"
+   "htmlHash": "165af5869a4bf9"
   },
   "jardines.of.faep.total": {
    "text": [
@@ -27799,7 +28170,7 @@
     "Gasto Total (Total) | $302.197.145",
     "Saldo (Total) | $78.084.565"
    ],
-   "htmlHash": "051a872320e18e"
+   "htmlHash": "1236d5b8e24115"
   },
   "jardines.of.faep.real": {
    "text": [
@@ -27936,7 +28307,7 @@
     "Gasto Total (Total) | $302.197.145",
     "Saldo (Total) | $78.084.565"
    ],
-   "htmlHash": "1ca7ba25d32516"
+   "htmlHash": "1415a540df9957"
   },
   "jardines.of.faep.proy": {
    "text": [
@@ -28073,7 +28444,7 @@
     "Gasto Total (Total) | $302.197.145",
     "Saldo (Total) | $78.084.565"
    ],
-   "htmlHash": "0cf906dda7492a"
+   "htmlHash": "148c2261d48acd"
   },
   "jardines.of.figa.total": {
    "text": [
@@ -28210,7 +28581,7 @@
     "Gasto Total (Total) | $305.449.435",
     "Saldo (Total) | $84.792.565"
    ],
-   "htmlHash": "0b5ca60f388c2d"
+   "htmlHash": "14fd1ef0c11a36"
   },
   "jardines.of.junji.total": {
    "text": [
@@ -28311,7 +28682,7 @@
     "Gasto Total (Total) | $455.451.430",
     "Saldo (Total) | -$5.863.430"
    ],
-   "htmlHash": "131fd1f54ca3b6"
+   "htmlHash": "162354aaaa6dc6"
   },
   "jardines.of.junji.real": {
    "text": [
@@ -28412,7 +28783,7 @@
     "Gasto Total (Total) | $455.451.430",
     "Saldo (Total) | -$5.863.430"
    ],
-   "htmlHash": "0227ecb52fdc74"
+   "htmlHash": "1c89a044906d21"
   },
   "jardines.of.junji.proy": {
    "text": [
@@ -28513,7 +28884,7 @@
     "Gasto Total (Total) | $455.451.430",
     "Saldo (Total) | -$5.863.430"
    ],
-   "htmlHash": "12fa33084b1d84"
+   "htmlHash": "06b25228d213f6"
   },
   "jardines.modal.of.faep.5402002": {
    "text": [
@@ -28765,7 +29136,7 @@
     "input [rbd=5402002,fuente=faep,modo=of_bys_item,concepto=Mantención menor,mes=NOVIEMBRE] = 100000",
     "input [rbd=5402002,fuente=faep,modo=of_bys_item,concepto=Mantención menor,mes=DICIEMBRE] = 100000"
    ],
-   "htmlHash": "1335cc23409f97"
+   "htmlHash": "01aa1b42e660c1"
   },
   "jardines.modal.of.faep.5402004": {
    "text": [
@@ -29002,7 +29373,7 @@
     "input [rbd=5402004,fuente=faep,modo=of_bys_item,concepto=Reparación \"sala\" & <cuna>,mes=FEBRERO] = 200000",
     "input [rbd=5402004,fuente=faep,modo=of_bys_item,concepto=Reparación \"sala\" & <cuna>,mes=MARZO] = 200000"
    ],
-   "htmlHash": "0c4a0c43c89311"
+   "htmlHash": "117ed20ac66aad"
   },
   "jardines.modal.of.faep.AC": {
    "text": [
@@ -29261,7 +29632,7 @@
     "input [rbd=AC,fuente=faep,modo=of_bys_item,concepto=Servicios básicos,mes=NOVIEMBRE] = 4928000",
     "input [rbd=AC,fuente=faep,modo=of_bys_item,concepto=Servicios básicos,mes=DICIEMBRE] = 4928000"
    ],
-   "htmlHash": "07374b9dee0894"
+   "htmlHash": "020cfb4569a217"
   },
   "jardines.modal.of.figa.5404001": {
    "text": [
@@ -29492,7 +29863,7 @@
     "input [rbd=5404001,fuente=figa,modo=of_bys_item,concepto=Transporte escolar,mes=NOVIEMBRE] = 30000",
     "input [rbd=5404001,fuente=figa,modo=of_bys_item,concepto=Transporte escolar,mes=DICIEMBRE] = 30000"
    ],
-   "htmlHash": "1249842c35e5f7"
+   "htmlHash": "1a7c4a38cbb82a"
   },
   "jardines.modal.of.figa.5401002": {
    "text": [
@@ -29726,7 +30097,7 @@
     "select [field=tipoDocumento] = Tipo de documento…",
     "select [field=tipoDocumento] = Tipo de documento…"
    ],
-   "htmlHash": "127aac7fb0fb6e"
+   "htmlHash": "1bc91f9c198cc3"
   },
   "jardines.modal.of.junji.5402002": {
    "text": [
@@ -30184,7 +30555,7 @@
     "input [rbd=5402002,fuente=junji,modo=of_bys_item,concepto=Mantención menor,mes=NOVIEMBRE] = 508143",
     "input [rbd=5402002,fuente=junji,modo=of_bys_item,concepto=Mantención menor,mes=DICIEMBRE] = 508143"
    ],
-   "htmlHash": "0465d01996d77f"
+   "htmlHash": "191c0c682e084e"
   },
   "jardines.modal.of.junji.5401002": {
    "text": [
@@ -30561,7 +30932,7 @@
     "select [field=tipoDocumento] = Tipo de documento…",
     "input [rbd=5401002,fuente=junji,modo=of_bys_item,concepto=Alimentación,mes=ENERO] = 1500000"
    ],
-   "htmlHash": "0712fcd0a18e13"
+   "htmlHash": "0114ddd87b57be"
   },
   "jardines.modal.of.junji.5403002": {
    "text": [
@@ -30939,7 +31310,7 @@
     "select [field=tipoDocumento] = Tipo de documento…",
     "input [rbd=5403002,fuente=junji,modo=of_bys_item,concepto=Alimentación,mes=ENERO] = 500000"
    ],
-   "htmlHash": "12066a0c50bd52"
+   "htmlHash": "116bf1f7758a8c"
   },
   "jardines.modal.of.junji.5403001": {
    "text": [
@@ -31324,7 +31695,7 @@
     "select [field=tipoDocumento] = Tipo de documento…",
     "select [field=tipoDocumento] = Tipo de documento…"
    ],
-   "htmlHash": "0075b5df28ecfa"
+   "htmlHash": "12c7651a2136ca"
   },
   "jardines.ejec.faep.agregado": {
    "text": [
@@ -31342,6 +31713,7 @@
     "FIGA",
     "Aporte Educ.",
     "Aporte JUNJI",
+    "Contingencia Infra.",
     "Consolidado",
     "Remuneraciones",
     "Bienes y Servicios",
@@ -31432,7 +31804,7 @@
    "svg": [
     "00f3550fc8353c"
    ],
-   "htmlHash": "193f1c3cc8be4f"
+   "htmlHash": "0337ed423ec550"
   },
   "jardines.ejec.faep.5402002": {
    "text": [
@@ -31450,6 +31822,7 @@
     "FIGA",
     "Aporte Educ.",
     "Aporte JUNJI",
+    "Contingencia Infra.",
     "Consolidado",
     "Remuneraciones",
     "Bienes y Servicios",
@@ -31540,7 +31913,7 @@
    "svg": [
     "0363c399024cc8"
    ],
-   "htmlHash": "0fb9bac7ad0e12"
+   "htmlHash": "198cb57156002d"
   },
   "jardines.ejec.junji.5402002": {
    "text": [
@@ -31558,6 +31931,7 @@
     "FIGA",
     "Aporte Educ.",
     "Aporte JUNJI",
+    "Contingencia Infra.",
     "Consolidado",
     "Remuneraciones",
     "Bienes y Servicios",
@@ -31647,7 +32021,7 @@
    "svg": [
     "041e46bf9139f6"
    ],
-   "htmlHash": "02b60caa1e151e"
+   "htmlHash": "1e71b093ddb2e5"
   },
   "jardines.ejec.consolidado.agregado": {
    "text": [
@@ -31665,13 +32039,14 @@
     "FIGA",
     "Aporte Educ.",
     "Aporte JUNJI",
+    "Contingencia Infra.",
     "Consolidado",
     "Remuneraciones",
     "Bienes y Servicios",
     "Honorarios (Subt. 21)",
     "Total (Rem. + Hon. + B&S)",
     "🖨 Exportar PDF",
-    "Consolidado: suma SEP y las 12 fuentes (en SEP el ingreso es real hasta Julio y las remuneraciones hasta el corte de cada RBD). Sin meta: el % se calcula contra el Ingreso anual Total (Real+Proy) de la selección ($10.251.411.735). Corte real/proyectado: \"Real hasta\" de cada entidad — entre Abril y Diciembre (cortes distintos entre entidades).",
+    "Consolidado: suma SEP y las 13 fuentes (en SEP el ingreso es real hasta Julio y las remuneraciones hasta el corte de cada RBD). Sin meta: el % se calcula contra el Ingreso anual Total (Real+Proy) de la selección ($10.251.411.735). Corte real/proyectado: \"Real hasta\" de cada entidad — entre Abril y Diciembre (cortes distintos entre entidades).",
     "% Ejec. Remuneraciones — Real",
     "26,6%",
     "Solo lo ejecutado ($2.726.878.715) sobre el Ingreso anual Total",
@@ -31754,7 +32129,7 @@
    "svg": [
     "1a48a2cfaaf60c"
    ],
-   "htmlHash": "1edab35954bace"
+   "htmlHash": "1c91c42594e9e3"
   },
   "jardines.rep.vz.fuentes": {
    "text": [
@@ -31771,6 +32146,7 @@
     "🌐 FIGA",
     "🏛️ Aporte Fiscal Educ.",
     "🍼 Aporte Fiscal JUNJI",
+    "🏫 Contingencia Infra.",
     "Entidades (6 de 69 seleccionadas)",
     "Por fuente",
     "Por código / concepto (consolidado)",
@@ -31830,7 +32206,7 @@
     "SALDO PROYECTADO | $25.087.700",
     "SALDO TOTAL (REAL+PROY) | $167.570.265"
    ],
-   "htmlHash": "0f44fb67fecfe9"
+   "htmlHash": "1ca67e8fd4c594"
   },
   "jardines.rep.pers": {
    "text": [
@@ -31864,33 +32240,33 @@
   "compras_conceptos.dashboard.total": {
    "text": [
     "Panel principal — resumen por fuente de financiamiento",
-    "Cifras en vista Total (Real+Proy). SEP: acumulado hasta Diciembre (selector de la pestaña SEP). Fuentes: \"Real hasta\" propio de cada entidad (por defecto Julio). Saldo consolidado: $4.756.024.158.",
+    "Cifras en vista Total (Real+Proy). SEP: acumulado hasta Diciembre (selector de la pestaña SEP). Fuentes: \"Real hasta\" propio de cada entidad (por defecto Julio). Saldo consolidado: $4.759.324.158.",
     "📅 Mes de cierre: sin definir (los ingresos de SEP usan Julio)",
     "Total (Real+Proy)",
     "Real",
     "Proyectado",
     "🖨 Exportar PDF",
     "INGRESO",
-    "$10.251.411.735",
-    "SEP + 12 fuentes · Total (Real+Proy)",
+    "$10.256.611.735",
+    "SEP + 13 fuentes · Total (Real+Proy)",
     "GASTO REMUNERACIONES",
-    "$4.616.836.850",
+    "$4.617.286.850",
     "Total (Real+Proy)",
     "GASTO HONORARIOS (SUBT. 21)",
     "$0",
-    "SEP + 12 fuentes · Total (Real+Proy)",
+    "SEP + 13 fuentes · Total (Real+Proy)",
     "GASTO BIENES Y SERVICIOS",
-    "$878.550.727",
+    "$880.000.727",
     "Total (Real+Proy)",
     "GASTO TOTAL",
-    "$5.495.387.577",
+    "$5.497.287.577",
     "Total (Real+Proy)",
     "SALDO CONSOLIDADO",
-    "$4.756.024.158",
+    "$4.759.324.158",
     "▲ Superávit",
     "ENTIDADES EN DÉFICIT",
-    "17",
-    "suma de SEP y las fuentes · de 703 (saldo Total)",
+    "19",
+    "suma de SEP y las fuentes · de 759 (saldo Total)",
     "Por fuente de financiamiento — haz clic en una tarjeta para ir a su pestaña",
     "🎓",
     "SEP",
@@ -32045,6 +32421,18 @@
     "Ejecución (Gasto / Ingreso)",
     "89,5%",
     "0 de 13 entidades en déficit",
+    "🏫",
+    "Contingencia Infra.",
+    "▲ Superávit",
+    "SALDO TOTAL (REAL+PROY)",
+    "$3.300.000",
+    "Ingreso",
+    "5,20 M",
+    "Gasto",
+    "1,90 M",
+    "Ejecución (Gasto / Ingreso)",
+    "36,5%",
+    "2 de 56 entidades en déficit",
     "💼 Fondos Fijos — control operativo",
     "Abrir control",
     "No participa en el ingreso, gasto, saldo ni déficit consolidados. Gasto aceptado: $0 · Pendiente General: $0 · Pendiente SIGFE: $0.",
@@ -32091,6 +32479,9 @@
     "🍼 Aporte Fiscal JUNJI",
     "55,5 M",
     "49,7 M",
+    "🏫 Contingencia Infra.",
+    "5,20 M",
+    "1,90 M",
     "Composición del gasto",
     "Remuneraciones",
     "Honorarios (Subt. 21)",
@@ -32127,6 +32518,9 @@
     "🍼 Aporte Fiscal JUNJI",
     "83%",
     "17%",
+    "🏫 Contingencia Infra.",
+    "24%",
+    "76%",
     "Ver datos en tabla",
     "Fuente Ingreso Remuneraciones Honorarios (Subt. 21) Bienes y Servicios Gasto Total Saldo Gasto/Ingreso",
     "SEP $5.060.664.595 $2.731.906.570 $0 $186.005.567 $2.917.912.137 $2.142.752.458 57,7%",
@@ -32142,6 +32536,7 @@
     "FIGA $390.242.000 $156.453.145 $0 $149.341.290 $305.794.435 $84.447.565 78,4%",
     "Aporte Fiscal Educ. $361.884.000 $150.063.430 $0 $144.575.570 $294.639.000 $67.245.000 81,4%",
     "Aporte Fiscal JUNJI $55.534.290 $41.267.995 $0 $8.434.005 $49.702.000 $5.832.290 89,5%",
+    "Contingencia Infra. $5.200.000 $450.000 $0 $1.450.000 $1.900.000 $3.300.000 36,5%",
     "Evolución mensual consolidada",
     "Ingreso",
     "Gasto",
@@ -32165,21 +32560,21 @@
     "Dic",
     "Ver datos en tabla",
     "Mes Ingreso Gasto Saldo del mes",
-    "Enero $872.094.000 $475.721.750 $396.372.250",
-    "Febrero $855.213.000 $467.648.500 $387.564.500",
-    "Marzo $839.704.000 $470.309.817 $369.394.183",
+    "Enero $877.294.000 $476.571.750 $400.722.250",
+    "Febrero $855.213.000 $468.548.500 $386.664.500",
+    "Marzo $839.704.000 $470.359.817 $369.344.183",
     "Abril $853.248.000 $476.210.750 $377.037.250",
     "Mayo $856.923.000 $456.839.750 $400.083.250",
     "Junio $836.331.000 $436.407.750 $399.923.250",
     "Julio $865.838.000 $444.469.250 $421.368.750",
-    "Agosto $854.012.147 $453.384.002 $400.628.145",
+    "Agosto $854.012.147 $453.484.002 $400.528.145",
     "Septiembre $854.512.147 $453.739.002 $400.773.145",
     "Octubre $854.512.147 $453.589.002 $400.923.145",
     "Noviembre $854.512.147 $453.529.002 $400.983.145",
     "Diciembre $854.512.147 $453.539.002 $400.973.145",
-    "Total $10.251.411.735 $5.495.387.577 $4.756.024.158",
+    "Total $10.256.611.735 $5.497.287.577 $4.759.324.158",
     "Atención — entidades con peor saldo",
-    "Las 8 entidades en Déficit con el saldo más negativo entre SEP y todas las fuentes (Total (Real+Proy)) — 17 en total. Déficit = saldo negativo (en JUNJI, también si el saldo de Operación para B&S es negativo). Clic para abrir su detalle.",
+    "Las 8 entidades en Déficit con el saldo más negativo entre SEP y todas las fuentes (Total (Real+Proy)) — 19 en total. Déficit = saldo negativo (en JUNJI, también si el saldo de Operación para B&S es negativo). Clic para abrir su detalle.",
     "JUNJI · GESPARVU 5404002",
     "MUNDO DE PEQUES",
     "Saldo Operación para B&S negativo",
@@ -32217,13 +32612,13 @@
     "activo [dashVista=total] = Total (Real+Proy)"
    ],
    "kpi": [
-    "INGRESO | $10.251.411.735",
-    "GASTO REMUNERACIONES | $4.616.836.850",
+    "INGRESO | $10.256.611.735",
+    "GASTO REMUNERACIONES | $4.617.286.850",
     "GASTO HONORARIOS (SUBT. 21) | $0",
-    "GASTO BIENES Y SERVICIOS | $878.550.727",
-    "GASTO TOTAL | $5.495.387.577",
-    "SALDO CONSOLIDADO | $4.756.024.158",
-    "ENTIDADES EN DÉFICIT | 17",
+    "GASTO BIENES Y SERVICIOS | $880.000.727",
+    "GASTO TOTAL | $5.497.287.577",
+    "SALDO CONSOLIDADO | $4.759.324.158",
+    "ENTIDADES EN DÉFICIT | 19",
     "card sep: ing=5060664595 rem=2731906570 hon=0 bys=186005567 gas=2917912137 saldo=2142752458",
     "card general: ing=564301715 rem=201850285 hon=0 bys=16992000 gas=218842285 saldo=345459430",
     "card pie: ing=582229715 rem=204471425 hon=0 bys=18710000 gas=223181425 saldo=359048290",
@@ -32236,43 +32631,44 @@
     "card asignacion_familiar: ing=0 rem=0 hon=0 bys=0 gas=0 saldo=0",
     "card figa: ing=390242000 rem=156453145 hon=0 bys=149341290 gas=305794435 saldo=84447565",
     "card aporte_educ: ing=361884000 rem=150063430 hon=0 bys=144575570 gas=294639000 saldo=67245000",
-    "card aporte_junji: ing=55534290 rem=41267995 hon=0 bys=8434005 gas=49702000 saldo=5832290"
+    "card aporte_junji: ing=55534290 rem=41267995 hon=0 bys=8434005 gas=49702000 saldo=5832290",
+    "card contingencia_infra: ing=5200000 rem=450000 hon=0 bys=1450000 gas=1900000 saldo=3300000"
    ],
    "svg": [
-    "036193d784f871"
+    "058371f64f0672"
    ],
-   "htmlHash": "0e2ee0618c49dd"
+   "htmlHash": "017d2c7a436aca"
   },
   "compras_conceptos.dashboard.real": {
    "text": [
     "Panel principal — resumen por fuente de financiamiento",
-    "Cifras en vista Real (ejecutado). SEP: acumulado hasta Diciembre (selector de la pestaña SEP). Fuentes: \"Real hasta\" propio de cada entidad (por defecto Julio). Saldo consolidado: $3.039.654.288.",
+    "Cifras en vista Real (ejecutado). SEP: acumulado hasta Diciembre (selector de la pestaña SEP). Fuentes: \"Real hasta\" propio de cada entidad (por defecto Julio). Saldo consolidado: $3.042.954.288.",
     "📅 Mes de cierre: sin definir (los ingresos de SEP usan Julio)",
     "Total (Real+Proy)",
     "Real",
     "Proyectado",
     "🖨 Exportar PDF",
     "INGRESO",
-    "$6.308.119.145",
-    "SEP + 12 fuentes · Real (ejecutado)",
+    "$6.313.319.145",
+    "SEP + 13 fuentes · Real (ejecutado)",
     "GASTO REMUNERACIONES",
-    "$2.726.878.715",
+    "$2.727.328.715",
     "Real (ejecutado)",
     "GASTO HONORARIOS (SUBT. 21)",
     "$0",
-    "SEP + 12 fuentes · Real (ejecutado)",
+    "SEP + 13 fuentes · Real (ejecutado)",
     "GASTO BIENES Y SERVICIOS",
-    "$541.586.142",
+    "$543.036.142",
     "Real (ejecutado)",
     "GASTO TOTAL",
-    "$3.268.464.857",
+    "$3.270.364.857",
     "Real (ejecutado)",
     "SALDO CONSOLIDADO",
-    "$3.039.654.288",
+    "$3.042.954.288",
     "▲ Superávit",
     "ENTIDADES EN DÉFICIT",
-    "17",
-    "suma de SEP y las fuentes · de 703 (saldo Total)",
+    "19",
+    "suma de SEP y las fuentes · de 759 (saldo Total)",
     "Por fuente de financiamiento — haz clic en una tarjeta para ir a su pestaña",
     "🎓",
     "SEP",
@@ -32427,6 +32823,18 @@
     "Ejecución (Gasto / Ingreso)",
     "89,9%",
     "0 de 13 entidades en déficit",
+    "🏫",
+    "Contingencia Infra.",
+    "▲ Superávit",
+    "SALDO REAL (EJECUTADO)",
+    "$3.300.000",
+    "Ingreso",
+    "5,20 M",
+    "Gasto",
+    "1,90 M",
+    "Ejecución (Gasto / Ingreso)",
+    "36,5%",
+    "2 de 56 entidades en déficit",
     "💼 Fondos Fijos — control operativo",
     "Abrir control",
     "No participa en el ingreso, gasto, saldo ni déficit consolidados. Gasto aceptado: $0 · Pendiente General: $0 · Pendiente SIGFE: $0.",
@@ -32473,6 +32881,9 @@
     "🍼 Aporte Fiscal JUNJI",
     "32,4 M",
     "29,1 M",
+    "🏫 Contingencia Infra.",
+    "5,20 M",
+    "1,90 M",
     "Composición del gasto",
     "Remuneraciones",
     "Honorarios (Subt. 21)",
@@ -32509,6 +32920,9 @@
     "🍼 Aporte Fiscal JUNJI",
     "83%",
     "17%",
+    "🏫 Contingencia Infra.",
+    "24%",
+    "76%",
     "Ver datos en tabla",
     "Fuente Ingreso Remuneraciones Honorarios (Subt. 21) Bienes y Servicios Gasto Total Saldo Gasto/Ingreso",
     "SEP $2.941.061.000 $1.561.757.145 $0 $93.790.567 $1.655.547.712 $1.285.513.288 56,3%",
@@ -32524,6 +32938,7 @@
     "FIGA $387.792.000 $155.873.145 $0 $149.251.290 $305.124.435 $82.667.565 78,7%",
     "Aporte Fiscal Educ. $179.801.000 $75.862.000 $0 $71.993.000 $147.855.000 $31.946.000 82,2%",
     "Aporte Fiscal JUNJI $32.395.000 $24.073.000 $0 $5.049.000 $29.122.000 $3.273.000 89,9%",
+    "Contingencia Infra. $5.200.000 $450.000 $0 $1.450.000 $1.900.000 $3.300.000 36,5%",
     "Evolución mensual consolidada",
     "Ingreso",
     "Gasto",
@@ -32547,21 +32962,21 @@
     "Dic",
     "Ver datos en tabla",
     "Mes Ingreso Gasto Saldo del mes",
-    "Enero $872.094.000 $475.721.750 $396.372.250",
-    "Febrero $855.213.000 $467.648.500 $387.564.500",
-    "Marzo $839.704.000 $470.309.817 $369.394.183",
+    "Enero $877.294.000 $476.571.750 $400.722.250",
+    "Febrero $855.213.000 $468.548.500 $386.664.500",
+    "Marzo $839.704.000 $470.359.817 $369.344.183",
     "Abril $853.248.000 $476.210.750 $377.037.250",
     "Mayo $856.923.000 $456.839.750 $400.083.250",
     "Junio $788.595.000 $337.360.750 $451.234.250",
     "Julio $769.885.000 $275.209.250 $494.675.750",
-    "Agosto $94.581.429 $61.794.858 $32.786.571",
+    "Agosto $94.581.429 $61.894.858 $32.686.571",
     "Septiembre $94.581.429 $62.049.858 $32.531.571",
     "Octubre $94.431.429 $61.809.858 $32.621.571",
     "Noviembre $94.431.429 $61.749.858 $32.681.571",
     "Diciembre $94.431.429 $61.759.858 $32.671.571",
-    "Total $6.308.119.145 $3.268.464.857 $3.039.654.288",
+    "Total $6.313.319.145 $3.270.364.857 $3.042.954.288",
     "Atención — entidades con peor saldo",
-    "Las 8 entidades en Déficit con el saldo más negativo entre SEP y todas las fuentes (Real (ejecutado)) — 19 en total. Déficit = saldo negativo (en JUNJI, también si el saldo de Operación para B&S es negativo). Clic para abrir su detalle.",
+    "Las 8 entidades en Déficit con el saldo más negativo entre SEP y todas las fuentes (Real (ejecutado)) — 21 en total. Déficit = saldo negativo (en JUNJI, también si el saldo de Operación para B&S es negativo). Clic para abrir su detalle.",
     "JUNJI · GESPARVU 5401006",
     "EL CARMEN CUNCUNITA",
     "▼ -$17.470.285",
@@ -32591,13 +33006,13 @@
     "activo [dashVista=real] = Real"
    ],
    "kpi": [
-    "INGRESO | $6.308.119.145",
-    "GASTO REMUNERACIONES | $2.726.878.715",
+    "INGRESO | $6.313.319.145",
+    "GASTO REMUNERACIONES | $2.727.328.715",
     "GASTO HONORARIOS (SUBT. 21) | $0",
-    "GASTO BIENES Y SERVICIOS | $541.586.142",
-    "GASTO TOTAL | $3.268.464.857",
-    "SALDO CONSOLIDADO | $3.039.654.288",
-    "ENTIDADES EN DÉFICIT | 17",
+    "GASTO BIENES Y SERVICIOS | $543.036.142",
+    "GASTO TOTAL | $3.270.364.857",
+    "SALDO CONSOLIDADO | $3.042.954.288",
+    "ENTIDADES EN DÉFICIT | 19",
     "card sep: ing=2941061000 rem=1561757145 hon=0 bys=93790567 gas=1655547712 saldo=1285513288",
     "card general: ing=329176000 rem=117746000 hon=0 bys=5407000 gas=123153000 saldo=206023000",
     "card pie: ing=237373000 rem=85478000 hon=0 bys=6185000 gas=91663000 saldo=145710000",
@@ -32610,12 +33025,13 @@
     "card asignacion_familiar: ing=0 rem=0 hon=0 bys=0 gas=0 saldo=0",
     "card figa: ing=387792000 rem=155873145 hon=0 bys=149251290 gas=305124435 saldo=82667565",
     "card aporte_educ: ing=179801000 rem=75862000 hon=0 bys=71993000 gas=147855000 saldo=31946000",
-    "card aporte_junji: ing=32395000 rem=24073000 hon=0 bys=5049000 gas=29122000 saldo=3273000"
+    "card aporte_junji: ing=32395000 rem=24073000 hon=0 bys=5049000 gas=29122000 saldo=3273000",
+    "card contingencia_infra: ing=5200000 rem=450000 hon=0 bys=1450000 gas=1900000 saldo=3300000"
    ],
    "svg": [
-    "02277de5325fdd"
+    "1284d80c6b6692"
    ],
-   "htmlHash": "1fc80c94f8ca84"
+   "htmlHash": "1fb41fe0fd507f"
   },
   "compras_conceptos.dashboard.proy": {
    "text": [
@@ -32628,13 +33044,13 @@
     "🖨 Exportar PDF",
     "INGRESO",
     "$3.943.292.590",
-    "SEP + 12 fuentes · Proyectado",
+    "SEP + 13 fuentes · Proyectado",
     "GASTO REMUNERACIONES",
     "$1.889.958.135",
     "Proyectado",
     "GASTO HONORARIOS (SUBT. 21)",
     "$0",
-    "SEP + 12 fuentes · Proyectado",
+    "SEP + 13 fuentes · Proyectado",
     "GASTO BIENES Y SERVICIOS",
     "$336.964.585",
     "Proyectado",
@@ -32645,8 +33061,8 @@
     "$1.716.369.870",
     "▲ Superávit",
     "ENTIDADES EN DÉFICIT",
-    "17",
-    "suma de SEP y las fuentes · de 703 (saldo Total)",
+    "19",
+    "suma de SEP y las fuentes · de 759 (saldo Total)",
     "Por fuente de financiamiento — haz clic en una tarjeta para ir a su pestaña",
     "🎓",
     "SEP",
@@ -32800,6 +33216,17 @@
     "Ejecución (Gasto / Ingreso)",
     "88,9%",
     "0 de 13 entidades en déficit",
+    "🏫",
+    "Contingencia Infra.",
+    "Sin datos",
+    "SALDO PROYECTADO",
+    "$0",
+    "Ingreso",
+    "0 M",
+    "Gasto",
+    "0 M",
+    "Sin datos cargados todavía",
+    "2 de 56 entidades en déficit",
     "💼 Fondos Fijos — control operativo",
     "Abrir control",
     "No participa en el ingreso, gasto, saldo ni déficit consolidados. Gasto aceptado: $0 · Pendiente General: $0 · Pendiente SIGFE: $0.",
@@ -32846,6 +33273,9 @@
     "🍼 Aporte Fiscal JUNJI",
     "23,1 M",
     "20,6 M",
+    "🏫 Contingencia Infra.",
+    "0 M",
+    "0 M",
     "Composición del gasto",
     "Remuneraciones",
     "Honorarios (Subt. 21)",
@@ -32881,6 +33311,8 @@
     "🍼 Aporte Fiscal JUNJI",
     "84%",
     "16%",
+    "🏫 Contingencia Infra.",
+    "sin gasto",
     "Ver datos en tabla",
     "Fuente Ingreso Remuneraciones Honorarios (Subt. 21) Bienes y Servicios Gasto Total Saldo Gasto/Ingreso",
     "SEP $2.119.603.595 $1.170.149.425 $0 $92.215.000 $1.262.364.425 $857.239.170 59,6%",
@@ -32896,6 +33328,7 @@
     "FIGA $2.450.000 $580.000 $0 $90.000 $670.000 $1.780.000 27,3%",
     "Aporte Fiscal Educ. $182.083.000 $74.201.430 $0 $72.582.570 $146.784.000 $35.299.000 80,6%",
     "Aporte Fiscal JUNJI $23.139.290 $17.194.995 $0 $3.385.005 $20.580.000 $2.559.290 88,9%",
+    "Contingencia Infra. $0 $0 $0 $0 $0 $0 —",
     "Evolución mensual consolidada",
     "Ingreso",
     "Gasto",
@@ -32969,7 +33402,7 @@
     "GASTO BIENES Y SERVICIOS | $336.964.585",
     "GASTO TOTAL | $2.226.922.720",
     "SALDO CONSOLIDADO | $1.716.369.870",
-    "ENTIDADES EN DÉFICIT | 17",
+    "ENTIDADES EN DÉFICIT | 19",
     "card sep: ing=2119603595 rem=1170149425 hon=0 bys=92215000 gas=1262364425 saldo=857239170",
     "card general: ing=235125715 rem=84104285 hon=0 bys=11585000 gas=95689285 saldo=139436430",
     "card pie: ing=344856715 rem=118993425 hon=0 bys=12525000 gas=131518425 saldo=213338290",
@@ -32982,12 +33415,13 @@
     "card asignacion_familiar: ing=0 rem=0 hon=0 bys=0 gas=0 saldo=0",
     "card figa: ing=2450000 rem=580000 hon=0 bys=90000 gas=670000 saldo=1780000",
     "card aporte_educ: ing=182083000 rem=74201430 hon=0 bys=72582570 gas=146784000 saldo=35299000",
-    "card aporte_junji: ing=23139290 rem=17194995 hon=0 bys=3385005 gas=20580000 saldo=2559290"
+    "card aporte_junji: ing=23139290 rem=17194995 hon=0 bys=3385005 gas=20580000 saldo=2559290",
+    "card contingencia_infra: ing=0 rem=0 hon=0 bys=0 gas=0 saldo=0"
    ],
    "svg": [
     "194c70ef06da74"
    ],
-   "htmlHash": "18fa549ee7dc41"
+   "htmlHash": "044804196718c4"
   },
   "compras_conceptos.of.junji.total": {
    "text": [
@@ -33094,7 +33528,7 @@
     "Gasto Total (Total) | $457.971.430",
     "Saldo (Total) | -$8.383.430"
    ],
-   "htmlHash": "11b4dfe4eafa7d"
+   "htmlHash": "09ec0f6bc19b39"
   },
   "compras_conceptos.of.faep.total": {
    "text": [
@@ -33237,7 +33671,7 @@
     "Gasto Total (Total) | $303.612.145",
     "Saldo (Total) | $76.669.565"
    ],
-   "htmlHash": "05a49ff5680742"
+   "htmlHash": "0c93145abe69fa"
   },
   "compras_conceptos.of.faep.real": {
    "text": [
@@ -33380,7 +33814,7 @@
     "Gasto Total (Total) | $303.612.145",
     "Saldo (Total) | $76.669.565"
    ],
-   "htmlHash": "1bae1b4624cd9a"
+   "htmlHash": "1da870d2d71b18"
   },
   "compras_conceptos.of.faep.proy": {
    "text": [
@@ -33517,7 +33951,7 @@
     "Gasto Total (Total) | $303.612.145",
     "Saldo (Total) | $76.669.565"
    ],
-   "htmlHash": "1bc1589b085321"
+   "htmlHash": "04522dab95df49"
   },
   "compras_conceptos.of.figa.total": {
    "text": [
@@ -33658,7 +34092,7 @@
     "Gasto Total (Total) | $305.794.435",
     "Saldo (Total) | $84.447.565"
    ],
-   "htmlHash": "069c8bc0f645e2"
+   "htmlHash": "0223750c7836da"
   },
   "compras_conceptos.of.aporte_educ.total": {
    "text": [
@@ -33786,7 +34220,7 @@
     "Gasto Total (Total) | $294.639.000",
     "Saldo (Total) | $67.245.000"
    ],
-   "htmlHash": "05a48a8b0ab206"
+   "htmlHash": "0fa4f42d552300"
   },
   "compras_conceptos.of.aporte_junji.total": {
    "text": [
@@ -33869,7 +34303,7 @@
     "Gasto Total (Total) | $49.702.000",
     "Saldo (Total) | $5.832.290"
    ],
-   "htmlHash": "0b1e54d5be3a93"
+   "htmlHash": "1f0b045cb7215c"
   },
   "compras_conceptos.modal.of.faep.1121": {
    "text": [
@@ -34164,7 +34598,7 @@
     "input [rbd=1121,fuente=faep,modo=of_bys_item,concepto=Servicios básicos,mes=NOVIEMBRE] = 1232714",
     "input [rbd=1121,fuente=faep,modo=of_bys_item,concepto=Servicios básicos,mes=DICIEMBRE] = 1232714"
    ],
-   "htmlHash": "01494a77a47fc0"
+   "htmlHash": "133ee962676bc6"
   },
   "compras_conceptos.modal.of.faep.AC": {
    "text": [
@@ -34427,7 +34861,7 @@
     "input [rbd=AC,fuente=faep,modo=of_bys_item,concepto=Servicios básicos,mes=NOVIEMBRE] = 4928000",
     "input [rbd=AC,fuente=faep,modo=of_bys_item,concepto=Servicios básicos,mes=DICIEMBRE] = 4928000"
    ],
-   "htmlHash": "0c1f31e69385bc"
+   "htmlHash": "089d135921f037"
   },
   "compras_conceptos.modal.of.faep.5402002": {
    "text": [
@@ -34688,7 +35122,7 @@
     "input [rbd=5402002,fuente=faep,modo=of_bys_item,concepto=Mantención menor,mes=NOVIEMBRE] = 100000",
     "input [rbd=5402002,fuente=faep,modo=of_bys_item,concepto=Mantención menor,mes=DICIEMBRE] = 100000"
    ],
-   "htmlHash": "120faeb69a6260"
+   "htmlHash": "1d3da6f7b4ecf2"
   },
   "compras_conceptos.modal.of.figa.5404001": {
    "text": [
@@ -34928,7 +35362,7 @@
     "input [rbd=5404001,fuente=figa,modo=of_bys_item,concepto=Transporte escolar,mes=NOVIEMBRE] = 30000",
     "input [rbd=5404001,fuente=figa,modo=of_bys_item,concepto=Transporte escolar,mes=DICIEMBRE] = 30000"
    ],
-   "htmlHash": "15c167d3cb8a19"
+   "htmlHash": "12176d06a0321d"
   },
   "compras_conceptos.modal.of.figa.1121": {
    "text": [
@@ -35195,7 +35629,7 @@
     "input [rbd=1121,fuente=figa,modo=of_bys_item,concepto=Mantención menor,mes=NOVIEMBRE] = 1449143",
     "input [rbd=1121,fuente=figa,modo=of_bys_item,concepto=Mantención menor,mes=DICIEMBRE] = 1449143"
    ],
-   "htmlHash": "14e1b27a381bc1"
+   "htmlHash": "1443e2820a90b2"
   },
   "compras_conceptos.modal.of.junji.5403002": {
    "text": [
@@ -35577,7 +36011,7 @@
     "select [field=tipoDocumento] = Tipo de documento…",
     "input [rbd=5403002,fuente=junji,modo=of_bys_item,concepto=Alimentación,mes=ENERO] = 500000"
    ],
-   "htmlHash": "04c1bf1fd849d1"
+   "htmlHash": "0d4b875843e474"
   },
   "compras_conceptos.modal.of.junji.5402002": {
    "text": [
@@ -36044,7 +36478,7 @@
     "input [rbd=5402002,fuente=junji,modo=of_bys_item,concepto=Mantención menor,mes=NOVIEMBRE] = 508143",
     "input [rbd=5402002,fuente=junji,modo=of_bys_item,concepto=Mantención menor,mes=DICIEMBRE] = 508143"
    ],
-   "htmlHash": "12524327c51da8"
+   "htmlHash": "16321fb0c43afd"
   },
   "compras_conceptos.modal.of.aporte_educ.1121": {
    "text": [
@@ -36312,7 +36746,7 @@
     "input [rbd=1121,fuente=aporte_educ,modo=of_bys_item,concepto=Transporte escolar,mes=NOVIEMBRE] = 1019286",
     "input [rbd=1121,fuente=aporte_educ,modo=of_bys_item,concepto=Transporte escolar,mes=DICIEMBRE] = 1019286"
    ],
-   "htmlHash": "187d66024f54a0"
+   "htmlHash": "1dd8752205b8da"
   },
   "compras_conceptos.modal.of.aporte_junji.5402002": {
    "text": [
@@ -36567,7 +37001,7 @@
     "input [rbd=5402002,fuente=aporte_junji,modo=of_bys_item,concepto=Alimentación,mes=NOVIEMBRE] = 124143",
     "input [rbd=5402002,fuente=aporte_junji,modo=of_bys_item,concepto=Alimentación,mes=DICIEMBRE] = 124143"
    ],
-   "htmlHash": "0651bcbfc6c184"
+   "htmlHash": "1680e16e633937"
   },
   "compras_conceptos.modal.of.faep.1121.formulario-edicion": {
    "text": [
@@ -36619,6 +37053,7 @@
     "FIGA",
     "Aporte Educ.",
     "Aporte JUNJI",
+    "Contingencia Infra.",
     "Consolidado",
     "Remuneraciones",
     "Bienes y Servicios",
@@ -36709,7 +37144,7 @@
    "svg": [
     "09ffcf524c42c4"
    ],
-   "htmlHash": "0cb14e5ba56411"
+   "htmlHash": "0a000561184b75"
   },
   "compras_conceptos.ejec.faep.1121": {
    "text": [
@@ -36727,6 +37162,7 @@
     "FIGA",
     "Aporte Educ.",
     "Aporte JUNJI",
+    "Contingencia Infra.",
     "Consolidado",
     "Remuneraciones",
     "Bienes y Servicios",
@@ -36817,7 +37253,7 @@
    "svg": [
     "108ce87552a816"
    ],
-   "htmlHash": "01adbe50b05a81"
+   "htmlHash": "0a69c3b5530116"
   },
   "compras_conceptos.ejec.junji.agregado": {
    "text": [
@@ -36835,6 +37271,7 @@
     "FIGA",
     "Aporte Educ.",
     "Aporte JUNJI",
+    "Contingencia Infra.",
     "Consolidado",
     "Remuneraciones",
     "Bienes y Servicios",
@@ -36925,7 +37362,7 @@
    "svg": [
     "03be9a115f8df2"
    ],
-   "htmlHash": "057531332c949a"
+   "htmlHash": "161b7e864b4961"
   },
   "compras_conceptos.ejec.consolidado.agregado": {
    "text": [
@@ -36943,37 +37380,38 @@
     "FIGA",
     "Aporte Educ.",
     "Aporte JUNJI",
+    "Contingencia Infra.",
     "Consolidado",
     "Remuneraciones",
     "Bienes y Servicios",
     "Honorarios (Subt. 21)",
     "Total (Rem. + Hon. + B&S)",
     "🖨 Exportar PDF",
-    "Consolidado: suma SEP y las 12 fuentes (en SEP el ingreso es real hasta Julio y las remuneraciones hasta el corte de cada RBD). Sin meta: el % se calcula contra el Ingreso anual Total (Real+Proy) de la selección ($10.251.411.735). Corte real/proyectado: \"Real hasta\" de cada entidad — entre Abril y Diciembre (cortes distintos entre entidades).",
+    "Consolidado: suma SEP y las 13 fuentes (en SEP el ingreso es real hasta Julio y las remuneraciones hasta el corte de cada RBD). Sin meta: el % se calcula contra el Ingreso anual Total (Real+Proy) de la selección ($10.256.611.735). Corte real/proyectado: \"Real hasta\" de cada entidad — entre Abril y Diciembre (cortes distintos entre entidades).",
     "% Ejec. Remuneraciones — Real",
     "26,6%",
-    "Solo lo ejecutado ($2.726.878.715) sobre el Ingreso anual Total",
+    "Solo lo ejecutado ($2.727.328.715) sobre el Ingreso anual Total",
     "% Ejec. Honorarios — Real",
     "0,0%",
     "Solo lo ejecutado ($0) sobre el Ingreso anual Total",
     "% Ejec. B&S — Real",
     "5,3%",
-    "Solo lo ejecutado ($541.586.142) sobre el Ingreso anual Total",
+    "Solo lo ejecutado ($543.036.142) sobre el Ingreso anual Total",
     "% Ejec. Total — Real",
     "31,9%",
-    "Rem. + Hon. + B&S ejecutados ($3.268.464.857) sobre el Ingreso anual Total",
+    "Rem. + Hon. + B&S ejecutados ($3.270.364.857) sobre el Ingreso anual Total",
     "% Ejec. Remuneraciones — Real+Proy a diciembre",
     "45,0%",
-    "Acumulado a diciembre incluyendo lo proyectado ($4.616.836.850)",
+    "Acumulado a diciembre incluyendo lo proyectado ($4.617.286.850)",
     "% Ejec. Honorarios — Real+Proy a diciembre",
     "0,0%",
     "Acumulado a diciembre incluyendo lo proyectado ($0)",
     "% Ejec. B&S — Real+Proy a diciembre",
     "8,6%",
-    "Acumulado a diciembre incluyendo lo proyectado ($878.550.727)",
+    "Acumulado a diciembre incluyendo lo proyectado ($880.000.727)",
     "% Ejec. Total — Real+Proy a diciembre",
     "53,6%",
-    "Rem. + Hon. + B&S a diciembre ($5.495.387.577) sobre el Ingreso anual Total",
+    "Rem. + Hon. + B&S a diciembre ($5.497.287.577) sobre el Ingreso anual Total",
     "0%",
     "25%",
     "50%",
@@ -36998,15 +37436,15 @@
     "Nov",
     "Dic",
     "Mes Tipo Ingreso (mes) Gasto Rem. (mes) Δ vs mes ant. % Ejec. Rem. acum. Gasto Hon. (mes) Δ vs mes ant. % Ejec. Hon. acum. Gasto B&S (mes) Δ vs mes ant. % Ejec. B&S acum. % Ejec. Total acum.",
-    "Enero Real $872.094.000 $410.670.000 — 4,0% $0 — 0,0% $65.051.750 — 0,6% 4,6%",
-    "Febrero Real $855.213.000 $406.960.000 ▼ $3.710.000 8,0% $0 sin cambio 0,0% $60.688.500 ▼ $4.363.250 1,2% 9,2%",
-    "Marzo Real $839.704.000 $397.713.000 ▼ $9.247.000 11,9% $0 sin cambio 0,0% $72.596.817 ▲ $11.908.317 1,9% 13,8%",
-    "Abril Real $853.248.000 $403.255.000 ▲ $5.542.000 15,8% $0 sin cambio 0,0% $72.955.750 ▲ $358.933 2,6% 18,4%",
+    "Enero Real $877.294.000 $411.120.000 — 4,0% $0 — 0,0% $65.451.750 — 0,6% 4,6%",
+    "Febrero Real $855.213.000 $406.960.000 ▼ $4.160.000 8,0% $0 sin cambio 0,0% $61.588.500 ▼ $3.863.250 1,2% 9,2%",
+    "Marzo Real $839.704.000 $397.713.000 ▼ $9.247.000 11,9% $0 sin cambio 0,0% $72.646.817 ▲ $11.058.317 1,9% 13,8%",
+    "Abril Real $853.248.000 $403.255.000 ▲ $5.542.000 15,8% $0 sin cambio 0,0% $72.955.750 ▲ $308.933 2,7% 18,4%",
     "Mayo Mixto $856.923.000 $383.674.000 ▼ $19.581.000 19,5% $0 sin cambio 0,0% $73.165.750 ▲ $210.000 3,4% 22,9%",
-    "Junio Mixto $836.331.000 $372.897.000 ▼ $10.777.000 23,2% $0 sin cambio 0,0% $63.510.750 ▼ $9.655.000 4,0% 27,1%",
+    "Junio Mixto $836.331.000 $372.897.000 ▼ $10.777.000 23,2% $0 sin cambio 0,0% $63.510.750 ▼ $9.655.000 4,0% 27,2%",
     "Julio Mixto $865.838.000 $369.980.000 ▼ $2.917.000 26,8% $0 sin cambio 0,0% $74.489.250 ▲ $10.978.500 4,7% 31,5%",
-    "Agosto Mixto $854.012.147 $374.257.570 ▲ $4.277.570 30,4% $0 sin cambio 0,0% $79.126.432 ▲ $4.637.182 5,5% 35,9%",
-    "Septiembre Mixto $854.512.147 $374.357.570 ▲ $100.000 34,1% $0 sin cambio 0,0% $79.381.432 ▲ $255.000 6,3% 40,3%",
+    "Agosto Mixto $854.012.147 $374.257.570 ▲ $4.277.570 30,4% $0 sin cambio 0,0% $79.226.432 ▲ $4.737.182 5,5% 35,9%",
+    "Septiembre Mixto $854.512.147 $374.357.570 ▲ $100.000 34,1% $0 sin cambio 0,0% $79.381.432 ▲ $155.000 6,3% 40,3%",
     "Octubre Mixto $854.512.147 $374.357.570 sin cambio 37,7% $0 sin cambio 0,0% $79.231.432 ▼ $150.000 7,0% 44,8%",
     "Noviembre Mixto $854.512.147 $374.357.570 sin cambio 41,4% $0 sin cambio 0,0% $79.171.432 ▼ $60.000 7,8% 49,2%",
     "Diciembre Mixto $854.512.147 $374.357.570 sin cambio 45,0% $0 sin cambio 0,0% $79.181.432 ▲ $10.000 8,6% 53,6%"
@@ -37030,9 +37468,9 @@
     "% Ejec. Total — Real+Proy a diciembre | 53,6%"
    ],
    "svg": [
-    "1e9743f664c1a2"
+    "0eed218735120d"
    ],
-   "htmlHash": "118b792dc9d5a9"
+   "htmlHash": "1f2986fcc89370"
   },
   "compras_conceptos.rep.vz.fuentes": {
    "text": [
@@ -37049,6 +37487,7 @@
     "🌐 FIGA",
     "🏛️ Aporte Fiscal Educ.",
     "🍼 Aporte Fiscal JUNJI",
+    "🏫 Contingencia Infra.",
     "Entidades (69 de 69 seleccionadas)",
     "Por fuente",
     "Por código / concepto (consolidado)",
@@ -37110,7 +37549,7 @@
     "SALDO PROYECTADO | $38.956.275",
     "SALDO TOTAL (REAL+PROY) | $68.286.135"
    ],
-   "htmlHash": "19968e7c4a3203"
+   "htmlHash": "176e7c1bc39875"
   },
   "compras_conceptos.rep.vz.por-codigo": {
    "text": [
@@ -37127,6 +37566,7 @@
     "🌐 FIGA",
     "🏛️ Aporte Fiscal Educ.",
     "🍼 Aporte Fiscal JUNJI",
+    "🏫 Contingencia Infra.",
     "Entidades (69 de 69 seleccionadas)",
     "Por fuente",
     "Por código / concepto (consolidado)",
@@ -37178,7 +37618,7 @@
     "SALDO PROYECTADO | $38.956.275",
     "SALDO TOTAL (REAL+PROY) | $68.286.135"
    ],
-   "htmlHash": "1366a0214c5132"
+   "htmlHash": "0fdfdcc37b401c"
   },
   "compras_conceptos.rep.pers": {
    "text": [
@@ -37213,33 +37653,33 @@
   "honorarios_fuentes.dashboard.total": {
    "text": [
     "Panel principal — resumen por fuente de financiamiento",
-    "Cifras en vista Total (Real+Proy). SEP: acumulado hasta Diciembre (selector de la pestaña SEP). Fuentes: \"Real hasta\" propio de cada entidad (por defecto Julio). Saldo consolidado: $4.720.259.443.",
+    "Cifras en vista Total (Real+Proy). SEP: acumulado hasta Diciembre (selector de la pestaña SEP). Fuentes: \"Real hasta\" propio de cada entidad (por defecto Julio). Saldo consolidado: $4.723.329.443.",
     "📅 Mes de cierre: sin definir (los ingresos de SEP usan Julio)",
     "Total (Real+Proy)",
     "Real",
     "Proyectado",
     "🖨 Exportar PDF",
     "INGRESO",
-    "$10.219.210.305",
-    "SEP + 12 fuentes · Total (Real+Proy)",
+    "$10.224.410.305",
+    "SEP + 13 fuentes · Total (Real+Proy)",
     "GASTO REMUNERACIONES",
-    "$4.594.446.850",
+    "$4.594.896.850",
     "Total (Real+Proy)",
     "GASTO HONORARIOS (SUBT. 21)",
-    "$35.255.000",
-    "SEP + 12 fuentes · Total (Real+Proy)",
+    "$35.485.000",
+    "SEP + 13 fuentes · Total (Real+Proy)",
     "GASTO BIENES Y SERVICIOS",
-    "$869.249.012",
+    "$870.699.012",
     "Total (Real+Proy)",
     "GASTO TOTAL",
-    "$5.498.950.862",
+    "$5.501.080.862",
     "Total (Real+Proy)",
     "SALDO CONSOLIDADO",
-    "$4.720.259.443",
+    "$4.723.329.443",
     "▲ Superávit",
     "ENTIDADES EN DÉFICIT",
-    "24",
-    "suma de SEP y las fuentes · de 703 (saldo Total)",
+    "26",
+    "suma de SEP y las fuentes · de 759 (saldo Total)",
     "Por fuente de financiamiento — haz clic en una tarjeta para ir a su pestaña",
     "🎓",
     "SEP",
@@ -37397,6 +37837,18 @@
     "Ejecución (Gasto / Ingreso)",
     "90,2%",
     "0 de 13 entidades en déficit",
+    "🏫",
+    "Contingencia Infra.",
+    "▲ Superávit",
+    "SALDO TOTAL (REAL+PROY)",
+    "$3.070.000",
+    "Ingreso",
+    "5,20 M",
+    "Gasto",
+    "2,13 M",
+    "Ejecución (Gasto / Ingreso)",
+    "41,0%",
+    "2 de 56 entidades en déficit",
     "💼 Fondos Fijos — control operativo",
     "Abrir control",
     "No participa en el ingreso, gasto, saldo ni déficit consolidados. Gasto aceptado: $200.000 · Pendiente General: $0 · Pendiente SIGFE: $200.000.",
@@ -37443,6 +37895,9 @@
     "🍼 Aporte Fiscal JUNJI",
     "55,5 M",
     "50,1 M",
+    "🏫 Contingencia Infra.",
+    "5,20 M",
+    "2,13 M",
     "Composición del gasto",
     "Remuneraciones",
     "Honorarios (Subt. 21)",
@@ -37482,6 +37937,9 @@
     "🍼 Aporte Fiscal JUNJI",
     "82%",
     "17%",
+    "🏫 Contingencia Infra.",
+    "21%",
+    "68%",
     "Ver datos en tabla",
     "Fuente Ingreso Remuneraciones Honorarios (Subt. 21) Bienes y Servicios Gasto Total Saldo Gasto/Ingreso",
     "SEP $5.060.664.595 $2.731.906.570 $17.840.000 $186.005.567 $2.935.752.137 $2.124.912.458 58,0%",
@@ -37497,6 +37955,7 @@
     "FIGA $390.242.000 $156.453.145 $465.000 $149.341.290 $306.259.435 $83.982.565 78,5%",
     "Aporte Fiscal Educ. $361.884.000 $150.063.430 $515.000 $144.575.570 $295.154.000 $66.730.000 81,6%",
     "Aporte Fiscal JUNJI $55.534.290 $41.267.995 $375.000 $8.434.005 $50.077.000 $5.457.290 90,2%",
+    "Contingencia Infra. $5.200.000 $450.000 $230.000 $1.450.000 $2.130.000 $3.070.000 41,0%",
     "Evolución mensual consolidada",
     "Ingreso",
     "Gasto",
@@ -37520,21 +37979,21 @@
     "Dic",
     "Ver datos en tabla",
     "Mes Ingreso Gasto Saldo del mes",
-    "Enero $881.439.000 $481.054.750 $400.384.250",
-    "Febrero $851.453.000 $467.002.500 $384.450.500",
-    "Marzo $835.846.000 $470.085.817 $365.760.183",
+    "Enero $886.639.000 $481.904.750 $404.734.250",
+    "Febrero $851.453.000 $467.902.500 $383.550.500",
+    "Marzo $835.846.000 $470.285.817 $365.560.183",
     "Abril $849.729.000 $474.216.750 $375.512.250",
     "Mayo $853.075.000 $455.407.750 $397.667.250",
     "Junio $832.416.000 $444.135.750 $388.280.250",
     "Julio $862.063.000 $443.388.250 $418.674.750",
-    "Agosto $850.237.861 $452.324.859 $397.913.002",
-    "Septiembre $850.737.861 $452.674.859 $398.063.002",
-    "Octubre $850.737.861 $452.709.859 $398.028.002",
-    "Noviembre $850.737.861 $452.569.859 $398.168.002",
-    "Diciembre $850.737.861 $453.379.859 $397.358.002",
-    "Total $10.219.210.305 $5.498.950.862 $4.720.259.443",
+    "Agosto $850.237.861 $452.424.859 $397.813.002",
+    "Septiembre $850.737.861 $452.694.859 $398.043.002",
+    "Octubre $850.737.861 $452.729.859 $398.008.002",
+    "Noviembre $850.737.861 $452.589.859 $398.148.002",
+    "Diciembre $850.737.861 $453.399.859 $397.338.002",
+    "Total $10.224.410.305 $5.501.080.862 $4.723.329.443",
     "Atención — entidades con peor saldo",
-    "Las 8 entidades en Déficit con el saldo más negativo entre SEP y todas las fuentes (Total (Real+Proy)) — 24 en total. Déficit = saldo negativo (en JUNJI, también si el saldo de Operación para B&S es negativo). Clic para abrir su detalle.",
+    "Las 8 entidades en Déficit con el saldo más negativo entre SEP y todas las fuentes (Total (Real+Proy)) — 26 en total. Déficit = saldo negativo (en JUNJI, también si el saldo de Operación para B&S es negativo). Clic para abrir su detalle.",
     "JUNJI · GESPARVU 5404002",
     "MUNDO DE PEQUES",
     "Saldo Operación para B&S negativo",
@@ -37571,13 +38030,13 @@
     "activo [dashVista=total] = Total (Real+Proy)"
    ],
    "kpi": [
-    "INGRESO | $10.219.210.305",
-    "GASTO REMUNERACIONES | $4.594.446.850",
-    "GASTO HONORARIOS (SUBT. 21) | $35.255.000",
-    "GASTO BIENES Y SERVICIOS | $869.249.012",
-    "GASTO TOTAL | $5.498.950.862",
-    "SALDO CONSOLIDADO | $4.720.259.443",
-    "ENTIDADES EN DÉFICIT | 24",
+    "INGRESO | $10.224.410.305",
+    "GASTO REMUNERACIONES | $4.594.896.850",
+    "GASTO HONORARIOS (SUBT. 21) | $35.485.000",
+    "GASTO BIENES Y SERVICIOS | $870.699.012",
+    "GASTO TOTAL | $5.501.080.862",
+    "SALDO CONSOLIDADO | $4.723.329.443",
+    "ENTIDADES EN DÉFICIT | 26",
     "card sep: ing=5060664595 rem=2731906570 hon=17840000 bys=186005567 gas=2935752137 saldo=2124912458",
     "card general: ing=565001715 rem=201850285 hon=3430000 bys=17257000 gas=222537285 saldo=342464430",
     "card pie: ing=582529715 rem=204471425 hon=1405000 bys=18710000 gas=224586425 saldo=357943290",
@@ -37590,43 +38049,44 @@
     "card asignacion_familiar: ing=1000000 rem=650000 hon=540000 bys=0 gas=1190000 saldo=-190000",
     "card figa: ing=390242000 rem=156453145 hon=465000 bys=149341290 gas=306259435 saldo=83982565",
     "card aporte_educ: ing=361884000 rem=150063430 hon=515000 bys=144575570 gas=295154000 saldo=66730000",
-    "card aporte_junji: ing=55534290 rem=41267995 hon=375000 bys=8434005 gas=50077000 saldo=5457290"
+    "card aporte_junji: ing=55534290 rem=41267995 hon=375000 bys=8434005 gas=50077000 saldo=5457290",
+    "card contingencia_infra: ing=5200000 rem=450000 hon=230000 bys=1450000 gas=2130000 saldo=3070000"
    ],
    "svg": [
-    "0b9f13dda20d99"
+    "181a987b39ec05"
    ],
-   "htmlHash": "01ae1a963b7c47"
+   "htmlHash": "11a25b21925c8f"
   },
   "honorarios_fuentes.dashboard.real": {
    "text": [
     "Panel principal — resumen por fuente de financiamiento",
-    "Cifras en vista Real (ejecutado). SEP: acumulado hasta Diciembre (selector de la pestaña SEP). Fuentes: \"Real hasta\" propio de cada entidad (por defecto Julio). Saldo consolidado: $3.019.665.288.",
+    "Cifras en vista Real (ejecutado). SEP: acumulado hasta Diciembre (selector de la pestaña SEP). Fuentes: \"Real hasta\" propio de cada entidad (por defecto Julio). Saldo consolidado: $3.022.815.288.",
     "📅 Mes de cierre: sin definir (los ingresos de SEP usan Julio)",
     "Total (Real+Proy)",
     "Real",
     "Proyectado",
     "🖨 Exportar PDF",
     "INGRESO",
-    "$6.294.789.145",
-    "SEP + 12 fuentes · Real (ejecutado)",
+    "$6.299.989.145",
+    "SEP + 13 fuentes · Real (ejecutado)",
     "GASTO REMUNERACIONES",
-    "$2.714.463.715",
+    "$2.714.913.715",
     "Real (ejecutado)",
     "GASTO HONORARIOS (SUBT. 21)",
-    "$23.880.000",
-    "SEP + 12 fuentes · Real (ejecutado)",
+    "$24.030.000",
+    "SEP + 13 fuentes · Real (ejecutado)",
     "GASTO BIENES Y SERVICIOS",
-    "$536.780.142",
+    "$538.230.142",
     "Real (ejecutado)",
     "GASTO TOTAL",
-    "$3.275.123.857",
+    "$3.277.173.857",
     "Real (ejecutado)",
     "SALDO CONSOLIDADO",
-    "$3.019.665.288",
+    "$3.022.815.288",
     "▲ Superávit",
     "ENTIDADES EN DÉFICIT",
-    "24",
-    "suma de SEP y las fuentes · de 703 (saldo Total)",
+    "26",
+    "suma de SEP y las fuentes · de 759 (saldo Total)",
     "Por fuente de financiamiento — haz clic en una tarjeta para ir a su pestaña",
     "🎓",
     "SEP",
@@ -37784,6 +38244,18 @@
     "Ejecución (Gasto / Ingreso)",
     "90,4%",
     "0 de 13 entidades en déficit",
+    "🏫",
+    "Contingencia Infra.",
+    "▲ Superávit",
+    "SALDO REAL (EJECUTADO)",
+    "$3.150.000",
+    "Ingreso",
+    "5,20 M",
+    "Gasto",
+    "2,05 M",
+    "Ejecución (Gasto / Ingreso)",
+    "39,4%",
+    "2 de 56 entidades en déficit",
     "💼 Fondos Fijos — control operativo",
     "Abrir control",
     "No participa en el ingreso, gasto, saldo ni déficit consolidados. Gasto aceptado: $200.000 · Pendiente General: $0 · Pendiente SIGFE: $200.000.",
@@ -37830,6 +38302,9 @@
     "🍼 Aporte Fiscal JUNJI",
     "32,4 M",
     "29,3 M",
+    "🏫 Contingencia Infra.",
+    "5,20 M",
+    "2,05 M",
     "Composición del gasto",
     "Remuneraciones",
     "Honorarios (Subt. 21)",
@@ -37869,6 +38344,9 @@
     "🍼 Aporte Fiscal JUNJI",
     "82%",
     "17%",
+    "🏫 Contingencia Infra.",
+    "22%",
+    "71%",
     "Ver datos en tabla",
     "Fuente Ingreso Remuneraciones Honorarios (Subt. 21) Bienes y Servicios Gasto Total Saldo Gasto/Ingreso",
     "SEP $2.941.061.000 $1.561.757.145 $13.390.000 $93.790.567 $1.668.937.712 $1.272.123.288 56,7%",
@@ -37884,6 +38362,7 @@
     "FIGA $387.792.000 $155.873.145 $225.000 $149.251.290 $305.349.435 $82.442.565 78,7%",
     "Aporte Fiscal Educ. $179.801.000 $75.862.000 $395.000 $71.993.000 $148.250.000 $31.551.000 82,5%",
     "Aporte Fiscal JUNJI $32.395.000 $24.073.000 $150.000 $5.049.000 $29.272.000 $3.123.000 90,4%",
+    "Contingencia Infra. $5.200.000 $450.000 $150.000 $1.450.000 $2.050.000 $3.150.000 39,4%",
     "Evolución mensual consolidada",
     "Ingreso",
     "Gasto",
@@ -37907,21 +38386,21 @@
     "Dic",
     "Ver datos en tabla",
     "Mes Ingreso Gasto Saldo del mes",
-    "Enero $881.439.000 $480.904.750 $400.534.250",
-    "Febrero $851.453.000 $467.002.500 $384.450.500",
-    "Marzo $835.846.000 $469.935.817 $365.910.183",
+    "Enero $886.639.000 $481.754.750 $404.884.250",
+    "Febrero $851.453.000 $467.902.500 $383.550.500",
+    "Marzo $835.846.000 $470.135.817 $365.710.183",
     "Abril $849.729.000 $473.851.750 $375.877.250",
     "Mayo $853.075.000 $455.012.750 $398.062.250",
     "Junio $784.680.000 $344.438.750 $440.241.250",
     "Julio $766.110.000 $273.458.250 $492.651.750",
-    "Agosto $94.581.429 $62.209.858 $32.371.571",
+    "Agosto $94.581.429 $62.309.858 $32.271.571",
     "Septiembre $94.581.429 $62.109.858 $32.471.571",
     "Octubre $94.431.429 $61.889.858 $32.541.571",
     "Noviembre $94.431.429 $61.749.858 $32.681.571",
     "Diciembre $94.431.429 $62.559.858 $31.871.571",
-    "Total $6.294.789.145 $3.275.123.857 $3.019.665.288",
+    "Total $6.299.989.145 $3.277.173.857 $3.022.815.288",
     "Atención — entidades con peor saldo",
-    "Las 8 entidades en Déficit con el saldo más negativo entre SEP y todas las fuentes (Real (ejecutado)) — 26 en total. Déficit = saldo negativo (en JUNJI, también si el saldo de Operación para B&S es negativo). Clic para abrir su detalle.",
+    "Las 8 entidades en Déficit con el saldo más negativo entre SEP y todas las fuentes (Real (ejecutado)) — 28 en total. Déficit = saldo negativo (en JUNJI, también si el saldo de Operación para B&S es negativo). Clic para abrir su detalle.",
     "JUNJI · GESPARVU 5401006",
     "EL CARMEN CUNCUNITA",
     "▼ -$17.470.285",
@@ -37951,13 +38430,13 @@
     "activo [dashVista=real] = Real"
    ],
    "kpi": [
-    "INGRESO | $6.294.789.145",
-    "GASTO REMUNERACIONES | $2.714.463.715",
-    "GASTO HONORARIOS (SUBT. 21) | $23.880.000",
-    "GASTO BIENES Y SERVICIOS | $536.780.142",
-    "GASTO TOTAL | $3.275.123.857",
-    "SALDO CONSOLIDADO | $3.019.665.288",
-    "ENTIDADES EN DÉFICIT | 24",
+    "INGRESO | $6.299.989.145",
+    "GASTO REMUNERACIONES | $2.714.913.715",
+    "GASTO HONORARIOS (SUBT. 21) | $24.030.000",
+    "GASTO BIENES Y SERVICIOS | $538.230.142",
+    "GASTO TOTAL | $3.277.173.857",
+    "SALDO CONSOLIDADO | $3.022.815.288",
+    "ENTIDADES EN DÉFICIT | 26",
     "card sep: ing=2941061000 rem=1561757145 hon=13390000 bys=93790567 gas=1668937712 saldo=1272123288",
     "card general: ing=329876000 rem=117746000 hon=1640000 bys=5672000 gas=125058000 saldo=204818000",
     "card pie: ing=237673000 rem=85478000 hon=870000 bys=6185000 gas=92533000 saldo=145140000",
@@ -37970,17 +38449,18 @@
     "card asignacion_familiar: ing=1000000 rem=650000 hon=330000 bys=0 gas=980000 saldo=20000",
     "card figa: ing=387792000 rem=155873145 hon=225000 bys=149251290 gas=305349435 saldo=82442565",
     "card aporte_educ: ing=179801000 rem=75862000 hon=395000 bys=71993000 gas=148250000 saldo=31551000",
-    "card aporte_junji: ing=32395000 rem=24073000 hon=150000 bys=5049000 gas=29272000 saldo=3123000"
+    "card aporte_junji: ing=32395000 rem=24073000 hon=150000 bys=5049000 gas=29272000 saldo=3123000",
+    "card contingencia_infra: ing=5200000 rem=450000 hon=150000 bys=1450000 gas=2050000 saldo=3150000"
    ],
    "svg": [
-    "1d5c2ae75b93e4"
+    "1b6ef4d70aad6c"
    ],
-   "htmlHash": "0a3d6205e7df46"
+   "htmlHash": "1baa940c1f0db0"
   },
   "honorarios_fuentes.dashboard.proy": {
    "text": [
     "Panel principal — resumen por fuente de financiamiento",
-    "Cifras en vista Proyectado. SEP: acumulado hasta Diciembre (selector de la pestaña SEP). Fuentes: \"Real hasta\" propio de cada entidad (por defecto Julio). Saldo consolidado: $1.700.594.155.",
+    "Cifras en vista Proyectado. SEP: acumulado hasta Diciembre (selector de la pestaña SEP). Fuentes: \"Real hasta\" propio de cada entidad (por defecto Julio). Saldo consolidado: $1.700.514.155.",
     "📅 Mes de cierre: sin definir (los ingresos de SEP usan Julio)",
     "Total (Real+Proy)",
     "Real",
@@ -37988,25 +38468,25 @@
     "🖨 Exportar PDF",
     "INGRESO",
     "$3.924.421.160",
-    "SEP + 12 fuentes · Proyectado",
+    "SEP + 13 fuentes · Proyectado",
     "GASTO REMUNERACIONES",
     "$1.879.983.135",
     "Proyectado",
     "GASTO HONORARIOS (SUBT. 21)",
-    "$11.375.000",
-    "SEP + 12 fuentes · Proyectado",
+    "$11.455.000",
+    "SEP + 13 fuentes · Proyectado",
     "GASTO BIENES Y SERVICIOS",
     "$332.468.870",
     "Proyectado",
     "GASTO TOTAL",
-    "$2.223.827.005",
+    "$2.223.907.005",
     "Proyectado",
     "SALDO CONSOLIDADO",
-    "$1.700.594.155",
+    "$1.700.514.155",
     "▲ Superávit",
     "ENTIDADES EN DÉFICIT",
-    "24",
-    "suma de SEP y las fuentes · de 703 (saldo Total)",
+    "26",
+    "suma de SEP y las fuentes · de 759 (saldo Total)",
     "Por fuente de financiamiento — haz clic en una tarjeta para ir a su pestaña",
     "🎓",
     "SEP",
@@ -38160,6 +38640,17 @@
     "Ejecución (Gasto / Ingreso)",
     "89,9%",
     "0 de 13 entidades en déficit",
+    "🏫",
+    "Contingencia Infra.",
+    "▼ Déficit",
+    "SALDO PROYECTADO",
+    "-$80.000",
+    "Ingreso",
+    "0 M",
+    "Gasto",
+    "0,08 M",
+    "Hay gasto pero no hay ingreso cargado",
+    "2 de 56 entidades en déficit",
     "💼 Fondos Fijos — control operativo",
     "Abrir control",
     "No participa en el ingreso, gasto, saldo ni déficit consolidados. Gasto aceptado: $200.000 · Pendiente General: $0 · Pendiente SIGFE: $200.000.",
@@ -38206,6 +38697,9 @@
     "🍼 Aporte Fiscal JUNJI",
     "23,1 M",
     "20,8 M",
+    "🏫 Contingencia Infra.",
+    "0 M",
+    "0,08 M",
     "Composición del gasto",
     "Remuneraciones",
     "Honorarios (Subt. 21)",
@@ -38242,6 +38736,8 @@
     "🍼 Aporte Fiscal JUNJI",
     "83%",
     "16%",
+    "🏫 Contingencia Infra.",
+    "100%",
     "Ver datos en tabla",
     "Fuente Ingreso Remuneraciones Honorarios (Subt. 21) Bienes y Servicios Gasto Total Saldo Gasto/Ingreso",
     "SEP $2.119.603.595 $1.170.149.425 $4.450.000 $92.215.000 $1.266.814.425 $852.789.170 59,8%",
@@ -38257,6 +38753,7 @@
     "FIGA $2.450.000 $580.000 $240.000 $90.000 $910.000 $1.540.000 37,1%",
     "Aporte Fiscal Educ. $182.083.000 $74.201.430 $120.000 $72.582.570 $146.904.000 $35.179.000 80,7%",
     "Aporte Fiscal JUNJI $23.139.290 $17.194.995 $225.000 $3.385.005 $20.805.000 $2.334.290 89,9%",
+    "Contingencia Infra. $0 $0 $80.000 $0 $80.000 -$80.000 —",
     "Evolución mensual consolidada",
     "Ingreso",
     "Gasto",
@@ -38288,13 +38785,13 @@
     "Junio $47.736.000 $99.697.000 -$51.961.000",
     "Julio $95.953.000 $169.930.000 -$73.977.000",
     "Agosto $755.656.432 $390.115.001 $365.541.431",
-    "Septiembre $756.156.432 $390.565.001 $365.591.431",
-    "Octubre $756.306.432 $390.820.001 $365.486.431",
-    "Noviembre $756.306.432 $390.820.001 $365.486.431",
-    "Diciembre $756.306.432 $390.820.001 $365.486.431",
-    "Total $3.924.421.160 $2.223.827.005 $1.700.594.155",
+    "Septiembre $756.156.432 $390.585.001 $365.571.431",
+    "Octubre $756.306.432 $390.840.001 $365.466.431",
+    "Noviembre $756.306.432 $390.840.001 $365.466.431",
+    "Diciembre $756.306.432 $390.840.001 $365.466.431",
+    "Total $3.924.421.160 $2.223.907.005 $1.700.514.155",
     "Atención — entidades con peor saldo",
-    "Las 8 entidades en Déficit con el saldo más negativo entre SEP y todas las fuentes (Proyectado) — 21 en total. Déficit = saldo negativo (en JUNJI, también si el saldo de Operación para B&S es negativo). Clic para abrir su detalle.",
+    "Las 8 entidades en Déficit con el saldo más negativo entre SEP y todas las fuentes (Proyectado) — 22 en total. Déficit = saldo negativo (en JUNJI, también si el saldo de Operación para B&S es negativo). Clic para abrir su detalle.",
     "SEP · RBD 1134",
     "CARMEN SANCHEZ ARAYA",
     "▼ -$16.921.430",
@@ -38326,11 +38823,11 @@
    "kpi": [
     "INGRESO | $3.924.421.160",
     "GASTO REMUNERACIONES | $1.879.983.135",
-    "GASTO HONORARIOS (SUBT. 21) | $11.375.000",
+    "GASTO HONORARIOS (SUBT. 21) | $11.455.000",
     "GASTO BIENES Y SERVICIOS | $332.468.870",
-    "GASTO TOTAL | $2.223.827.005",
-    "SALDO CONSOLIDADO | $1.700.594.155",
-    "ENTIDADES EN DÉFICIT | 24",
+    "GASTO TOTAL | $2.223.907.005",
+    "SALDO CONSOLIDADO | $1.700.514.155",
+    "ENTIDADES EN DÉFICIT | 26",
     "card sep: ing=2119603595 rem=1170149425 hon=4450000 bys=92215000 gas=1266814425 saldo=852789170",
     "card general: ing=235125715 rem=84104285 hon=1790000 bys=11585000 gas=97479285 saldo=137646430",
     "card pie: ing=344856715 rem=118993425 hon=535000 bys=12525000 gas=132053425 saldo=212803290",
@@ -38343,12 +38840,13 @@
     "card asignacion_familiar: ing=0 rem=0 hon=210000 bys=0 gas=210000 saldo=-210000",
     "card figa: ing=2450000 rem=580000 hon=240000 bys=90000 gas=910000 saldo=1540000",
     "card aporte_educ: ing=182083000 rem=74201430 hon=120000 bys=72582570 gas=146904000 saldo=35179000",
-    "card aporte_junji: ing=23139290 rem=17194995 hon=225000 bys=3385005 gas=20805000 saldo=2334290"
+    "card aporte_junji: ing=23139290 rem=17194995 hon=225000 bys=3385005 gas=20805000 saldo=2334290",
+    "card contingencia_infra: ing=0 rem=0 hon=80000 bys=0 gas=80000 saldo=-80000"
    ],
    "svg": [
     "092bd0c6dcd2ea"
    ],
-   "htmlHash": "1b155f0d2d007f"
+   "htmlHash": "14d3660da6e909"
   },
   "honorarios_fuentes.of.general.total": {
    "text": [
@@ -38473,7 +38971,7 @@
     "Gasto Total (Total) | $222.537.285",
     "Saldo (Total) | $342.464.430"
    ],
-   "htmlHash": "07031ef8e2b40d"
+   "htmlHash": "0c6ae8e36b9848"
   },
   "honorarios_fuentes.of.general.real": {
    "text": [
@@ -38598,7 +39096,7 @@
     "Gasto Total (Total) | $222.537.285",
     "Saldo (Total) | $342.464.430"
    ],
-   "htmlHash": "1a440023e5b504"
+   "htmlHash": "1dce5414709622"
   },
   "honorarios_fuentes.of.general.proy": {
    "text": [
@@ -38723,7 +39221,7 @@
     "Gasto Total (Total) | $222.537.285",
     "Saldo (Total) | $342.464.430"
    ],
-   "htmlHash": "0eb150ab47a0ff"
+   "htmlHash": "0cfb294f737828"
   },
   "honorarios_fuentes.of.pie.total": {
    "text": [
@@ -38848,7 +39346,7 @@
     "Gasto Total (Total) | $224.586.425",
     "Saldo (Total) | $357.943.290"
    ],
-   "htmlHash": "1086078dbb862b"
+   "htmlHash": "072fa66d6dedc4"
   },
   "honorarios_fuentes.of.mantenimiento.total": {
    "text": [
@@ -38973,7 +39471,7 @@
     "Gasto Total (Total) | $24.006.000",
     "Saldo (Total) | $612.170.575"
    ],
-   "htmlHash": "1b847564fc4868"
+   "htmlHash": "02a6488dc47e28"
   },
   "honorarios_fuentes.of.prorretencion.total": {
    "text": [
@@ -39098,7 +39596,7 @@
     "Gasto Total (Total) | $702.066.720",
     "Saldo (Total) | $1.068.442.415"
    ],
-   "htmlHash": "08836d13e98838"
+   "htmlHash": "0b573971ce6c80"
   },
   "honorarios_fuentes.of.junji.total": {
    "text": [
@@ -39203,7 +39701,7 @@
     "Gasto Total (Total) | $430.239.715",
     "Saldo (Total) | -$17.943.145"
    ],
-   "htmlHash": "0a92f69378002a"
+   "htmlHash": "03a7c8469fbbd0"
   },
   "honorarios_fuentes.of.junji.real": {
    "text": [
@@ -39308,7 +39806,7 @@
     "Gasto Total (Total) | $430.239.715",
     "Saldo (Total) | -$17.943.145"
    ],
-   "htmlHash": "119063cc535faa"
+   "htmlHash": "176a3a8ea523d6"
   },
   "honorarios_fuentes.of.junji.proy": {
    "text": [
@@ -39409,7 +39907,7 @@
     "Gasto Total (Total) | $430.239.715",
     "Saldo (Total) | -$17.943.145"
    ],
-   "htmlHash": "0e0d94ed3506ac"
+   "htmlHash": "198986e125b6a2"
   },
   "honorarios_fuentes.of.faep.total": {
    "text": [
@@ -39552,7 +40050,7 @@
     "Gasto Total (Total) | $305.522.145",
     "Saldo (Total) | $74.759.565"
    ],
-   "htmlHash": "1221698436ad45"
+   "htmlHash": "183871101eaf9f"
   },
   "honorarios_fuentes.of.figa.total": {
    "text": [
@@ -39693,7 +40191,7 @@
     "Gasto Total (Total) | $306.259.435",
     "Saldo (Total) | $83.982.565"
    ],
-   "htmlHash": "130a1e567d619b"
+   "htmlHash": "0e8e67e179e529"
   },
   "honorarios_fuentes.of.aporte_educ.total": {
    "text": [
@@ -39821,7 +40319,7 @@
     "Gasto Total (Total) | $295.154.000",
     "Saldo (Total) | $66.730.000"
    ],
-   "htmlHash": "03c3534aff45d9"
+   "htmlHash": "0f09f88c0ef3a2"
   },
   "honorarios_fuentes.of.aporte_junji.total": {
    "text": [
@@ -39904,7 +40402,7 @@
     "Gasto Total (Total) | $50.077.000",
     "Saldo (Total) | $5.457.290"
    ],
-   "htmlHash": "1c19f6bdcfc29b"
+   "htmlHash": "08128d67000dd5"
   },
   "honorarios_fuentes.modal.of.general.1121": {
    "text": [
@@ -40211,7 +40709,7 @@
     "input [rbd=1121,fuente=general,modo=of_bys_proy_item,concepto=Alimentación,mes=NOVIEMBRE] = 317000",
     "input [rbd=1121,fuente=general,modo=of_bys_proy_item,concepto=Alimentación,mes=DICIEMBRE] = 317000"
    ],
-   "htmlHash": "097834b2d5bb60"
+   "htmlHash": "0c7afa1f789af3"
   },
   "honorarios_fuentes.modal.of.general.AC": {
    "text": [
@@ -40484,7 +40982,7 @@
     "input [rbd=AC,fuente=general,modo=of_bys_proy_item,concepto=Alimentación,mes=NOVIEMBRE] = 2000000",
     "input [rbd=AC,fuente=general,modo=of_bys_proy_item,concepto=Alimentación,mes=DICIEMBRE] = 2000000"
    ],
-   "htmlHash": "190fa9f950fdc8"
+   "htmlHash": "14fddc8b74c2d9"
   },
   "honorarios_fuentes.modal.of.general.1122": {
    "text": [
@@ -40711,7 +41209,7 @@
     "select [field=codigo] opciones(78) = 410502,410503,410601,410602,410603,410604,410605,410606,410607,410608,410609,410801,410802,410803,410804,410806,410901,410902,410903,410904,410905,410906,410907,410908,410909,410910,410911,410912,410913,410914,410916,410917,410918,411001,411002,411003,411004,411005,411006,411007,411008,411101,411102,411103,411201,411401,411403,411404,411501,411502,411503,411504,411601,411602,411603,411604,411605,411606,411607,411608,411609,411610,411701,411702,411703,411704,410701,410702,410703,410704,410705,410706,410707,411801,411802,411803,411804",
     "select [field=tipoDocumento] = Tipo de documento…"
    ],
-   "htmlHash": "174be81f0c7240"
+   "htmlHash": "1cd13000175724"
   },
   "honorarios_fuentes.modal.of.general.1123": {
    "text": [
@@ -40929,7 +41427,7 @@
     "select [field=codigo] opciones(78) = 410502,410503,410601,410602,410603,410604,410605,410606,410607,410608,410609,410801,410802,410803,410804,410806,410901,410902,410903,410904,410905,410906,410907,410908,410909,410910,410911,410912,410913,410914,410916,410917,410918,411001,411002,411003,411004,411005,411006,411007,411008,411101,411102,411103,411201,411401,411403,411404,411501,411502,411503,411504,411601,411602,411603,411604,411605,411606,411607,411608,411609,411610,411701,411702,411703,411704,410701,410702,410703,410704,410705,410706,410707,411801,411802,411803,411804",
     "select [field=tipoDocumento] = Tipo de documento…"
    ],
-   "htmlHash": "186775e29122c3"
+   "htmlHash": "0fdff0ea22191e"
   },
   "honorarios_fuentes.modal.of.pie.1121": {
    "text": [
@@ -41199,7 +41697,7 @@
     "input [rbd=1121,fuente=pie,modo=of_bys_proy_item,concepto=Material didáctico,mes=NOVIEMBRE] = 505000",
     "input [rbd=1121,fuente=pie,modo=of_bys_proy_item,concepto=Material didáctico,mes=DICIEMBRE] = 505000"
    ],
-   "htmlHash": "1c88e7cdcfa689"
+   "htmlHash": "0f9422fde29de5"
   },
   "honorarios_fuentes.modal.of.mantenimiento.1121": {
    "text": [
@@ -41437,7 +41935,7 @@
     "input [rbd=1121,fuente=mantenimiento,modo=of_bys_proy_item,concepto=Servicios básicos,mes=NOVIEMBRE] = 522000",
     "input [rbd=1121,fuente=mantenimiento,modo=of_bys_proy_item,concepto=Servicios básicos,mes=DICIEMBRE] = 522000"
    ],
-   "htmlHash": "15f735e56ee535"
+   "htmlHash": "154488a17064b5"
   },
   "honorarios_fuentes.modal.of.prorretencion.1121": {
    "text": [
@@ -41666,7 +42164,7 @@
     "input [rbd=1121,fuente=prorretencion,modo=of_bys_proy_item,concepto=Mantención menor,mes=NOVIEMBRE] = 172000",
     "input [rbd=1121,fuente=prorretencion,modo=of_bys_proy_item,concepto=Mantención menor,mes=DICIEMBRE] = 172000"
    ],
-   "htmlHash": "0d3d99ed9f59cd"
+   "htmlHash": "06a9d54a2b056d"
   },
   "honorarios_fuentes.modal.of.junji.5402002": {
    "text": [
@@ -42194,7 +42692,7 @@
     "input [rbd=5402002,fuente=junji,modo=of_bys_item,concepto=Mantención menor,mes=NOVIEMBRE] = 508143",
     "input [rbd=5402002,fuente=junji,modo=of_bys_item,concepto=Mantención menor,mes=DICIEMBRE] = 508143"
    ],
-   "htmlHash": "1d0af6a5899949"
+   "htmlHash": "197eec8e765178"
   },
   "honorarios_fuentes.modal.of.junji.5401003": {
    "text": [
@@ -42573,7 +43071,7 @@
     "select [field=tipoDocumento] = Tipo de documento…",
     "input [rbd=5401003,fuente=junji,modo=of_bys_item,concepto=Alimentación,mes=ENERO] = 300000"
    ],
-   "htmlHash": "059c5f7ae67a35"
+   "htmlHash": "0acc36e712f456"
   },
   "honorarios_fuentes.modal.of.junji.5401005": {
    "text": [
@@ -42953,7 +43451,7 @@
     "select [field=tipoDocumento] = Tipo de documento…",
     "input [rbd=5401005,fuente=junji,modo=of_bys_item,concepto=Alimentación,mes=ENERO] = 400000"
    ],
-   "htmlHash": "02d2c0ddde56b6"
+   "htmlHash": "064e3866cf0bf9"
   },
   "honorarios_fuentes.modal.of.junji.5401002": {
    "text": [
@@ -43333,7 +43831,7 @@
     "select [field=tipoDocumento] = Tipo de documento…",
     "input [rbd=5401002,fuente=junji,modo=of_bys_item,concepto=Alimentación,mes=ENERO] = 1500000"
    ],
-   "htmlHash": "1204e05b48c14f"
+   "htmlHash": "0e9c528714f0f2"
   },
   "honorarios_fuentes.modal.of.faep.1121": {
    "text": [
@@ -43654,7 +44152,7 @@
     "input [rbd=1121,fuente=faep,modo=of_bys_item,concepto=Servicios básicos,mes=NOVIEMBRE] = 1232714",
     "input [rbd=1121,fuente=faep,modo=of_bys_item,concepto=Servicios básicos,mes=DICIEMBRE] = 1232714"
    ],
-   "htmlHash": "0044b872da5a3c"
+   "htmlHash": "00952f3fc3d803"
   },
   "honorarios_fuentes.modal.of.faep.AC": {
    "text": [
@@ -43925,7 +44423,7 @@
     "input [rbd=AC,fuente=faep,modo=of_bys_item,concepto=Servicios básicos,mes=NOVIEMBRE] = 4928000",
     "input [rbd=AC,fuente=faep,modo=of_bys_item,concepto=Servicios básicos,mes=DICIEMBRE] = 4928000"
    ],
-   "htmlHash": "0a5c2ab0013bb8"
+   "htmlHash": "147590a71ea589"
   },
   "honorarios_fuentes.modal.of.faep.5402002": {
    "text": [
@@ -44196,7 +44694,7 @@
     "input [rbd=5402002,fuente=faep,modo=of_bys_item,concepto=Mantención menor,mes=NOVIEMBRE] = 100000",
     "input [rbd=5402002,fuente=faep,modo=of_bys_item,concepto=Mantención menor,mes=DICIEMBRE] = 100000"
    ],
-   "htmlHash": "01cf7ef1d7cbba"
+   "htmlHash": "0521389539bb1e"
   },
   "honorarios_fuentes.modal.of.figa.1121": {
    "text": [
@@ -44476,7 +44974,7 @@
     "input [rbd=1121,fuente=figa,modo=of_bys_item,concepto=Mantención menor,mes=NOVIEMBRE] = 1449143",
     "input [rbd=1121,fuente=figa,modo=of_bys_item,concepto=Mantención menor,mes=DICIEMBRE] = 1449143"
    ],
-   "htmlHash": "1bd0c488f29810"
+   "htmlHash": "024f836d891086"
   },
   "honorarios_fuentes.modal.of.figa.5404001": {
    "text": [
@@ -44719,7 +45217,7 @@
     "input [rbd=5404001,fuente=figa,modo=of_bys_item,concepto=Transporte escolar,mes=NOVIEMBRE] = 30000",
     "input [rbd=5404001,fuente=figa,modo=of_bys_item,concepto=Transporte escolar,mes=DICIEMBRE] = 30000"
    ],
-   "htmlHash": "16f3d9f86365a4"
+   "htmlHash": "1e0ded87e1362c"
   },
   "honorarios_fuentes.modal.of.aporte_educ.1121": {
    "text": [
@@ -44990,7 +45488,7 @@
     "input [rbd=1121,fuente=aporte_educ,modo=of_bys_item,concepto=Transporte escolar,mes=NOVIEMBRE] = 1019286",
     "input [rbd=1121,fuente=aporte_educ,modo=of_bys_item,concepto=Transporte escolar,mes=DICIEMBRE] = 1019286"
    ],
-   "htmlHash": "09afaeb4216cfd"
+   "htmlHash": "09c910148043ff"
   },
   "honorarios_fuentes.modal.of.aporte_educ.AC": {
    "text": [
@@ -45264,7 +45762,7 @@
     "input [rbd=AC,fuente=aporte_educ,modo=of_bys_item,concepto=Transporte escolar,mes=NOVIEMBRE] = 5095857",
     "input [rbd=AC,fuente=aporte_educ,modo=of_bys_item,concepto=Transporte escolar,mes=DICIEMBRE] = 5095857"
    ],
-   "htmlHash": "1d1ca92f084ecf"
+   "htmlHash": "0a39fc7c0fe6f3"
   },
   "honorarios_fuentes.modal.of.aporte_junji.5402002": {
    "text": [
@@ -45533,7 +46031,7 @@
     "input [rbd=5402002,fuente=aporte_junji,modo=of_bys_item,concepto=Alimentación,mes=NOVIEMBRE] = 124143",
     "input [rbd=5402002,fuente=aporte_junji,modo=of_bys_item,concepto=Alimentación,mes=DICIEMBRE] = 124143"
    ],
-   "htmlHash": "1111984714e377"
+   "htmlHash": "150b76134a77bc"
   },
   "honorarios_fuentes.modal.of.general.1121.formulario-edicion-avisos": {
    "text": [
@@ -45620,6 +46118,7 @@
     "FIGA",
     "Aporte Educ.",
     "Aporte JUNJI",
+    "Contingencia Infra.",
     "Consolidado",
     "Remuneraciones",
     "Bienes y Servicios",
@@ -45710,7 +46209,7 @@
    "svg": [
     "18fb339f298dd5"
    ],
-   "htmlHash": "131471f2e83c3c"
+   "htmlHash": "003e9f6672128d"
   },
   "honorarios_fuentes.ejec.junji": {
    "text": [
@@ -45728,6 +46227,7 @@
     "FIGA",
     "Aporte Educ.",
     "Aporte JUNJI",
+    "Contingencia Infra.",
     "Consolidado",
     "Remuneraciones",
     "Bienes y Servicios",
@@ -45818,7 +46318,7 @@
    "svg": [
     "1a44911127c5ea"
    ],
-   "htmlHash": "1e0363bdd9993d"
+   "htmlHash": "01d93c90684734"
   },
   "honorarios_fuentes.ejec.faep": {
    "text": [
@@ -45836,6 +46336,7 @@
     "FIGA",
     "Aporte Educ.",
     "Aporte JUNJI",
+    "Contingencia Infra.",
     "Consolidado",
     "Remuneraciones",
     "Bienes y Servicios",
@@ -45926,7 +46427,7 @@
    "svg": [
     "093aaf7056dec1"
    ],
-   "htmlHash": "034c7866fc057d"
+   "htmlHash": "14c0039f1acd1d"
   },
   "honorarios_fuentes.ejec.faep.5402002": {
    "text": [
@@ -45944,6 +46445,7 @@
     "FIGA",
     "Aporte Educ.",
     "Aporte JUNJI",
+    "Contingencia Infra.",
     "Consolidado",
     "Remuneraciones",
     "Bienes y Servicios",
@@ -46035,7 +46537,7 @@
    "svg": [
     "18c02ce0beaa58"
    ],
-   "htmlHash": "08e2b1272b10f6"
+   "htmlHash": "07dc439335d923"
   },
   "honorarios_fuentes.ejec.consolidado": {
    "text": [
@@ -46053,37 +46555,38 @@
     "FIGA",
     "Aporte Educ.",
     "Aporte JUNJI",
+    "Contingencia Infra.",
     "Consolidado",
     "Remuneraciones",
     "Bienes y Servicios",
     "Honorarios (Subt. 21)",
     "Total (Rem. + Hon. + B&S)",
     "🖨 Exportar PDF",
-    "Consolidado: suma SEP y las 12 fuentes (en SEP el ingreso es real hasta Julio y las remuneraciones hasta el corte de cada RBD). Sin meta: el % se calcula contra el Ingreso anual Total (Real+Proy) de la selección ($10.219.210.305). Corte real/proyectado: \"Real hasta\" de cada entidad — entre Abril y Diciembre (cortes distintos entre entidades). Honorarios (Subt. 21): boletas siempre reales y proyección siempre proyectada; en las fuentes son una línea propia de gasto (sin 70/30).",
+    "Consolidado: suma SEP y las 13 fuentes (en SEP el ingreso es real hasta Julio y las remuneraciones hasta el corte de cada RBD). Sin meta: el % se calcula contra el Ingreso anual Total (Real+Proy) de la selección ($10.224.410.305). Corte real/proyectado: \"Real hasta\" de cada entidad — entre Abril y Diciembre (cortes distintos entre entidades). Honorarios (Subt. 21): boletas siempre reales y proyección siempre proyectada; en las fuentes son una línea propia de gasto (sin 70/30).",
     "% Ejec. Remuneraciones — Real",
     "26,6%",
-    "Solo lo ejecutado ($2.714.463.715) sobre el Ingreso anual Total",
+    "Solo lo ejecutado ($2.714.913.715) sobre el Ingreso anual Total",
     "% Ejec. Honorarios — Real",
     "0,2%",
-    "Solo lo ejecutado ($23.880.000) sobre el Ingreso anual Total",
+    "Solo lo ejecutado ($24.030.000) sobre el Ingreso anual Total",
     "% Ejec. B&S — Real",
     "5,3%",
-    "Solo lo ejecutado ($536.780.142) sobre el Ingreso anual Total",
+    "Solo lo ejecutado ($538.230.142) sobre el Ingreso anual Total",
     "% Ejec. Total — Real",
-    "32,0%",
-    "Rem. + Hon. + B&S ejecutados ($3.275.123.857) sobre el Ingreso anual Total",
+    "32,1%",
+    "Rem. + Hon. + B&S ejecutados ($3.277.173.857) sobre el Ingreso anual Total",
     "% Ejec. Remuneraciones — Real+Proy a diciembre",
-    "45,0%",
-    "Acumulado a diciembre incluyendo lo proyectado ($4.594.446.850)",
+    "44,9%",
+    "Acumulado a diciembre incluyendo lo proyectado ($4.594.896.850)",
     "% Ejec. Honorarios — Real+Proy a diciembre",
     "0,3%",
-    "Acumulado a diciembre incluyendo lo proyectado ($35.255.000)",
+    "Acumulado a diciembre incluyendo lo proyectado ($35.485.000)",
     "% Ejec. B&S — Real+Proy a diciembre",
     "8,5%",
-    "Acumulado a diciembre incluyendo lo proyectado ($869.249.012)",
+    "Acumulado a diciembre incluyendo lo proyectado ($870.699.012)",
     "% Ejec. Total — Real+Proy a diciembre",
     "53,8%",
-    "Rem. + Hon. + B&S a diciembre ($5.498.950.862) sobre el Ingreso anual Total",
+    "Rem. + Hon. + B&S a diciembre ($5.501.080.862) sobre el Ingreso anual Total",
     "0%",
     "25%",
     "50%",
@@ -46091,7 +46594,7 @@
     "100%",
     "100% del ingreso",
     "Corte",
-    "45,0%",
+    "44,9%",
     "0,3%",
     "8,5%",
     "53,8%",
@@ -46108,18 +46611,18 @@
     "Nov",
     "Dic",
     "Mes Tipo Ingreso (mes) Gasto Rem. (mes) Δ vs mes ant. % Ejec. Rem. acum. Gasto Hon. (mes) Δ vs mes ant. % Ejec. Hon. acum. Gasto B&S (mes) Δ vs mes ant. % Ejec. B&S acum. % Ejec. Total acum.",
-    "Enero Real $881.439.000 $410.457.000 — 4,0% $5.450.000 — 0,1% $65.147.750 — 0,6% 4,7%",
-    "Febrero Real $851.453.000 $405.003.000 ▼ $5.454.000 8,0% $1.975.000 ▼ $3.475.000 0,1% $60.024.500 ▼ $5.123.250 1,2% 9,3%",
-    "Marzo Real $835.846.000 $395.754.000 ▼ $9.249.000 11,9% $2.480.000 ▲ $505.000 0,1% $71.851.817 ▲ $11.827.317 1,9% 13,9%",
-    "Abril Real $849.729.000 $400.938.000 ▲ $5.184.000 15,8% $1.145.000 ▼ $1.335.000 0,1% $72.133.750 ▲ $281.933 2,6% 18,5%",
-    "Mayo Mixto $853.075.000 $381.505.000 ▼ $19.433.000 19,5% $1.695.000 ▲ $550.000 0,1% $72.207.750 ▲ $74.000 3,3% 23,0%",
+    "Enero Real $886.639.000 $410.907.000 — 4,0% $5.450.000 — 0,1% $65.547.750 — 0,6% 4,7%",
+    "Febrero Real $851.453.000 $405.003.000 ▼ $5.904.000 8,0% $1.975.000 ▼ $3.475.000 0,1% $60.924.500 ▼ $4.623.250 1,2% 9,3%",
+    "Marzo Real $835.846.000 $395.754.000 ▼ $9.249.000 11,9% $2.630.000 ▲ $655.000 0,1% $71.901.817 ▲ $10.977.317 1,9% 13,9%",
+    "Abril Real $849.729.000 $400.938.000 ▲ $5.184.000 15,8% $1.145.000 ▼ $1.485.000 0,1% $72.133.750 ▲ $231.933 2,6% 18,5%",
+    "Mayo Mixto $853.075.000 $381.505.000 ▼ $19.433.000 19,5% $1.695.000 ▲ $550.000 0,1% $72.207.750 ▲ $74.000 3,4% 23,0%",
     "Junio Mixto $832.416.000 $371.164.000 ▼ $10.341.000 23,1% $10.305.000 ▲ $8.610.000 0,2% $62.666.750 ▼ $9.541.000 4,0% 27,3%",
     "Julio Mixto $862.063.000 $367.913.000 ▼ $3.251.000 26,7% $1.855.000 ▼ $8.450.000 0,2% $73.620.250 ▲ $10.953.500 4,7% 31,7%",
-    "Agosto Mixto $850.237.861 $372.262.570 ▲ $4.349.570 30,4% $1.835.000 ▼ $20.000 0,3% $78.227.289 ▲ $4.607.039 5,4% 36,1%",
-    "Septiembre Mixto $850.737.861 $372.362.570 ▲ $100.000 34,0% $1.830.000 ▼ $5.000 0,3% $78.482.289 ▲ $255.000 6,2% 40,5%",
-    "Octubre Mixto $850.737.861 $372.362.570 sin cambio 37,7% $2.015.000 ▲ $185.000 0,3% $78.332.289 ▼ $150.000 7,0% 44,9%",
-    "Noviembre Mixto $850.737.861 $372.362.570 sin cambio 41,3% $1.935.000 ▼ $80.000 0,3% $78.272.289 ▼ $60.000 7,7% 49,4%",
-    "Diciembre Mixto $850.737.861 $372.362.570 sin cambio 45,0% $2.735.000 ▲ $800.000 0,3% $78.282.289 ▲ $10.000 8,5% 53,8%"
+    "Agosto Mixto $850.237.861 $372.262.570 ▲ $4.349.570 30,4% $1.835.000 ▼ $20.000 0,3% $78.327.289 ▲ $4.707.039 5,5% 36,1%",
+    "Septiembre Mixto $850.737.861 $372.362.570 ▲ $100.000 34,0% $1.850.000 ▲ $15.000 0,3% $78.482.289 ▲ $155.000 6,2% 40,5%",
+    "Octubre Mixto $850.737.861 $372.362.570 sin cambio 37,7% $2.035.000 ▲ $185.000 0,3% $78.332.289 ▼ $150.000 7,0% 44,9%",
+    "Noviembre Mixto $850.737.861 $372.362.570 sin cambio 41,3% $1.955.000 ▼ $80.000 0,3% $78.272.289 ▼ $60.000 7,8% 49,4%",
+    "Diciembre Mixto $850.737.861 $372.362.570 sin cambio 44,9% $2.755.000 ▲ $800.000 0,3% $78.282.289 ▲ $10.000 8,5% 53,8%"
    ],
    "campos": [
     "select #ejecRbdSelect[built=consolidado] = Todas las entidades (agregado)",
@@ -46133,16 +46636,16 @@
     "% Ejec. Remuneraciones — Real | 26,6%",
     "% Ejec. Honorarios — Real | 0,2%",
     "% Ejec. B&S — Real | 5,3%",
-    "% Ejec. Total — Real | 32,0%",
-    "% Ejec. Remuneraciones — Real+Proy a diciembre | 45,0%",
+    "% Ejec. Total — Real | 32,1%",
+    "% Ejec. Remuneraciones — Real+Proy a diciembre | 44,9%",
     "% Ejec. Honorarios — Real+Proy a diciembre | 0,3%",
     "% Ejec. B&S — Real+Proy a diciembre | 8,5%",
     "% Ejec. Total — Real+Proy a diciembre | 53,8%"
    ],
    "svg": [
-    "1a7d8e78f1e6dc"
+    "0e02f04702ee7e"
    ],
-   "htmlHash": "1406902c747d45"
+   "htmlHash": "143066a3da08c1"
   },
   "honorarios_fuentes.rep.vz.general-junji": {
    "text": [
@@ -46159,6 +46662,7 @@
     "🌐 FIGA",
     "🏛️ Aporte Fiscal Educ.",
     "🍼 Aporte Fiscal JUNJI",
+    "🏫 Contingencia Infra.",
     "Entidades (69 de 69 seleccionadas)",
     "Por fuente",
     "Por código / concepto (consolidado)",
@@ -46234,7 +46738,7 @@
     "SALDO PROYECTADO | $138.773.425",
     "SALDO TOTAL (REAL+PROY) | $324.521.285"
    ],
-   "htmlHash": "1b2a44134300c5"
+   "htmlHash": "0033a9a5201b50"
   },
   "honorarios_fuentes.rep.vz.general-junji.por-codigo": {
    "text": [
@@ -46251,6 +46755,7 @@
     "🌐 FIGA",
     "🏛️ Aporte Fiscal Educ.",
     "🍼 Aporte Fiscal JUNJI",
+    "🏫 Contingencia Infra.",
     "Entidades (69 de 69 seleccionadas)",
     "Por fuente",
     "Por código / concepto (consolidado)",
@@ -46357,7 +46862,7 @@
     "SALDO PROYECTADO | $138.773.425",
     "SALDO TOTAL (REAL+PROY) | $324.521.285"
    ],
-   "htmlHash": "115f2a50b62b1f"
+   "htmlHash": "0d3def45412ba4"
   },
   "honorarios_fuentes.rep.pers": {
    "text": [
@@ -46394,13 +46899,13 @@
     "🖨 Exportar PDF",
     "INGRESO",
     "$10.036.980.875",
-    "SEP + 12 fuentes · Total (Real+Proy)",
+    "SEP + 13 fuentes · Total (Real+Proy)",
     "GASTO REMUNERACIONES",
     "$4.445.265.140",
     "Total (Real+Proy)",
     "GASTO HONORARIOS (SUBT. 21)",
     "$0",
-    "SEP + 12 fuentes · Total (Real+Proy)",
+    "SEP + 13 fuentes · Total (Real+Proy)",
     "GASTO BIENES Y SERVICIOS",
     "$815.584.577",
     "Total (Real+Proy)",
@@ -46412,7 +46917,7 @@
     "▲ Superávit",
     "ENTIDADES EN DÉFICIT",
     "14",
-    "suma de SEP y las fuentes · de 703 (saldo Total)",
+    "suma de SEP y las fuentes · de 759 (saldo Total)",
     "Por fuente de financiamiento — haz clic en una tarjeta para ir a su pestaña",
     "🎓",
     "SEP",
@@ -46567,6 +47072,17 @@
     "Ejecución (Gasto / Ingreso)",
     "88,9%",
     "0 de 13 entidades en déficit",
+    "🏫",
+    "Contingencia Infra.",
+    "Sin datos",
+    "SALDO TOTAL (REAL+PROY)",
+    "$0",
+    "Ingreso",
+    "0 M",
+    "Gasto",
+    "0 M",
+    "Sin datos cargados todavía",
+    "0 de 56 entidades en déficit",
     "💼 Fondos Fijos — control operativo",
     "Abrir control",
     "No participa en el ingreso, gasto, saldo ni déficit consolidados. Gasto aceptado: $0 · Pendiente General: $0 · Pendiente SIGFE: $0.",
@@ -46613,6 +47129,9 @@
     "🍼 Aporte Fiscal JUNJI",
     "55,5 M",
     "49,4 M",
+    "🏫 Contingencia Infra.",
+    "0 M",
+    "0 M",
     "Composición del gasto",
     "Remuneraciones",
     "Honorarios (Subt. 21)",
@@ -46649,6 +47168,8 @@
     "🍼 Aporte Fiscal JUNJI",
     "84%",
     "16%",
+    "🏫 Contingencia Infra.",
+    "sin gasto",
     "Ver datos en tabla",
     "Fuente Ingreso Remuneraciones Honorarios (Subt. 21) Bienes y Servicios Gasto Total Saldo Gasto/Ingreso",
     "SEP $5.060.664.595 $2.731.906.570 $0 $186.005.567 $2.917.912.137 $2.142.752.458 57,7%",
@@ -46664,6 +47185,7 @@
     "FIGA $390.242.000 $156.453.145 $0 $148.996.290 $305.449.435 $84.792.565 78,3%",
     "Aporte Fiscal Educ. $361.884.000 $150.063.430 $0 $144.260.570 $294.324.000 $67.560.000 81,3%",
     "Aporte Fiscal JUNJI $55.534.290 $41.267.995 $0 $8.124.005 $49.392.000 $6.142.290 88,9%",
+    "Contingencia Infra. $0 $0 $0 $0 $0 $0 —",
     "Evolución mensual consolidada",
     "Ingreso",
     "Gasto",
@@ -46754,12 +47276,13 @@
     "card asignacion_familiar: ing=0 rem=0 hon=0 bys=0 gas=0 saldo=0",
     "card figa: ing=390242000 rem=156453145 hon=0 bys=148996290 gas=305449435 saldo=84792565",
     "card aporte_educ: ing=361884000 rem=150063430 hon=0 bys=144260570 gas=294324000 saldo=67560000",
-    "card aporte_junji: ing=55534290 rem=41267995 hon=0 bys=8124005 gas=49392000 saldo=6142290"
+    "card aporte_junji: ing=55534290 rem=41267995 hon=0 bys=8124005 gas=49392000 saldo=6142290",
+    "card contingencia_infra: ing=0 rem=0 hon=0 bys=0 gas=0 saldo=0"
    ],
    "svg": [
     "08fbea481f5724"
    ],
-   "htmlHash": "1639d898c5b873"
+   "htmlHash": "1a979dba54c9b2"
   },
   "junji_rem.dashboard.real": {
    "text": [
@@ -46772,13 +47295,13 @@
     "🖨 Exportar PDF",
     "INGRESO",
     "$6.181.230.005",
-    "SEP + 12 fuentes · Real (ejecutado)",
+    "SEP + 13 fuentes · Real (ejecutado)",
     "GASTO REMUNERACIONES",
     "$2.619.650.860",
     "Real (ejecutado)",
     "GASTO HONORARIOS (SUBT. 21)",
     "$0",
-    "SEP + 12 fuentes · Real (ejecutado)",
+    "SEP + 13 fuentes · Real (ejecutado)",
     "GASTO BIENES Y SERVICIOS",
     "$501.409.572",
     "Real (ejecutado)",
@@ -46790,7 +47313,7 @@
     "▲ Superávit",
     "ENTIDADES EN DÉFICIT",
     "14",
-    "suma de SEP y las fuentes · de 703 (saldo Total)",
+    "suma de SEP y las fuentes · de 759 (saldo Total)",
     "Por fuente de financiamiento — haz clic en una tarjeta para ir a su pestaña",
     "🎓",
     "SEP",
@@ -46945,6 +47468,17 @@
     "Ejecución (Gasto / Ingreso)",
     "88,9%",
     "0 de 13 entidades en déficit",
+    "🏫",
+    "Contingencia Infra.",
+    "Sin datos",
+    "SALDO REAL (EJECUTADO)",
+    "$0",
+    "Ingreso",
+    "0 M",
+    "Gasto",
+    "0 M",
+    "Sin datos cargados todavía",
+    "0 de 56 entidades en déficit",
     "💼 Fondos Fijos — control operativo",
     "Abrir control",
     "No participa en el ingreso, gasto, saldo ni déficit consolidados. Gasto aceptado: $0 · Pendiente General: $0 · Pendiente SIGFE: $0.",
@@ -46991,6 +47525,9 @@
     "🍼 Aporte Fiscal JUNJI",
     "32,4 M",
     "28,8 M",
+    "🏫 Contingencia Infra.",
+    "0 M",
+    "0 M",
     "Composición del gasto",
     "Remuneraciones",
     "Honorarios (Subt. 21)",
@@ -47027,6 +47564,8 @@
     "🍼 Aporte Fiscal JUNJI",
     "84%",
     "16%",
+    "🏫 Contingencia Infra.",
+    "sin gasto",
     "Ver datos en tabla",
     "Fuente Ingreso Remuneraciones Honorarios (Subt. 21) Bienes y Servicios Gasto Total Saldo Gasto/Ingreso",
     "SEP $2.941.061.000 $1.561.757.145 $0 $93.790.567 $1.655.547.712 $1.285.513.288 56,3%",
@@ -47042,6 +47581,7 @@
     "FIGA $387.792.000 $155.873.145 $0 $148.906.290 $304.779.435 $83.012.565 78,6%",
     "Aporte Fiscal Educ. $179.801.000 $75.862.000 $0 $71.678.000 $147.540.000 $32.261.000 82,1%",
     "Aporte Fiscal JUNJI $32.395.000 $24.073.000 $0 $4.739.000 $28.812.000 $3.583.000 88,9%",
+    "Contingencia Infra. $0 $0 $0 $0 $0 $0 —",
     "Evolución mensual consolidada",
     "Ingreso",
     "Gasto",
@@ -47128,12 +47668,13 @@
     "card asignacion_familiar: ing=0 rem=0 hon=0 bys=0 gas=0 saldo=0",
     "card figa: ing=387792000 rem=155873145 hon=0 bys=148906290 gas=304779435 saldo=83012565",
     "card aporte_educ: ing=179801000 rem=75862000 hon=0 bys=71678000 gas=147540000 saldo=32261000",
-    "card aporte_junji: ing=32395000 rem=24073000 hon=0 bys=4739000 gas=28812000 saldo=3583000"
+    "card aporte_junji: ing=32395000 rem=24073000 hon=0 bys=4739000 gas=28812000 saldo=3583000",
+    "card contingencia_infra: ing=0 rem=0 hon=0 bys=0 gas=0 saldo=0"
    ],
    "svg": [
     "096321e12499ce"
    ],
-   "htmlHash": "02f0bc9c387ed0"
+   "htmlHash": "034baabfe18ba7"
   },
   "junji_rem.dashboard.proy": {
    "text": [
@@ -47146,13 +47687,13 @@
     "🖨 Exportar PDF",
     "INGRESO",
     "$3.855.750.870",
-    "SEP + 12 fuentes · Proyectado",
+    "SEP + 13 fuentes · Proyectado",
     "GASTO REMUNERACIONES",
     "$1.825.614.280",
     "Proyectado",
     "GASTO HONORARIOS (SUBT. 21)",
     "$0",
-    "SEP + 12 fuentes · Proyectado",
+    "SEP + 13 fuentes · Proyectado",
     "GASTO BIENES Y SERVICIOS",
     "$314.175.005",
     "Proyectado",
@@ -47164,7 +47705,7 @@
     "▲ Superávit",
     "ENTIDADES EN DÉFICIT",
     "14",
-    "suma de SEP y las fuentes · de 703 (saldo Total)",
+    "suma de SEP y las fuentes · de 759 (saldo Total)",
     "Por fuente de financiamiento — haz clic en una tarjeta para ir a su pestaña",
     "🎓",
     "SEP",
@@ -47318,6 +47859,17 @@
     "Ejecución (Gasto / Ingreso)",
     "88,9%",
     "0 de 13 entidades en déficit",
+    "🏫",
+    "Contingencia Infra.",
+    "Sin datos",
+    "SALDO PROYECTADO",
+    "$0",
+    "Ingreso",
+    "0 M",
+    "Gasto",
+    "0 M",
+    "Sin datos cargados todavía",
+    "0 de 56 entidades en déficit",
     "💼 Fondos Fijos — control operativo",
     "Abrir control",
     "No participa en el ingreso, gasto, saldo ni déficit consolidados. Gasto aceptado: $0 · Pendiente General: $0 · Pendiente SIGFE: $0.",
@@ -47364,6 +47916,9 @@
     "🍼 Aporte Fiscal JUNJI",
     "23,1 M",
     "20,6 M",
+    "🏫 Contingencia Infra.",
+    "0 M",
+    "0 M",
     "Composición del gasto",
     "Remuneraciones",
     "Honorarios (Subt. 21)",
@@ -47399,6 +47954,8 @@
     "🍼 Aporte Fiscal JUNJI",
     "84%",
     "16%",
+    "🏫 Contingencia Infra.",
+    "sin gasto",
     "Ver datos en tabla",
     "Fuente Ingreso Remuneraciones Honorarios (Subt. 21) Bienes y Servicios Gasto Total Saldo Gasto/Ingreso",
     "SEP $2.119.603.595 $1.170.149.425 $0 $92.215.000 $1.262.364.425 $857.239.170 59,6%",
@@ -47414,6 +47971,7 @@
     "FIGA $2.450.000 $580.000 $0 $90.000 $670.000 $1.780.000 27,3%",
     "Aporte Fiscal Educ. $182.083.000 $74.201.430 $0 $72.582.570 $146.784.000 $35.299.000 80,6%",
     "Aporte Fiscal JUNJI $23.139.290 $17.194.995 $0 $3.385.005 $20.580.000 $2.559.290 88,9%",
+    "Contingencia Infra. $0 $0 $0 $0 $0 $0 —",
     "Evolución mensual consolidada",
     "Ingreso",
     "Gasto",
@@ -47500,12 +48058,13 @@
     "card asignacion_familiar: ing=0 rem=0 hon=0 bys=0 gas=0 saldo=0",
     "card figa: ing=2450000 rem=580000 hon=0 bys=90000 gas=670000 saldo=1780000",
     "card aporte_educ: ing=182083000 rem=74201430 hon=0 bys=72582570 gas=146784000 saldo=35299000",
-    "card aporte_junji: ing=23139290 rem=17194995 hon=0 bys=3385005 gas=20580000 saldo=2559290"
+    "card aporte_junji: ing=23139290 rem=17194995 hon=0 bys=3385005 gas=20580000 saldo=2559290",
+    "card contingencia_infra: ing=0 rem=0 hon=0 bys=0 gas=0 saldo=0"
    ],
    "svg": [
     "18f7040530581e"
    ],
-   "htmlHash": "1703e50fe696eb"
+   "htmlHash": "066040cac6272f"
   },
   "junji_rem.of.junji.total": {
    "text": [
@@ -47602,7 +48161,7 @@
     "Gasto Total (Total) | $225.818.570",
     "Saldo (Total) | $9.338.570"
    ],
-   "htmlHash": "121bc679f042bb"
+   "htmlHash": "09250c1d3bff55"
   },
   "junji_rem.of.junji.real": {
    "text": [
@@ -47699,7 +48258,7 @@
     "Gasto Total (Total) | $225.818.570",
     "Saldo (Total) | $9.338.570"
    ],
-   "htmlHash": "09ec14124cb205"
+   "htmlHash": "1f50aafaba9ffd"
   },
   "junji_rem.of.junji.proy": {
    "text": [
@@ -47796,7 +48355,7 @@
     "Gasto Total (Total) | $225.818.570",
     "Saldo (Total) | $9.338.570"
    ],
-   "htmlHash": "1c052fdc6e6b5a"
+   "htmlHash": "180ff765efc3d4"
   },
   "junji_rem.modal.of.junji.5402002": {
    "text": [
@@ -48277,7 +48836,7 @@
     "input [rbd=5402002,fuente=junji,modo=of_bys_item,concepto=Alimentación,mes=NOVIEMBRE] = 60000",
     "input [rbd=5402002,fuente=junji,modo=of_bys_item,concepto=Alimentación,mes=DICIEMBRE] = 60000"
    ],
-   "htmlHash": "1228098595c31a"
+   "htmlHash": "172bdc5ccb74cc"
   },
   "junji_rem.modal.of.junji.5402004": {
    "text": [
@@ -48655,7 +49214,7 @@
     "select [field=tipoDocumento] = Tipo de documento…",
     "input [rbd=5402004,fuente=junji,modo=of_bys_item,concepto=Alimentación,mes=ENERO] = 1000000"
    ],
-   "htmlHash": "0204983f8a2f14"
+   "htmlHash": "0caed2cf68c2fd"
   },
   "junji_rem.modal.of.junji.5401006": {
    "text": [
@@ -49034,7 +49593,7 @@
     "select [field=tipoDocumento] = Tipo de documento…",
     "input [rbd=5401006,fuente=junji,modo=of_bys_item,concepto=Alimentación,mes=ENERO] = 200000"
    ],
-   "htmlHash": "1ae5d8a9230114"
+   "htmlHash": "1c5c799029ec49"
   },
   "junji_rem.modal.of.junji.5401007": {
    "text": [
@@ -49412,7 +49971,7 @@
     "select [field=tipoDocumento] = Tipo de documento…",
     "input [rbd=5401007,fuente=junji,modo=of_bys_item,concepto=Alimentación,mes=ENERO] = 900000"
    ],
-   "htmlHash": "12f8fd4526c651"
+   "htmlHash": "06f0e898f6d605"
   },
   "junji_rem.modal.of.junji.5401003": {
    "text": [
@@ -49800,7 +50359,7 @@
     "select [field=tipoDocumento] = Tipo de documento…",
     "select [field=tipoDocumento] = Tipo de documento…"
    ],
-   "htmlHash": "0837a0c88f337b"
+   "htmlHash": "176b2bef309ed5"
   },
   "junji_rem.modal.of.junji.5401005": {
    "text": [
@@ -50176,7 +50735,7 @@
     "select [field=tipoDocumento] = Tipo de documento…",
     "select [field=tipoDocumento] = Tipo de documento…"
    ],
-   "htmlHash": "080b0fc9ffdf75"
+   "htmlHash": "1a1b45f439195f"
   },
   "junji_rem.ejec.junji.5402002": {
    "text": [
@@ -50194,6 +50753,7 @@
     "FIGA",
     "Aporte Educ.",
     "Aporte JUNJI",
+    "Contingencia Infra.",
     "Consolidado",
     "Remuneraciones",
     "Bienes y Servicios",
@@ -50283,7 +50843,7 @@
    "svg": [
     "0344f3eda3c29e"
    ],
-   "htmlHash": "127e4588d24d11"
+   "htmlHash": "1a8e9428becb2d"
   },
   "junji_rem.rep.vz.junji": {
    "text": [
@@ -50300,6 +50860,7 @@
     "🌐 FIGA",
     "🏛️ Aporte Fiscal Educ.",
     "🍼 Aporte Fiscal JUNJI",
+    "🏫 Contingencia Infra.",
     "Entidades (2 de 69 seleccionadas)",
     "Por fuente",
     "Por código / concepto (consolidado)",
@@ -50329,7 +50890,7 @@
     "SALDO PROYECTADO | $950.000",
     "SALDO TOTAL (REAL+PROY) | $1.980.000"
    ],
-   "htmlHash": "17c56b6b6ce72a"
+   "htmlHash": "17eec2961ff2fe"
   }
  },
  "datos": {
@@ -50340,7 +50901,7 @@
   },
   "rep.pers.sep.faltantes": [],
   "rep.pers.catalogo": {
-   "n": 221,
+   "n": 226,
    "dinamicos": [
     "of|general|bys_codigo|410501",
     "of|general|bys_codigo|410502",
@@ -50405,8 +50966,8 @@
     "tab-dashboard"
    ],
    "printWrap": [],
-   "visibleLineas": 349,
-   "visibleSha1": "dc25edc11cc13dc5e50f77f059b3c45a5928d17f"
+   "visibleLineas": 366,
+   "visibleSha1": "cdd06de209f0f0c7f771b4c54754e1395f43ef21"
   },
   "print.ejecucion-sep-1128": {
    "kind": "impresion",
@@ -50472,8 +51033,8 @@
     "Noviembre Proy. $972.000 sin cambio $0 130,2% $122.000 sin cambio 30,9%",
     "Diciembre Proy. $972.000 sin cambio $0 142,0% $122.000 sin cambio 34,4%"
    ],
-   "visibleLineas": 123,
-   "visibleSha1": "5a72c4ce40a97d5ecf213dacccd76e1ed732ee6c"
+   "visibleLineas": 124,
+   "visibleSha1": "9e90b8bf985b771928d0a31a5d86f6ba1663a51f"
   },
   "exp.vz.fuente.csv": {
    "filename": "visualizador_fuente_2026-08-19.csv",
@@ -50591,11 +51152,11 @@
     "Filtros": {
      "nFilas": 6,
      "nCols": 2,
-     "sha1": "dfdbd09dcb0ad1091b0f6026a9a185f6ccb0f9b2",
+     "sha1": "10092937d130f0e5834b2e1bb67daac0a0c07392",
      "filas": [
       "Reporte|Ingresos",
-      "FECHA DE CONSULTA|19-08-2026 11:00:00 a. m.",
-      "FUENTE(S)|SEP, Subvención General, PIE, Subv. Mantenimiento, Subv. Pro-Retención, JUNJI, FAEP, Subtítulo 31 (Proyectos), Recuperación Licencias Médicas, Asignación Familiar, FIGA, Aporte Fiscal Extraord. Educación, Aporte Fiscal Extraord. JUNJI",
+      "FECHA DE CONSULTA|19-08-2026 11:00:00 a. m.",
+      "FUENTE(S)|SEP, Subvención General, PIE, Subv. Mantenimiento, Subv. Pro-Retención, JUNJI, FAEP, Subtítulo 31 (Proyectos), Recuperación Licencias Médicas, Asignación Familiar, FIGA, Aporte Fiscal Extraord. Educación, Aporte Fiscal Extraord. JUNJI, Contingencia para mantención y reparación de infraestructura Escolar (Plan de Reactivación Educativa)",
       "ENTIDAD(ES)|TODAS",
       "AGRUPAR POR|Fuente",
       "Nota|Real/Proyectado según el \"Real hasta\" de cada entidad; SEP con el año completo."
@@ -50645,11 +51206,11 @@
     "Filtros": {
      "nFilas": 6,
      "nCols": 2,
-     "sha1": "9577e9d50c26becf474749874e26aef5aa7aff75",
+     "sha1": "7b749da195fbebeb0592094a0f5d20787b9243af",
      "filas": [
       "Reporte|Gastos",
-      "FECHA DE CONSULTA|19-08-2026 11:00:00 a. m.",
-      "FUENTE(S)|SEP, Subvención General, PIE, Subv. Mantenimiento, Subv. Pro-Retención, JUNJI, FAEP, Subtítulo 31 (Proyectos), Recuperación Licencias Médicas, Asignación Familiar, FIGA, Aporte Fiscal Extraord. Educación, Aporte Fiscal Extraord. JUNJI",
+      "FECHA DE CONSULTA|19-08-2026 11:00:00 a. m.",
+      "FUENTE(S)|SEP, Subvención General, PIE, Subv. Mantenimiento, Subv. Pro-Retención, JUNJI, FAEP, Subtítulo 31 (Proyectos), Recuperación Licencias Médicas, Asignación Familiar, FIGA, Aporte Fiscal Extraord. Educación, Aporte Fiscal Extraord. JUNJI, Contingencia para mantención y reparación de infraestructura Escolar (Plan de Reactivación Educativa)",
       "ENTIDAD(ES)|TODAS",
       "AGRUPAR POR|Fuente",
       "Nota|Real/Proyectado según el \"Real hasta\" de cada entidad; SEP con el año completo."
@@ -50667,8 +51228,8 @@
     "tab-reportes"
    ],
    "printWrap": [],
-   "visibleLineas": 170,
-   "visibleSha1": "89813adddd5b38c26d5e51d5afde8a778448b9e9"
+   "visibleLineas": 173,
+   "visibleSha1": "653bd40ab25cf7f475a5cfb1e029f59a6e9e2599"
   },
   "exp.vz.codigo.csv": {
    "filename": "visualizador_codigo_2026-08-19.csv",
@@ -50768,11 +51329,11 @@
     "Filtros": {
      "nFilas": 6,
      "nCols": 2,
-     "sha1": "721ae918e59b51ab34fdfdb452497bc21320e10b",
+     "sha1": "9d2fc2a182ca08b5a95c3c0a3695fa06cd5e0259",
      "filas": [
       "Reporte|Gastos",
-      "FECHA DE CONSULTA|19-08-2026 11:00:00 a. m.",
-      "FUENTE(S)|SEP, Subvención General, PIE, Subv. Mantenimiento, Subv. Pro-Retención, JUNJI, FAEP, Subtítulo 31 (Proyectos), Recuperación Licencias Médicas, Asignación Familiar, FIGA, Aporte Fiscal Extraord. Educación, Aporte Fiscal Extraord. JUNJI",
+      "FECHA DE CONSULTA|19-08-2026 11:00:00 a. m.",
+      "FUENTE(S)|SEP, Subvención General, PIE, Subv. Mantenimiento, Subv. Pro-Retención, JUNJI, FAEP, Subtítulo 31 (Proyectos), Recuperación Licencias Médicas, Asignación Familiar, FIGA, Aporte Fiscal Extraord. Educación, Aporte Fiscal Extraord. JUNJI, Contingencia para mantención y reparación de infraestructura Escolar (Plan de Reactivación Educativa)",
       "ENTIDAD(ES)|TODAS",
       "AGRUPAR POR|Código / concepto (consolidado)",
       "Nota|Real/Proyectado según el \"Real hasta\" de cada entidad; SEP con el año completo."
@@ -50895,8 +51456,8 @@
     "tab-reportes"
    ],
    "printWrap": [],
-   "visibleLineas": 246,
-   "visibleSha1": "ff97192371d94c0c2d8de1b1bb72970db3c94813"
+   "visibleLineas": 247,
+   "visibleSha1": "1f47a8e502129c210c440c71e0d89cc432aaf5a2"
   },
   "exp.pers.multifuente.csv": {
    "filename": "reporte_personalizado_2026-08-19.csv",
@@ -59846,8 +60407,8 @@
     "tab-dashboard"
    ],
    "printWrap": [],
-   "visibleLineas": 349,
-   "visibleSha1": "21fe8959295b1cf74e9ad6eb0f8abc0eb992ab8f"
+   "visibleLineas": 366,
+   "visibleSha1": "11fc08d7564ca4d02f3bd86659324213b1a3d534"
   },
   "jardines.exp.vz.fuentes.csv": {
    "filename": "visualizador_fuente_2026-08-19.csv",
@@ -61442,8 +62003,8 @@
     "tab-dashboard"
    ],
    "printWrap": [],
-   "visibleLineas": 349,
-   "visibleSha1": "2ccf6a37d969c907c4861e5aad8284d172a90aa2"
+   "visibleLineas": 366,
+   "visibleSha1": "dbf323b8555120b3c8fde765dd551222a4e5fba4"
   },
   "compras_conceptos.exp.vz.fuentes.csv": {
    "filename": "visualizador_fuente_2026-08-19.csv",
@@ -63130,8 +63691,8 @@
     "tab-dashboard"
    ],
    "printWrap": [],
-   "visibleLineas": 349,
-   "visibleSha1": "fcb34da4d4b92804b527eceea26b79b73bc825a1"
+   "visibleLineas": 368,
+   "visibleSha1": "609d81aee08a110bf292dd8298806cd903d6e67c"
   },
   "honorarios_fuentes.exp.vz.general-junji.csv": {
    "filename": "visualizador_fuente_2026-08-19.csv",
@@ -65667,8 +66228,8 @@
     "tab-dashboard"
    ],
    "printWrap": [],
-   "visibleLineas": 354,
-   "visibleSha1": "372841f95269f19393fa6fd5a40ef4b636562e73"
+   "visibleLineas": 373,
+   "visibleSha1": "68f9226512fbf04b846790c9903ef458f03cb176"
   },
   "junji_rem.exp.vz.junji.csv": {
    "filename": "visualizador_fuente_2026-08-19.csv",

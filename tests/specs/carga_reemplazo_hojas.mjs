@@ -3,13 +3,13 @@
 //   · una hoja con el encabezado de otra fuente («Codigo» en una fuente por concepto) se OMITE ENTERA (se conserva lo que hay) y el resumen lo dice;
 //   · JUNJI: REM_* por línea; la hoja REMUNERACIONES del Excel antiguo va a Operación y se ignora si el archivo trae REM_OPERACION; META es espejo por entidad;
 //   · Recuperación LLMM (solo ingresos): una hoja REMUNERACIONES / COMPRAS del archivo no se usa y no escribe gasto;
-//   · idempotencia general: exportar y volver a subir CADA una de las 12 fuentes no cambia nada.
+//   · idempotencia general: exportar y volver a subir CADA una de las 13 fuentes no cambia nada.
 import { boot, clickTab } from '../lib/boot.mjs';
 import { correrSpec } from '../lib/spec.mjs';
 import { capturarDescarga, leerXlsx } from '../lib/capture-utils.mjs';
 import { subirYConfirmar, libroXlsx, docFuente, comprasServidor } from '../lib/carga.mjs';
 
-const FUENTES = ['general', 'pie', 'mantenimiento', 'prorretencion', 'junji', 'faep', 'subt31_proyectos', 'recuperacion_llmm', 'asignacion_familiar', 'figa', 'aporte_educ', 'aporte_junji'];
+const FUENTES = ['general', 'pie', 'mantenimiento', 'prorretencion', 'junji', 'faep', 'subt31_proyectos', 'recuperacion_llmm', 'asignacion_familiar', 'figa', 'aporte_educ', 'aporte_junji', 'contingencia_infra'];
 async function exportar(h, fuente) {
   await clickTab(h.page, 'of-' + fuente);
   const dl = await capturarDescarga(h.page, () => h.page.click(`#downloadExcelOFBtn-${fuente}`));
@@ -109,8 +109,8 @@ await correrSpec('carga_reemplazo_hojas', async (t) => {
   t.noErrores(h);
   await h.close();
 
-  // ======================= Idempotencia en las 12 fuentes =======================
-  await escenario(t, 'idempotencia 12 fuentes', async () => {
+  // ======================= Idempotencia en las 13 fuentes =======================
+  await escenario(t, 'idempotencia 13 fuentes', async () => {
     for (const fx of ['default', 'compras_conceptos', 'junji_rem', 'jardines']) {
       const hh = await boot({ autoCarga: false, fixture: fx });
       for (const f of FUENTES) {

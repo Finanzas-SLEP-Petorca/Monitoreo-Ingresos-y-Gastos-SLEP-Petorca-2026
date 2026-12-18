@@ -6,6 +6,7 @@
 //   C3) 3.200 compras: el SDK real acepta los lotes (≤ 400 documentos por batch), el servidor guarda todo y el panel cuadra; un documento que pasaría de 1 MiB se bloquea ANTES de escribir.
 //   C4) Servidor que RECHAZA la escritura (reglas de solo lectura): error visible y persistente, el panel vuelve a mostrar lo guardado, no se ofrece «Deshacer» y no queda nada a medias.
 //   C5) Deshacer última carga y Vaciar fuente contra el servidor real (`otras_fuentes.general` desaparece de verdad; el respaldo devuelve el estado anterior).
+//   C7) La fuente nueva `contingencia_infra` (concepto, RBD + AC): una carga de INGRESO reemplaza en el servidor real, la entidad ausente pierde su ingreso, las hojas ausentes y todo lo ajeno quedan intactos.
 //   C6) Las reglas REALES de firestore.rules permiten el batch con mergeFields + deleteField (las reglas prohíben borrar DOCUMENTOS, no campos).
 // Esperado: PASS en la PR; en @d67b30a (merge:true) el spec no aplica (no existe el resumen de control).
 import fs from 'node:fs';
@@ -26,9 +27,9 @@ const NOMBRE = { 1121: 'LICEO PULMAHUE DE LA LIGUA', 1122: 'ESCUELA 1122', AC: '
 const fila = (id, rbd, c) => filaCompra(id, Number(rbd) || rbd, NOMBRE[rbd] || String(rbd), c);
 const comprasDe = async (emu, rbd) => ((await emu.leer(rbd)).data.otras_fuentes || {}).general ? (((await emu.leer(rbd)).data.otras_fuentes.general).compras || {}) : {};
 const suma = (m) => Object.values(m).reduce((s, c) => s + Number(c.montoGasto), 0);
-async function subir(h, buffer, { confirmar = true } = {}) {
+async function subir(h, buffer, { confirmar = true, fuente = 'general' } = {}) {
   const { page } = h;
-  await page.setInputFiles('#importExcelOFInput-general', { name: 'carga.xlsx', mimeType: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet', buffer });
+  await page.setInputFiles(`#importExcelOFInput-${fuente}`, { name: 'carga.xlsx', mimeType: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet', buffer });
   await page.waitForFunction(() => !!document.getElementById('cargaOkBtn') || !!document.getElementById('cargaCerrarBtn'), null, { timeout: 90000 });
   const control = await page.evaluate(() => document.getElementById('cargaControlBody').innerText.replace(/\s+/g, ' '));
   if (!confirmar) { await page.click('#cargaCancelarBtn'); return { control }; }
@@ -173,6 +174,35 @@ await correrSpec('17_carga_reemplazo_total', async (t) => {
       const inst = await emu.instantanea();
       t.eq(Object.keys(inst).filter(id => inst[id].data.otras_fuentes && inst[id].data.otras_fuentes.general), [], 'C5) Vaciar fuente: `otras_fuentes.general` desapareció de TODOS los documentos del servidor');
       t.ok(Object.keys(inst).some(id => inst[id].data.otras_fuentes && inst[id].data.otras_fuentes.pie), 'C5) …y PIE sigue ahí');
+    });
+    await h.close();
+  }
+
+  // ============================================================ C7) fuente nueva `contingencia_infra`: reemplazo total contra el SDK real
+  {
+    const h = await boot({ fixture: 'compras_conceptos' });
+    const { page } = h;
+    await clickTab(page, 'of-contingencia_infra');
+    await t.escenario('C7', async () => {
+      const base = await emu.instantanea();
+      const ci0 = clon((await emu.leer('1121')).data.otras_fuentes.contingencia_infra);
+      const ajenos = {};
+      Object.entries(base).forEach(([id, d]) => { const o = clon(d.data); if (o.otras_fuentes) delete o.otras_fuentes.contingencia_infra; delete o.lastModifiedAt; delete o.lastModifiedBy; ajenos[id] = canon(o); });
+      t.eq(ci0.ingreso.total, 5000000, 'C7) partida: el servidor tiene el ingreso de Contingencia Infra. de 1121');
+      // el archivo trae SOLO INGRESO con la entidad 1121 (600.000 al mes, 7.200.000 al año): 1122 (ausente) pierde su ingreso; COMPRAS / BYS_ITEMS (hojas ausentes) se conservan
+      const libro = await libroXlsx(page, { INGRESO: [ENC, mensual(1121, NOMBRE[1121], 600000)] });
+      const r = await subir(h, libro, { fuente: 'contingencia_infra' });
+      t.ok(/aplicado y verificado/.test(r.resultado), 'C7) la carga se aplica y se verifica', r.resultado && r.resultado.slice(0, 300));
+      const d1121 = (await emu.leer('1121')).data.otras_fuentes.contingencia_infra, d1122 = (await emu.leer('1122')).data.otras_fuentes.contingencia_infra;
+      t.eq(d1121.ingreso.total, 7200000, 'C7) servidor: el ingreso de 1121 es el del archivo');
+      t.eq(((d1122 || {}).ingreso || { total: 0 }).total, 0, 'C7) servidor: 1122 (ausente del archivo) quedó sin ingreso');
+      t.eq([canon(d1121.compras), canon(d1121.bys_items)], [canon(ci0.compras), canon(ci0.bys_items)], 'C7) servidor: COMPRAS y BYS_ITEMS (hojas ausentes) intactos');
+      const despues = await emu.instantanea();
+      const distintos = [];
+      Object.entries(despues).forEach(([id, d]) => { const o = clon(d.data); if (o.otras_fuentes) delete o.otras_fuentes.contingencia_infra; delete o.lastModifiedAt; delete o.lastModifiedBy; if (canon(o) !== ajenos[id]) distintos.push(id); });
+      t.eq(distintos, [], 'C7) servidor: SEP y las demás fuentes de todos los documentos quedaron idénticos');
+      const w = (await h.writes()).filter(x => x.op === 'batch.set');
+      t.ok(w.length > 0 && w.every(x => x.options && Array.isArray(x.options.mergeFields) && x.status === 'acked'), 'C7) escrituras batch.set con mergeFields, todas confirmadas');
     });
     await h.close();
   }

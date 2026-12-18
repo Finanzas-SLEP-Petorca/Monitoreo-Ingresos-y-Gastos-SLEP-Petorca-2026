@@ -916,6 +916,7 @@ var o=[];var l=Array.isArray(e);for(f=n.s.c;f<=n.e.c;++f)s[f]=ya(f);for(var c=n.
       <button class="tab-btn" data-tab="of-figa" type="button" role="tab" id="tabbtn-of-figa" aria-controls="tab-of-figa" aria-selected="false" tabindex="-1"><span aria-hidden="true">🌐</span> FIGA</button>
       <button class="tab-btn" data-tab="of-aporte_educ" type="button" title="Aporte Fiscal Extraordinario Educación" role="tab" id="tabbtn-of-aporte_educ" aria-controls="tab-of-aporte_educ" aria-selected="false" tabindex="-1"><span aria-hidden="true">🏛️</span> Aporte Educ.</button>
       <button class="tab-btn" data-tab="of-aporte_junji" type="button" title="Aporte Fiscal Extraordinario JUNJI" role="tab" id="tabbtn-of-aporte_junji" aria-controls="tab-of-aporte_junji" aria-selected="false" tabindex="-1"><span aria-hidden="true">🍼</span> Aporte JUNJI</button>
+      <button class="tab-btn" data-tab="of-contingencia_infra" type="button" title="Contingencia para mantención y reparación de infraestructura Escolar (Plan de Reactivación Educativa)" role="tab" id="tabbtn-of-contingencia_infra" aria-controls="tab-of-contingencia_infra" aria-selected="false" tabindex="-1"><span aria-hidden="true">🏫</span> Contingencia Infra.</button>
     </div>
     <div class="tab-group" role="tablist" aria-label="Análisis">
       <button class="tab-btn" data-tab="ejecucion" type="button" role="tab" id="tabbtn-ejecucion" aria-controls="tab-ejecucion" aria-selected="false" tabindex="-1"><span aria-hidden="true">📉</span> % Ejecución</button>
@@ -998,7 +999,7 @@ var o=[];var l=Array.isArray(e);for(f=n.s.c;f<=n.e.c;++f)s[f]=ya(f);for(var c=n.
       <span class="cierre-admin hidden" id="cierreAdmin">
         <label for="cierreMesSelect">Cambiar a:</label>
         <select id="cierreMesSelect"></select>
-        <button type="button" id="cierreAplicarBtn" title="Fija el mes de cierre como corte Real/Proyectado de los ingresos y remuneraciones de SEP y de las 12 fuentes, en todas las entidades. Pide confirmación y muestra cuántas cambian.">Aplicar a todas las entidades</button>
+        <button type="button" id="cierreAplicarBtn" title="Fija el mes de cierre como corte Real/Proyectado de los ingresos y remuneraciones de SEP y de las 13 fuentes, en todas las entidades. Pide confirmación y muestra cuántas cambian.">Aplicar a todas las entidades</button>
       </span>
     </div>
     <details class="cierre-aviso hidden" id="cierreAviso">
@@ -1692,6 +1693,44 @@ var o=[];var l=Array.isArray(e);for(f=n.s.c;f<=n.e.c;++f)s[f]=ya(f);for(var c=n.
     </section>
   </div>
   <!-- /#tab-of-aporte_junji -->
+
+  <div id="tab-of-contingencia_infra" class="tab-content hidden" role="tabpanel" aria-labelledby="tabbtn-of-contingencia_infra">
+    <section>
+      <h2>Contingencia para mantención y reparación de infraestructura Escolar (Plan de Reactivación Educativa)</h2>
+      <div class="panel">
+        <div class="detalle-empty">Transferencia de la Dirección de Educación Pública (Partida 09, Capítulo 17, Programa 02, Subtítulo 24, Ítem 03, Asignación 062) para la mantención y reparación de infraestructura escolar, parte del «Plan de Reactivación Educativa». No se rinde por el libro de compras de SUPEREDUC: se sigue como Ingreso vs. Gasto, sin techo ni meta 70/30 — el Estado solo indica si el saldo acumulado es Superávit o Déficit. Incluye los establecimientos (RBD) y una fila fija "AC — Administración Central"; no incluye jardines infantiles. Bienes y Servicios se registra <strong>por documento</strong> ("Registro de compras" dentro del detalle de cada entidad, con un <strong>concepto</strong> en vez del código de cuenta) y/o como montos mensuales por concepto sin documento.
+        </div>
+        <div class="table-controls">
+          <button id="downloadExcelOFBtn-contingencia_infra" type="button" style="background:#1b8247; border-color:#1b8247;" title="Descarga la carga completa de Contingencia para mantención y reparación de infraestructura Escolar (Plan de Reactivación Educativa) (Ingreso, Remuneraciones por línea, Bienes y Servicios) en el mismo formato que se puede volver a importar">⬇ Excel</button>
+          <button id="importExcelOFBtn-contingencia_infra" type="button" style="background:#6b46c1; border-color:#6b46c1;">⬆ Importar Excel</button>
+          <input type="file" id="importExcelOFInput-contingencia_infra" accept=".xlsx" style="display:none;">
+          <button id="exportPdfOFBtn-contingencia_infra" type="button" style="background:#374151; border-color:#374151;">🖨 Exportar PDF</button>
+          <button id="downloadCargaOFBtn-contingencia_infra" type="button" style="background:var(--series-2-btn); border-color:var(--series-2-btn);">⬇ Descargar carga (JSON)</button>
+        </div>
+        <div class="table-scroll" style="margin-top:12px;">
+          <table class="data-table" id="otrasFuentesTable-contingencia_infra">
+            <thead>
+              <tr>
+                <th>RBD</th>
+                <th>Nombre</th>
+                <th title="Corte Real/Proyectado de la entidad: los meses hasta ese mes son Real">Real hasta</th>
+                <th class="num">Ingreso</th>
+                <th class="num">Gasto Remuneraciones</th>
+                <th class="num" title="Honorarios (Subt. 21): boletas + proyección, en su propia línea (sin 70/30)">Gasto Honorarios (Subt. 21)</th>
+                <th class="num">Gasto Bienes y Servicios</th>
+                <th class="num">Gasto Total</th>
+                <th class="num">Saldo</th>
+                <th title="El Estado siempre se calcula sobre el Total (Real + Proyectado)">Estado (Total)</th>
+                <th class="col-acciones" title="Descargas individuales de esta entidad">Acciones</th>
+              </tr>
+            </thead>
+            <tbody id="otrasFuentesTbody-contingencia_infra"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </div>
+  <!-- /#tab-of-contingencia_infra -->
   </main>
 
 </div>
@@ -1768,8 +1807,8 @@ var o=[];var l=Array.isArray(e);for(f=n.s.c;f<=n.e.c;++f)s[f]=ya(f);for(var c=n.
 
         <h4>2. Panel principal (dashboard)</h4>
         <p>Es la pantalla de entrada: muestra, para <strong>SEP</strong> y para cada fuente de financiamiento
-        (Subv. General, PIE, Mantenimiento, Pro-Retención, JUNJI, FAEP, Subtítulo 31, Recuperación Licencias Médicas, Asignación Familiar, FIGA y los dos Aportes Fiscales Extraordinarios:
-        12 fuentes en total), su saldo, cuánto ingresó, cuánto se gastó y cuántas entidades están en déficit. Los botones
+        (Subv. General, PIE, Mantenimiento, Pro-Retención, JUNJI, FAEP, Subtítulo 31, Recuperación Licencias Médicas, Asignación Familiar, FIGA, los dos Aportes Fiscales Extraordinarios y Contingencia para mantención y reparación de infraestructura escolar:
+        13 fuentes en total), su saldo, cuánto ingresó, cuánto se gastó y cuántas entidades están en déficit. Los botones
         <strong>Total / Real / Proyectado</strong> cambian todas las cifras. Al hacer clic en una tarjeta, en una barra
         o en una entidad del panel "Atención" se abre la pestaña (o el detalle) correspondiente. Más abajo hay un recuadro de
         <strong>Fondos Fijos</strong> (control operativo, ver el punto 11): no suma al ingreso, gasto, saldo ni déficit consolidados.</p>
@@ -1785,16 +1824,17 @@ var o=[];var l=Array.isArray(e);for(f=n.s.c;f<=n.e.c;++f)s[f]=ya(f);for(var c=n.
 
         <h4>4. Pestañas de las otras fuentes de financiamiento</h4>
         <p>Cada fuente tiene su propia pestaña, con una fila por entidad (RBD, "AC" para Administración Central, o GESPARVU, los
-        jardines infantiles: JUNJI y Aporte Fiscal JUNJI solo los jardines; FAEP, Subtítulo 31, Recuperación LLMM y FIGA, los RBD, AC y los jardines; Asignación Familiar, los RBD y los jardines, sin AC; General, PIE, Mantenimiento, Pro-Retención y Aporte Fiscal Educación, los RBD y AC), las mismas tarjetas Real / Proyectado / Total y el control "Real hasta el mes".
+        jardines infantiles: JUNJI y Aporte Fiscal JUNJI solo los jardines; FAEP, Subtítulo 31, Recuperación LLMM y FIGA, los RBD, AC y los jardines; Asignación Familiar, los RBD y los jardines, sin AC; General, PIE, Mantenimiento, Pro-Retención, Aporte Fiscal Educación y Contingencia Infra., los RBD y AC), las mismas tarjetas Real / Proyectado / Total y el control "Real hasta el mes".
         A diferencia de SEP no tienen meta 70/30: el Estado solo indica Superávit o Déficit (Déficit = saldo negativo; en JUNJI también si el saldo de Operación para B&S es negativo). En JUNJI el ingreso tiene cuatro líneas: Operación (financia Remuneraciones y B&S) y
         Homologación, Carrera Docente Parvularia y Bono Desempeño Laboral (BDL), que financian solo Remuneraciones; las cuatro suman al ingreso total. El gasto de Remuneraciones también tiene cuatro líneas (Gasto Remuneraciones Operación, Homologación, Carrera Docente Parvularia y BDL; lo que había en la antigua fila única quedó en Operación): cada línea restringida muestra su saldo propio y el exceso sobre su ingreso se carga a Operación. El saldo de Operación para B&S es Ingreso Operación − Gasto Rem. Operación − exceso − B&S (los honorarios no entran). Cada fila trae botones
         para descargar su Excel (⬇ XLS), su CSV y su PDF individual (🖨), y arriba hay botones para importar y
         exportar toda la fuente.</p>
         <p><strong>Fuentes agregadas.</strong> <strong>Subtítulo 31 (Proyectos)</strong> se sigue como Ingreso vs. Gasto (Remuneraciones, Honorarios y Bienes y Servicios por concepto), igual que FAEP.
+        <strong>Contingencia para mantención y reparación de infraestructura Escolar (Plan de Reactivación Educativa)</strong> (pestaña «Contingencia Infra.») es una transferencia de la Dirección de Educación Pública (Partida 09, Capítulo 17, Programa 02, Subtítulo 24, Ítem 03, Asignación 062): se sigue como Ingreso vs. Gasto, solo para los establecimientos (RBD) y AC, sin jardines infantiles, con Bienes y Servicios por concepto.
         <strong>Asignación Familiar</strong> registra Ingresos Percibidos y gasto <em>solo</em> en Remuneraciones y Honorarios: no tiene Bienes y Servicios (ni tabla de compras). <strong>Recuperación Licencias Médicas</strong> es
         una fuente solo de ingresos, con tres líneas (Isapres, FONASA y SIL): no tiene gastos asociados y su saldo es el ingreso recuperado. En <strong>Subv. General y PIE</strong> el ingreso suma dos líneas: «Ingreso» y
         «Ingreso Carrera Docente» (aparte del Ingreso Carrera Docente SEP, que sigue dentro del ingreso SEP).</p>
-        <p><strong>Bienes y Servicios en JUNJI, FAEP, Subtítulo 31, FIGA y los dos Aportes Fiscales.</strong> Dentro del detalle de cada entidad hay un
+        <p><strong>Bienes y Servicios en JUNJI, FAEP, Subtítulo 31, FIGA, los dos Aportes Fiscales y Contingencia Infra.</strong> Dentro del detalle de cada entidad hay un
         "Registro de compras" por documento, como el de Subv. General o PIE pero con un <strong>concepto</strong> (lista desplegable con los
         conceptos que ya existen en esa entidad, o uno nuevo que escribas) en lugar del código de cuenta: tipo y N° de documento (factura, boleta,
         nota de crédito…), fechas de documento y de pago, proveedor, montos y N° DC. El mes del gasto es la fecha del documento, las notas de crédito
@@ -1805,7 +1845,7 @@ var o=[];var l=Array.isArray(e);for(f=n.s.c;f<=n.e.c;++f)s[f]=ya(f);for(var c=n.
         <p><strong>Honorarios (Subt. 21) en todas las fuentes.</strong> Debajo de Remuneraciones, el detalle de cada entidad de cada fuente (incluida la fila AC y los jardines) trae el bloque
         <strong>«Honorarios (Subt. 21)»</strong>: una fila mensual de solo lectura con las boletas (siempre <span class="help-tag real">Real</span>, en el mes de su Fecha Documento), la
         <strong>proyección</strong> mensual por cuenta o por concepto (siempre <span class="help-tag proy">Proyectado</span>; se SUMA a las boletas) y el <strong>registro por boleta</strong> (solo monto bruto, con N° DC).
-        En Subv. General, PIE, Mantenimiento y Pro-Retención cada boleta lleva una <strong>cuenta</strong> del catálogo de honorarios habilitada para esa subvención; en JUNJI, FAEP, Subtítulo 31, Asignación Familiar, FIGA y los dos Aportes Fiscales
+        En Subv. General, PIE, Mantenimiento y Pro-Retención cada boleta lleva una <strong>cuenta</strong> del catálogo de honorarios habilitada para esa subvención; en JUNJI, FAEP, Subtítulo 31, Asignación Familiar, FIGA, los dos Aportes Fiscales y Contingencia Infra.
         (que no tienen código de cuenta) lleva un <strong>concepto</strong>, igual que su registro de compras. <strong>Recuperación Licencias Médicas</strong> es una fuente solo de ingresos: no lleva honorarios. En estas fuentes <strong>no hay 70/30</strong>: los honorarios son gasto de la fuente en su propia línea
         «Honorarios (Subt. 21)», aparte de Remuneraciones y de Bienes y Servicios, y entran en el gasto total, el saldo y el Estado (gasto total = remuneraciones + honorarios + B&S). En JUNJI son gasto de
         <em>personal</em>: se financian como las Remuneraciones (con cualquiera de sus ingresos) y <strong>no</strong> cuentan en el saldo de Operación para Bienes y Servicios. Las compras antiguas con un tipo de documento de
@@ -2536,6 +2576,7 @@ const FUENTES_OTRAS = [
   { key: 'figa', label: 'FIGA', incomeShape: 'single', bysMode: 'concepto', universo: 'rbd_ac_gesparvu', codigoSupereduc: null },
   { key: 'aporte_educ', label: 'Aporte Fiscal Extraord. Educación', incomeShape: 'single', bysMode: 'concepto', universo: 'rbd_ac', codigoSupereduc: null },
   { key: 'aporte_junji', label: 'Aporte Fiscal Extraord. JUNJI', incomeShape: 'single', bysMode: 'concepto', universo: 'gesparvu', codigoSupereduc: null },
+  { key: 'contingencia_infra', label: 'Contingencia para mantención y reparación de infraestructura Escolar (Plan de Reactivación Educativa)', incomeShape: 'single', bysMode: 'concepto', universo: 'rbd_ac', codigoSupereduc: null },
 ];
 const FUENTES_OTRAS_BY_KEY = {};
 FUENTES_OTRAS.forEach(f => { FUENTES_OTRAS_BY_KEY[f.key] = f; });
@@ -9033,6 +9074,7 @@ const DASH_META = {
   figa: { corto: 'FIGA', icono: '🌐' },
   aporte_educ: { corto: 'Aporte Fiscal Educ.', icono: '🏛️' },
   aporte_junji: { corto: 'Aporte Fiscal JUNJI', icono: '🍼' },
+  contingencia_infra: { corto: 'Contingencia Infra.', icono: '🏫' },
 };
 
 // Mismo contrato que computeTotalesOtraFuente: { real, proy, total, nEntidades, nDeficit,
@@ -9105,9 +9147,9 @@ function renderDashStrip(fuentes) {
   });
   const vistaTxt = DASH_VISTAS[dashVista];
   document.getElementById('dashStrip').innerHTML = [
-    dashTile('Ingreso', fmtCLP(acc.ingreso), `SEP + 12 fuentes · ${vistaTxt}`, 'blue'),
+    dashTile('Ingreso', fmtCLP(acc.ingreso), `SEP + 13 fuentes · ${vistaTxt}`, 'blue'),
     dashTile('Gasto Remuneraciones', fmtCLP(acc.rem), vistaTxt, 'amber'),
-    dashTile('Gasto Honorarios (Subt. 21)', fmtCLP(acc.hon), `SEP + 12 fuentes · ${vistaTxt}`, 'amber'),
+    dashTile('Gasto Honorarios (Subt. 21)', fmtCLP(acc.hon), `SEP + 13 fuentes · ${vistaTxt}`, 'amber'),
     dashTile('Gasto Bienes y Servicios', fmtCLP(acc.bys), vistaTxt, 'amber'),
     dashTile('Gasto Total', fmtCLP(acc.gasto), vistaTxt, 'amber'),
     dashTile('Saldo consolidado', fmtCLP(acc.saldo), acc.saldo < 0 ? '▼ Déficit' : '▲ Superávit', acc.saldo < 0 ? 'red' : 'green'),
@@ -10667,6 +10709,7 @@ const EJEC_FUENTES = [
   { key: 'figa', label: 'FIGA' },
   { key: 'aporte_educ', label: 'Aporte Educ.' },
   { key: 'aporte_junji', label: 'Aporte JUNJI' },
+  { key: 'contingencia_infra', label: 'Contingencia Infra.' },
   { key: 'consolidado', label: 'Consolidado', titulo: 'Consolidado (SEP + todas las fuentes)' },
 ];
 let ejecFuenteSel = 'sep';
@@ -10893,7 +10936,7 @@ function renderEjecucionFuente() {
   const mesNom = i => MESES_CARGA_TITLE[i - 1];
   const corteTxt = r.corteMin === r.corteMax ? `hasta ${mesNom(r.corteMin)}` : `entre ${mesNom(r.corteMin)} y ${mesNom(r.corteMax)} (cortes distintos entre entidades)`;
   const baseTxt = key === 'consolidado'
-    ? `Consolidado: suma SEP y las 12 fuentes (en SEP el ingreso es real ${fraseCorteIngresoSep()} y las remuneraciones hasta el corte de cada RBD). `
+    ? `Consolidado: suma SEP y las 13 fuentes (en SEP el ingreso es real ${fraseCorteIngresoSep()} y las remuneraciones hasta el corte de cada RBD). `
     : '';
   const notaHon = (r.real.hon !== 0 || r.anual.hon !== 0) ? ' Honorarios (Subt. 21): boletas siempre reales y proyección siempre proyectada; en las fuentes son una línea propia de gasto (sin 70/30).' : '';
   document.getElementById('ejecCorteNota').textContent = sinIngreso
