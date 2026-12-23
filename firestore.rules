@@ -37,7 +37,8 @@ service cloud.firestore {
         "angelica.escudero@sleppetorca.gob.cl",
         "paulina.saez@sleppetorca.gob.cl",
         "marcela.ortega@sleppetorca.gob.cl",
-        "carolina.villagra@sleppetorca.gob.cl"
+        "carolina.villagra@sleppetorca.gob.cl",
+        "barbara.urzua@sleppetorca.gob.cl"
       ];
     }
 
