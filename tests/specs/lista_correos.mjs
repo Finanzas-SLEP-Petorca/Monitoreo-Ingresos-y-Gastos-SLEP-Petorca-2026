@@ -35,4 +35,5 @@ await correrSpec('lista_correos', async (t) => {
   t.eq(admin.filter(c => !allowed.includes(c)), [], 'ADMIN_EMAILS está contenido en ALLOWED_EMAILS');
   t.ok(allowed.includes('angelica.escudero@sleppetorca.gob.cl'), 'angelica.escudero@sleppetorca.gob.cl tiene acceso');
   t.ok(allowed.includes('paulina.saez@sleppetorca.gob.cl'), 'paulina.saez@sleppetorca.gob.cl tiene acceso');
+  t.ok(allowed.includes('barbara.urzua@sleppetorca.gob.cl'), 'barbara.urzua@sleppetorca.gob.cl tiene acceso');
 });
